@@ -1,0 +1,1566 @@
+food_name,category,meal_time,calories_per_serving,protein_g,carbs_g,fat_g,fiber_g,serving_size,diet_type,region,is_healthy,suitable_for_weight_loss,suitable_for_weight_gain,suitable_for_muscle_gain,suitable_for_general_health,suitable_for_stress_relief,suitable_for_diabetes,suitable_for_hypertension
+Boiled Eggs (2),Eggs & Dairy,Breakfast,155,13.0,1.0,11.0,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Scrambled Eggs,Eggs & Dairy,Breakfast,180,14.0,2.0,13.0,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Egg White Omelette,Eggs & Dairy,Breakfast,100,18.0,2.0,2.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg Bhurji,Eggs & Dairy,Breakfast,210,15.0,6.0,14.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji with Chapati,Eggs & Dairy,Breakfast,340,18.0,32.0,16.0,3,1 serving,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Masala Omelette,Eggs & Dairy,Breakfast,220,14.0,5.0,16.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Poached Eggs on Toast,Eggs & Dairy,Breakfast,200,15.0,18.0,8.0,2,2 eggs + toast,non-veg,Both,1,1,0,1,1,1,0,1
+Egg Paratha,Bread & Roti,Breakfast,380,16.0,42.0,18.0,3,1 paratha,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Anda Curry,Curries,Lunch,270,14.0,10.0,20.0,2,2 eggs curry,non-veg,Both,1,0,0,1,1,0,0,0
+Egg Fried Rice,Rice Dishes,Lunch,380,14.0,55.0,12.0,2,1 plate,non-veg,Both,0,0,1,1,0,1,0,0
+Grilled Chicken Breast,Chicken,Lunch,165,31.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Chicken,Chicken,Lunch,150,28.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Chicken Tikka,Chicken,Dinner,220,30.0,5.0,9.0,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Seekh Kebab,Chicken,Dinner,240,28.0,6.0,12.0,1,3 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Karahi,Curries,Dinner,320,28.0,8.0,20.0,2,1 serving,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Chicken Jalfrezi,Curries,Dinner,280,26.0,12.0,15.0,3,1 serving,non-veg,Both,1,0,0,1,1,1,1,0
+Chicken Biryani,Rice Dishes,Lunch,400,25.0,50.0,12.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Pulao,Rice Dishes,Lunch,360,22.0,48.0,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Saag,Curries,Dinner,260,25.0,8.0,15.0,4,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,1,0
+Chicken Korma,Curries,Dinner,380,26.0,12.0,26.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Soup,Soups,Dinner,120,18.0,6.0,3.0,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Shami Kebab,Chicken,Snack,180,16.0,10.0,9.0,2,2 pieces,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Boti,Chicken,Dinner,200,28.0,2.0,9.0,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Chargha,Chicken,Dinner,420,40.0,8.0,26.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Murgh Cholay,Curries,Lunch,350,28.0,30.0,14.0,6,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Handi,Curries,Dinner,340,27.0,10.0,22.0,2,1 serving,non-veg,Pakistani,0,0,0,1,0,1,0,0
+BBQ Chicken,Chicken,Dinner,250,30.0,3.0,13.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Chicken Chapli Kebab,Chicken,Dinner,280,24.0,8.0,18.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Makhni,Curries,Dinner,360,24.0,14.0,24.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Tandoori Chicken,Chicken,Dinner,230,32.0,4.0,9.0,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish,Fish,Dinner,180,30.0,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Tawa Fish,Fish,Dinner,240,28.0,5.0,12.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Fish Curry,Fish,Dinner,260,26.0,8.0,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,1,0,0
+Fish Biryani,Rice Dishes,Lunch,380,24.0,48.0,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Steamed Fish,Fish,Dinner,150,28.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka,Fish,Dinner,200,26.0,4.0,9.0,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Prawn Curry,Fish,Dinner,240,22.0,10.0,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,0,0,0
+Grilled Prawns,Fish,Dinner,150,24.0,2.0,5.0,0,10 prawns,non-veg,Both,1,0,0,1,0,0,0,0
+Rohu Fish Fry,Fish,Dinner,280,26.0,6.0,16.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Singhara Fish Curry,Fish,Dinner,250,24.0,8.0,14.0,2,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Mutton Karahi,Curries,Dinner,420,30.0,6.0,32.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Nihari,Curries,Breakfast,480,34.0,14.0,34.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Biryani,Rice Dishes,Lunch,480,28.0,50.0,22.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Biryani,Rice Dishes,Lunch,460,26.0,50.0,20.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Haleem,Stews,Lunch,380,28.0,30.0,16.0,5,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Beef Karahi,Curries,Dinner,440,32.0,6.0,34.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Pulao,Rice Dishes,Lunch,440,26.0,48.0,18.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Seekh Kebab,Meat,Dinner,280,24.0,8.0,18.0,2,3 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Kofta Curry,Curries,Dinner,360,26.0,12.0,24.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Paya Soup,Soups,Breakfast,320,24.0,10.0,22.0,1,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Lamb Chops,Meat,Dinner,350,28.0,0.0,26.0,0,3 pieces,non-veg,Both,0,0,1,1,0,0,0,0
+Mutton Rogan Josh,Curries,Dinner,400,28.0,10.0,28.0,2,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Achar Gosht,Curries,Dinner,350,28.0,8.0,24.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Chapli Kebab,Meat,Dinner,320,26.0,10.0,22.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Shami Kebab,Meat,Snack,200,16.0,12.0,11.0,3,2 pieces,non-veg,Pakistani,1,1,0,1,1,0,1,0
+Daal Mash,Dals,Dinner,200,12.0,28.0,5.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Daal Chawal,Rice Dishes,Lunch,350,14.0,58.0,6.0,8,1 plate,veg,Pakistani,1,0,1,1,1,1,0,1
+Daal Chana,Dals,Lunch,230,14.0,36.0,4.0,10,1 bowl,veg,Pakistani,1,1,0,1,1,1,0,1
+Daal Moong,Dals,Dinner,170,12.0,22.0,3.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Masoor,Dals,Dinner,180,13.0,24.0,3.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Tarka,Dals,Dinner,210,12.0,28.0,6.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Soup,Soups,Dinner,140,10.0,18.0,2.0,7,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Chana Masala,Dals,Lunch,270,14.0,40.0,6.0,12,1 bowl,veg,Both,1,1,0,1,1,1,0,1
+Rajma Chawal,Rice Dishes,Lunch,400,16.0,64.0,6.0,14,1 plate,veg,Indian,1,0,1,1,1,1,0,0
+Rajma,Dals,Lunch,220,14.0,34.0,4.0,12,1 bowl,veg,Indian,1,1,0,1,1,1,0,1
+Chole Bhature,Street Food,Breakfast,550,16.0,72.0,20.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Kulche,Street Food,Lunch,480,14.0,70.0,14.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Masoor Soup,Soups,Dinner,130,10.0,16.0,2.0,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Moong Dal Soup,Soups,Dinner,120,9.0,16.0,1.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Chaat,Street Food,Snack,180,9.0,28.0,4.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Chana,Curries,Lunch,260,10.0,40.0,6.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Saag Dal,Dals,Dinner,190,12.0,24.0,5.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry),Vegetables,Dinner,130,6.0,14.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Bhindi (Okra),Vegetables,Lunch,100,3.0,14.0,4.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Aloo Palak,Vegetables,Dinner,180,5.0,26.0,7.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Vegetable Curry,Vegetables,Dinner,150,4.0,20.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Gajar Matar,Vegetables,Lunch,130,4.0,18.0,4.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Tinda Curry,Vegetables,Dinner,110,3.0,14.0,4.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Aloo Gobi,Vegetables,Lunch,160,4.0,22.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Karela (Bitter Gourd),Vegetables,Dinner,90,3.0,12.0,3.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Baingan Bharta,Vegetables,Dinner,140,3.0,18.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lauki (Bottle Gourd),Vegetables,Dinner,80,2.0,12.0,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mushroom Matar,Vegetables,Lunch,160,6.0,18.0,7.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Paneer Bhurji,Paneer,Breakfast,260,18.0,8.0,18.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Grilled Paneer,Paneer,Dinner,240,16.0,6.0,18.0,1,100g,veg,Indian,1,0,0,1,0,0,0,0
+Palak Paneer,Paneer,Dinner,280,16.0,12.0,20.0,4,1 bowl,veg,Indian,1,0,0,1,1,1,1,0
+Matar Paneer,Paneer,Dinner,300,14.0,20.0,18.0,5,1 bowl,veg,Indian,1,0,0,1,1,1,1,0
+Paneer Tikka,Paneer,Snack,220,14.0,8.0,16.0,2,4 pieces,veg,Indian,1,0,0,1,1,0,0,0
+Shahi Paneer,Paneer,Dinner,360,14.0,18.0,28.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Tofu Bhurji,Tofu,Breakfast,160,14.0,6.0,10.0,2,1 serving,veg,Indian,1,1,0,1,1,0,0,1
+Greek Salad,Salads,Lunch,120,4.0,10.0,8.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Raita (Cucumber),Salads,Lunch,70,4.0,8.0,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Kachumber Salad,Salads,Lunch,60,2.0,10.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Onion Tomato Salad,Salads,Lunch,50,1.0,8.0,1.0,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Sprouted Moong Salad,Salads,Breakfast,80,6.0,12.0,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Chickpea Salad,Salads,Lunch,160,8.0,24.0,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Plain Rice,Rice Dishes,Lunch,200,4.0,44.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Brown Rice,Rice Dishes,Lunch,215,5.0,44.0,2.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Vegetable Biryani,Rice Dishes,Lunch,310,8.0,52.0,8.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Peas Pulao,Rice Dishes,Lunch,280,8.0,50.0,5.0,4,1 plate,veg,Both,1,1,0,0,1,1,0,1
+Khichdi,Rice Dishes,Dinner,220,9.0,38.0,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Moong Dal Khichdi,Rice Dishes,Dinner,200,10.0,34.0,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice,Rice Dishes,Lunch,240,4.0,46.0,4.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Sindhi Biryani,Rice Dishes,Lunch,420,26.0,48.0,15.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Hyderabadi Biryani,Rice Dishes,Lunch,450,28.0,50.0,16.0,2,1 plate,non-veg,Indian,0,0,1,1,0,1,0,0
+Yakhni Pulao,Rice Dishes,Lunch,380,22.0,46.0,12.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Kabuli Pulao,Rice Dishes,Lunch,420,20.0,52.0,14.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chapati (1),Bread & Roti,Any,80,3.0,16.0,1.0,2,1 chapati,veg,Both,1,1,0,0,1,0,0,1
+Whole Wheat Roti (1),Bread & Roti,Any,70,3.0,14.0,1.0,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Multigrain Roti (1),Bread & Roti,Any,75,4.0,13.0,2.0,3,1 roti,veg,Both,1,1,0,0,0,0,1,1
+Aloo Paratha,Bread & Roti,Breakfast,380,8.0,56.0,14.0,5,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Plain Paratha,Bread & Roti,Breakfast,300,6.0,42.0,12.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Missi Roti,Bread & Roti,Breakfast,180,8.0,28.0,5.0,5,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Naan (1),Bread & Roti,Any,260,8.0,48.0,4.0,2,1 naan,veg,Both,0,1,0,0,0,1,0,1
+Tandoori Roti,Bread & Roti,Any,100,4.0,18.0,2.0,2,1 roti,veg,Both,1,1,0,0,1,0,0,1
+Puri (1),Bread & Roti,Breakfast,160,3.0,22.0,7.0,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Halwa Puri,Street Food,Breakfast,550,8.0,80.0,22.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Lachha Paratha,Bread & Roti,Breakfast,320,7.0,44.0,13.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Besan Roti,Bread & Roti,Breakfast,160,7.0,24.0,5.0,4,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Oats with Banana,Breakfast,Breakfast,250,8.0,44.0,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oatmeal with Milk,Breakfast,Breakfast,280,10.0,46.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oats with Nuts,Breakfast,Breakfast,320,10.0,42.0,12.0,6,1 bowl,veg,Both,1,0,0,0,1,1,0,0
+Doodh Dalia (Milk Porridge),Breakfast,Breakfast,220,9.0,36.0,5.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge,Breakfast,Breakfast,200,5.0,38.0,4.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Besan Chilla,Breakfast,Breakfast,180,10.0,22.0,6.0,5,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Poha,Breakfast,Breakfast,200,4.0,36.0,5.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Upma,Breakfast,Breakfast,220,5.0,38.0,6.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2),Breakfast,Breakfast,130,4.0,26.0,1.0,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain),Breakfast,Breakfast,160,4.0,30.0,3.0,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Masala Dosa,Breakfast,Breakfast,280,6.0,44.0,9.0,4,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Uttapam,Breakfast,Breakfast,220,6.0,36.0,6.0,3,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Prata/Paratha with Dahi,Breakfast,Breakfast,380,10.0,52.0,14.0,4,1 serving,veg,Both,0,0,1,0,0,1,0,0
+Greek Yogurt,Eggs & Dairy,Breakfast,100,10.0,6.0,4.0,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt),Eggs & Dairy,Any,80,5.0,8.0,3.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk,Eggs & Dairy,Any,90,8.0,12.0,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk,Eggs & Dairy,Any,150,8.0,12.0,8.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Lassi (Sweet),Drinks,Any,180,6.0,28.0,6.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Salted),Drinks,Any,100,6.0,10.0,4.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Mango Lassi,Drinks,Any,220,5.0,38.0,5.0,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Chaas (Buttermilk),Drinks,Any,60,3.0,6.0,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Paneer (Cottage Cheese),Paneer,Any,260,18.0,4.0,20.0,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Cottage Cheese (Low Fat),Eggs & Dairy,Breakfast,110,16.0,4.0,3.0,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Kheer,Desserts,Dinner,260,7.0,44.0,7.0,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Raita,Eggs & Dairy,Lunch,80,4.0,10.0,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Sheer Khurma,Desserts,Breakfast,380,9.0,54.0,14.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+"Mixed Nuts (Almonds, Walnuts)",Nuts,Snack,200,5.0,8.0,18.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Almonds,Nuts,Snack,170,6.0,6.0,15.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Walnuts,Nuts,Snack,190,4.0,4.0,19.0,2,30g,veg,Both,1,0,0,0,1,1,0,0
+Peanuts (Roasted),Nuts,Snack,180,8.0,6.0,14.0,2,30g,veg,Both,1,0,0,0,1,0,0,0
+Peanut Butter on Toast,Nuts,Breakfast,280,10.0,28.0,16.0,3,2 slices,veg,Both,1,0,0,0,1,1,1,0
+Cashews,Nuts,Snack,160,5.0,9.0,13.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Dates (Khajoor),Fruits,Snack,120,1.0,32.0,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,0,1
+Chikki (Peanut Brittle),Snacks,Snack,220,5.0,30.0,10.0,2,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Trail Mix,Nuts,Snack,240,6.0,24.0,14.0,4,40g,veg,Both,1,0,0,0,1,1,1,0
+Chia Seeds Pudding,Healthy Options,Breakfast,180,5.0,20.0,9.0,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie,Healthy Options,Breakfast,200,6.0,24.0,9.0,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Banana,Fruits,Snack,90,1.0,23.0,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Apple,Fruits,Snack,80,0.0,21.0,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Mango,Fruits,Snack,100,1.0,25.0,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Papaya,Fruits,Breakfast,60,1.0,15.0,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Guava,Fruits,Snack,70,3.0,16.0,1.0,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Watermelon,Fruits,Snack,50,1.0,12.0,0.0,1,2 slices,veg,Both,1,0,0,0,0,0,0,0
+Pomegranate,Fruits,Snack,80,2.0,18.0,1.0,4,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Grapes,Fruits,Snack,70,1.0,18.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Orange,Fruits,Snack,60,1.0,15.0,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Strawberries,Fruits,Breakfast,50,1.0,12.0,0.0,3,1 cup,veg,Both,1,1,0,0,0,0,1,1
+Chikoo (Sapodilla),Fruits,Snack,100,1.0,26.0,1.0,5,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Lychee,Fruits,Snack,65,1.0,17.0,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Mixed Fruit Salad,Fruits,Breakfast,100,2.0,24.0,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Green Tea,Drinks,Any,2,0.0,0.0,0.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Lemon Water,Drinks,Any,10,0.0,3.0,0.0,0,1 glass,veg,Both,1,0,0,0,0,0,0,0
+Banana Milk Shake,Drinks,Breakfast,280,8.0,48.0,6.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Mango Shake,Drinks,Breakfast,300,6.0,52.0,7.0,2,1 glass,veg,Both,0,0,0,0,0,1,0,1
+Protein Shake (Milk),Drinks,Breakfast,200,24.0,18.0,4.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Almond Milk,Drinks,Any,60,2.0,6.0,3.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Coconut Water,Drinks,Any,45,2.0,9.0,0.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Ginger Tea (Adrak Chai),Drinks,Any,30,1.0,6.0,1.0,0,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Turmeric Milk (Haldi Doodh),Drinks,Any,130,6.0,14.0,5.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Fruit Smoothie,Drinks,Breakfast,160,4.0,32.0,2.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Rooh Afza Drink,Drinks,Any,100,0.0,26.0,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Sattu Drink,Drinks,Breakfast,150,8.0,24.0,2.0,4,1 glass,veg,Indian,1,1,0,0,1,1,1,1
+Samosa (2),Street Food,Snack,260,5.0,34.0,12.0,3,2 pieces,veg,Both,0,1,0,0,0,1,0,0
+Pakora (Mixed),Street Food,Snack,240,6.0,28.0,12.0,3,5 pieces,veg,Both,0,1,0,0,0,1,1,0
+Aloo Tikki,Street Food,Snack,200,4.0,30.0,8.0,4,2 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Dahi Puri,Street Food,Snack,180,5.0,28.0,6.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Pani Puri,Street Food,Snack,150,3.0,28.0,4.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Vada Pav,Street Food,Snack,280,6.0,42.0,10.0,4,1 serving,veg,Indian,0,1,0,0,0,1,0,1
+Shawarma,Street Food,Lunch,400,20.0,40.0,20.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Gol Gappa,Street Food,Snack,140,3.0,26.0,4.0,3,6 pieces,veg,Both,0,1,0,0,0,1,1,1
+Tikka Roll,Street Food,Lunch,420,22.0,48.0,16.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Nihari with Naan,Street Food,Breakfast,600,36.0,60.0,28.0,3,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Chicken Shawarma Wrap,Street Food,Lunch,420,24.0,42.0,18.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Falafel Wrap,Street Food,Lunch,380,14.0,48.0,16.0,6,1 wrap,veg,Both,1,0,1,1,1,1,0,0
+Paratha Roll,Street Food,Lunch,440,18.0,54.0,18.0,4,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Roasted Chana,Healthy Options,Snack,130,8.0,18.0,3.0,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Makhana (Fox Nuts),Healthy Options,Snack,110,4.0,20.0,2.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes,Healthy Options,Snack,100,2.0,22.0,1.0,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Whole Wheat Biscuits,Snacks,Snack,140,3.0,24.0,4.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Sprouts (Mixed),Healthy Options,Breakfast,90,6.0,14.0,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Corn on the Cob,Healthy Options,Snack,130,3.0,28.0,2.0,3,1 cob,veg,Both,1,1,0,0,1,1,1,1
+Hummus with Pita,Healthy Options,Snack,220,8.0,28.0,9.0,5,1 serving,veg,Both,1,1,0,0,1,1,1,1
+Cucumber Sticks with Dip,Healthy Options,Snack,60,2.0,10.0,2.0,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Fruit Chaat,Healthy Options,Snack,110,2.0,26.0,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Tomato Soup,Soups,Dinner,90,2.0,14.0,3.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Vegetable Soup,Soups,Dinner,80,3.0,12.0,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lentil Soup,Soups,Dinner,130,9.0,18.0,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Spinach Soup,Soups,Dinner,70,4.0,8.0,2.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Pumpkin Soup,Soups,Dinner,80,2.0,14.0,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Bone Broth,Soups,Dinner,50,9.0,0.0,1.0,0,1 bowl,non-veg,Both,1,0,0,0,0,0,0,0
+Shorba (Meat Broth),Soups,Dinner,100,12.0,4.0,4.0,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Corn Soup,Soups,Dinner,100,3.0,18.0,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Mulligatawny Soup,Soups,Dinner,150,8.0,16.0,6.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Gulab Jamun (2),Desserts,Dinner,200,3.0,36.0,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2),Desserts,Breakfast,180,2.0,38.0,4.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Ladoo (Besan),Desserts,Snack,160,4.0,24.0,6.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Barfi,Desserts,Snack,180,4.0,28.0,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gajar Halwa,Desserts,Dinner,220,4.0,36.0,8.0,3,1 bowl,veg,Both,0,1,0,0,0,1,0,1
+Shahi Tukda,Desserts,Dinner,300,7.0,48.0,10.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Sewaiyan,Desserts,Breakfast,280,7.0,46.0,8.0,2,1 bowl,veg,Pakistani,0,1,0,0,0,1,0,1
+Firni,Desserts,Dinner,200,5.0,34.0,5.0,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Kulfi,Desserts,Snack,180,5.0,26.0,6.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Rasmalai,Desserts,Dinner,220,8.0,32.0,7.0,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Zarda,Desserts,Dinner,360,5.0,60.0,12.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+Steamed Broccoli,Vegetables,Dinner,55,4.0,10.0,1.0,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Boiled Sweet Potato,Vegetables,Lunch,130,2.0,30.0,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Grilled Zucchini,Vegetables,Dinner,40,2.0,6.0,1.0,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Steamed Cauliflower,Vegetables,Dinner,50,4.0,8.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Boiled Chickpeas,Dals,Lunch,160,9.0,26.0,3.0,8,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Egg White Scramble,Eggs & Dairy,Breakfast,80,17.0,1.0,1.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Tuna Salad,Fish,Lunch,180,28.0,4.0,6.0,2,1 bowl,non-veg,Both,1,1,0,1,1,0,0,1
+Sardines in Water,Fish,Lunch,170,24.0,0.0,8.0,0,1 can,non-veg,Both,1,0,0,1,0,0,0,0
+Grilled Salmon,Fish,Dinner,230,30.0,0.0,12.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Quinoa Bowl,Healthy Options,Lunch,220,8.0,38.0,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Brown Rice with Dal,Rice Dishes,Lunch,340,14.0,60.0,5.0,8,1 plate,veg,Both,1,0,0,1,1,1,0,1
+Vegetable Stir Fry,Vegetables,Dinner,130,4.0,18.0,5.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Cucumber Raita,Salads,Lunch,65,4.0,7.0,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Mint Chutney,Condiments,Any,20,1.0,3.0,0.0,1,2 tbsp,veg,Both,1,0,0,0,0,0,0,0
+Tomato Chutney,Condiments,Any,30,1.0,6.0,0.0,1,2 tbsp,veg,Both,1,0,0,0,0,0,0,0
+Protein Oats,Breakfast,Breakfast,350,28.0,42.0,8.0,6,1 bowl,non-veg,Both,1,0,1,1,1,1,0,1
+Chicken Rice Bowl,Rice Dishes,Lunch,420,34.0,44.0,10.0,3,1 bowl,non-veg,Both,1,0,1,1,1,1,0,0
+Beef Steak,Meat,Dinner,380,38.0,0.0,24.0,0,200g,non-veg,Both,1,0,1,1,0,0,0,0
+Tuna Rice Bowl,Rice Dishes,Lunch,360,30.0,42.0,6.0,2,1 bowl,non-veg,Both,1,0,1,1,1,1,0,0
+Egg Omelette with Veggies,Eggs & Dairy,Breakfast,250,18.0,8.0,16.0,3,3 eggs,non-veg,Both,1,0,0,1,1,1,1,0
+Lentil Chicken Soup,Soups,Dinner,200,20.0,16.0,6.0,5,1 bowl,non-veg,Both,1,1,0,1,1,1,1,1
+Paneer Scramble,Paneer,Breakfast,280,20.0,8.0,20.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Soya Chunks Curry,Healthy Options,Lunch,240,26.0,20.0,6.0,4,1 bowl,veg,Indian,1,1,0,1,1,1,1,1
+Soya Keema,Healthy Options,Lunch,220,24.0,16.0,6.0,5,1 serving,veg,Indian,1,1,0,1,1,0,1,1
+Chickpea Curry,Dals,Dinner,250,12.0,38.0,6.0,10,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Dark Chocolate (1 square),Snacks,Snack,60,1.0,8.0,4.0,1,1 square,veg,Both,1,0,0,0,0,1,0,0
+Warm Milk with Honey,Drinks,Any,140,7.0,20.0,4.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chamomile Tea,Drinks,Any,2,0.0,0.0,0.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Ashwagandha Milk,Drinks,Any,150,7.0,16.0,6.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Banana Oat Smoothie,Drinks,Breakfast,280,8.0,48.0,5.0,5,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Avocado Toast,Breakfast,Breakfast,260,6.0,28.0,14.0,7,1 slice,veg,Both,1,0,0,0,1,1,1,0
+Sabzi Khichdi,Rice Dishes,Dinner,240,8.0,40.0,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Methi Thepla,Bread & Roti,Breakfast,160,5.0,24.0,5.0,4,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Paratha with Butter & Dahi,Bread & Roti,Breakfast,480,12.0,52.0,26.0,4,2 parathas,veg,Pakistani,0,0,1,0,0,1,0,0
+Biryani (Double Portion),Rice Dishes,Lunch,800,50.0,96.0,28.0,4,2 plates,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Lasagna with Meat,Western,Dinner,500,28.0,52.0,22.0,3,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Full English Breakfast,Breakfast,Breakfast,600,30.0,40.0,36.0,4,1 plate,non-veg,Both,0,0,1,1,0,0,0,0
+Peanut Butter Banana Shake,Drinks,Breakfast,420,14.0,56.0,16.0,5,1 glass,veg,Both,0,0,1,1,0,1,0,0
+Aloo Paratha with Butter,Bread & Roti,Breakfast,460,9.0,62.0,20.0,5,2 parathas,veg,Pakistani,0,0,1,0,0,0,0,0
+Rice Kheer (Full Bowl),Desserts,Dinner,380,10.0,60.0,10.0,1,1 bowl,veg,Both,0,0,1,0,0,0,0,0
+Chicken Handi (Large),Curries,Dinner,500,38.0,14.0,34.0,3,1 large serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Oats with Fruits,Breakfast,Breakfast,280,9.0,50.0,5.0,7,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Mixed Dal,Dals,Dinner,200,13.0,28.0,4.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Grilled Veggie Wrap,Street Food,Lunch,300,10.0,40.0,10.0,6,1 wrap,veg,Both,1,0,0,0,1,1,0,1
+Cucumber Mint Salad,Salads,Lunch,45,2.0,8.0,1.0,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Baked Sweet Potato,Vegetables,Dinner,140,2.0,32.0,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,0,1
+Steamed Rice with Sabzi,Rice Dishes,Lunch,320,8.0,58.0,5.0,5,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Palak Soup,Soups,Dinner,75,5.0,8.0,3.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Watermelon Salad,Salads,Lunch,70,1.0,16.0,1.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Moong Dal Chilla,Breakfast,Breakfast,160,10.0,22.0,4.0,5,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Vegetable Khichdi,Rice Dishes,Dinner,230,8.0,38.0,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Dahi Chaat,Street Food,Snack,150,6.0,22.0,4.0,3,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Boiled Eggs (2) (Small Portion),Eggs & Dairy,Breakfast,93,7.8,0.6,6.6,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Boiled Eggs (2) (Large Portion),Eggs & Dairy,Breakfast,232,19.5,1.5,16.5,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Eggs (2) (Extra Protein),Eggs & Dairy,Breakfast,170,18.2,0.9,11.0,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Eggs (2) (Low Fat Version),Eggs & Dairy,Breakfast,132,13.0,1.0,5.5,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Boiled Eggs (2) (With Brown Rice),Eggs & Dairy,Breakfast,170,13.0,1.2,11.0,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Boiled Eggs (2) (With Salad),Eggs & Dairy,Breakfast,163,13.7,1.1,11.0,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Scrambled Eggs (Small Portion),Eggs & Dairy,Breakfast,108,8.4,1.2,7.8,0,2 eggs,non-veg,Both,1,0,0,0,0,1,0,0
+Scrambled Eggs (Large Portion),Eggs & Dairy,Breakfast,270,21.0,3.0,19.5,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Scrambled Eggs (Extra Protein),Eggs & Dairy,Breakfast,198,19.6,1.8,13.0,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Scrambled Eggs (Low Fat Version),Eggs & Dairy,Breakfast,153,14.0,2.0,6.5,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Scrambled Eggs (With Brown Rice),Eggs & Dairy,Breakfast,198,14.0,2.4,13.0,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Scrambled Eggs (With Salad),Eggs & Dairy,Breakfast,189,14.7,2.1,13.0,0,2 eggs,non-veg,Both,1,0,0,1,0,1,0,0
+Egg White Omelette (Small Portion),Eggs & Dairy,Breakfast,60,10.8,1.2,1.2,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg White Omelette (Large Portion),Eggs & Dairy,Breakfast,150,27.0,3.0,3.0,0,3 whites,non-veg,Both,1,0,0,1,0,1,0,0
+Egg White Omelette (Extra Protein),Eggs & Dairy,Breakfast,110,25.2,1.8,2.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg White Omelette (Low Fat Version),Eggs & Dairy,Breakfast,85,18.0,2.0,1.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg White Omelette (With Brown Rice),Eggs & Dairy,Breakfast,110,18.0,2.4,2.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg White Omelette (With Salad),Eggs & Dairy,Breakfast,105,18.9,2.1,2.0,0,3 whites,non-veg,Both,1,0,0,0,0,1,0,0
+Egg Bhurji (Small Portion),Eggs & Dairy,Breakfast,126,9.0,3.6,8.4,1,2 eggs,non-veg,Pakistani,1,0,0,0,0,1,0,0
+Egg Bhurji (Large Portion),Eggs & Dairy,Breakfast,315,22.5,9.0,21.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji (Extra Protein),Eggs & Dairy,Breakfast,231,21.0,5.4,14.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji (Low Fat Version),Eggs & Dairy,Breakfast,178,15.0,6.0,7.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji (With Brown Rice),Eggs & Dairy,Breakfast,231,15.0,7.2,14.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji (With Salad),Eggs & Dairy,Breakfast,220,15.8,6.3,14.0,1,2 eggs,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Egg Bhurji with Chapati (Small Portion),Eggs & Dairy,Breakfast,204,10.8,19.2,9.6,3,1 serving,non-veg,Pakistani,1,1,0,0,1,1,1,1
+Egg Bhurji with Chapati (Large Portion),Eggs & Dairy,Breakfast,510,27.0,48.0,24.0,3,1 serving,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Egg Bhurji with Chapati (Extra Protein),Eggs & Dairy,Breakfast,374,25.2,28.8,16.0,3,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Egg Bhurji with Chapati (Low Fat Version),Eggs & Dairy,Breakfast,289,18.0,32.0,8.0,3,1 serving,non-veg,Pakistani,1,0,0,1,1,1,0,1
+Egg Bhurji with Chapati (With Brown Rice),Eggs & Dairy,Breakfast,374,18.0,38.4,16.0,3,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Egg Bhurji with Chapati (With Salad),Eggs & Dairy,Breakfast,357,18.9,33.6,16.0,3,1 serving,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Masala Omelette (Small Portion),Eggs & Dairy,Breakfast,132,8.4,3.0,9.6,1,2 eggs,non-veg,Both,1,0,0,0,0,0,0,0
+Masala Omelette (Large Portion),Eggs & Dairy,Breakfast,330,21.0,7.5,24.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Masala Omelette (Extra Protein),Eggs & Dairy,Breakfast,242,19.6,4.5,16.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Masala Omelette (Low Fat Version),Eggs & Dairy,Breakfast,187,14.0,5.0,8.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Masala Omelette (With Brown Rice),Eggs & Dairy,Breakfast,242,14.0,6.0,16.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Masala Omelette (With Salad),Eggs & Dairy,Breakfast,231,14.7,5.2,16.0,1,2 eggs,non-veg,Both,1,0,0,1,0,0,0,0
+Poached Eggs on Toast (Small Portion),Eggs & Dairy,Breakfast,120,9.0,10.8,4.8,2,2 eggs + toast,non-veg,Both,1,1,0,0,1,1,0,1
+Poached Eggs on Toast (Large Portion),Eggs & Dairy,Breakfast,300,22.5,27.0,12.0,2,2 eggs + toast,non-veg,Both,1,0,0,1,1,1,0,0
+Poached Eggs on Toast (Extra Protein),Eggs & Dairy,Breakfast,220,21.0,16.2,8.0,2,2 eggs + toast,non-veg,Both,1,1,0,1,1,1,0,1
+Poached Eggs on Toast (Low Fat Version),Eggs & Dairy,Breakfast,170,15.0,18.0,4.0,2,2 eggs + toast,non-veg,Both,1,1,0,1,1,1,0,1
+Poached Eggs on Toast (With Brown Rice),Eggs & Dairy,Breakfast,220,15.0,21.6,8.0,2,2 eggs + toast,non-veg,Both,1,1,0,1,1,1,0,1
+Poached Eggs on Toast (With Salad),Eggs & Dairy,Breakfast,210,15.8,18.9,8.0,2,2 eggs + toast,non-veg,Both,1,1,0,1,1,1,0,1
+Egg Paratha (Small Portion),Bread & Roti,Breakfast,228,9.6,25.2,10.8,3,1 paratha,non-veg,Pakistani,0,1,0,0,0,1,1,0
+Egg Paratha (Large Portion),Bread & Roti,Breakfast,570,24.0,63.0,27.0,3,1 paratha,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Egg Paratha (Extra Protein),Bread & Roti,Breakfast,418,22.4,37.8,18.0,3,1 paratha,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Egg Paratha (Low Fat Version),Bread & Roti,Breakfast,323,16.0,42.0,9.0,3,1 paratha,non-veg,Pakistani,0,0,0,1,0,1,0,1
+Egg Paratha (With Brown Rice),Bread & Roti,Breakfast,418,16.0,50.4,18.0,3,1 paratha,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Egg Paratha (With Salad),Bread & Roti,Breakfast,399,16.8,44.1,18.0,3,1 paratha,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Anda Curry (Small Portion),Curries,Lunch,162,8.4,6.0,12.0,2,2 eggs curry,non-veg,Both,1,1,0,0,1,0,0,0
+Anda Curry (Large Portion),Curries,Lunch,405,21.0,15.0,30.0,2,2 eggs curry,non-veg,Both,1,0,0,1,1,0,0,0
+Anda Curry (Extra Protein),Curries,Lunch,297,19.6,9.0,20.0,2,2 eggs curry,non-veg,Both,1,0,0,1,1,0,0,0
+Anda Curry (Low Fat Version),Curries,Lunch,230,14.0,10.0,10.0,2,2 eggs curry,non-veg,Both,1,1,0,1,1,0,0,1
+Anda Curry (With Brown Rice),Curries,Lunch,297,14.0,12.0,20.0,2,2 eggs curry,non-veg,Both,1,0,0,1,1,0,0,0
+Anda Curry (With Salad),Curries,Lunch,284,14.7,10.5,20.0,2,2 eggs curry,non-veg,Both,1,0,0,1,1,0,0,0
+Egg Fried Rice (Small Portion),Rice Dishes,Lunch,228,8.4,33.0,7.2,2,1 plate,non-veg,Both,0,1,0,0,0,1,0,1
+Egg Fried Rice (Large Portion),Rice Dishes,Lunch,570,21.0,82.5,18.0,2,1 plate,non-veg,Both,0,0,1,1,0,1,0,0
+Egg Fried Rice (Extra Protein),Rice Dishes,Lunch,418,19.6,49.5,12.0,2,1 plate,non-veg,Both,0,0,1,1,0,1,0,0
+Egg Fried Rice (Low Fat Version),Rice Dishes,Lunch,323,14.0,55.0,6.0,2,1 plate,non-veg,Both,0,0,0,1,0,1,0,1
+Egg Fried Rice (With Brown Rice),Rice Dishes,Lunch,418,14.0,66.0,12.0,2,1 plate,non-veg,Both,0,0,1,1,0,1,0,0
+Egg Fried Rice (With Salad),Rice Dishes,Lunch,399,14.7,57.8,12.0,2,1 plate,non-veg,Both,0,0,1,1,0,1,0,0
+Grilled Chicken Breast (Small Portion),Chicken,Lunch,99,18.6,0.0,2.4,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Grilled Chicken Breast (Large Portion),Chicken,Lunch,248,46.5,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Chicken Breast (Extra Protein),Chicken,Lunch,182,43.4,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Chicken Breast (Low Fat Version),Chicken,Lunch,140,31.0,0.0,2.0,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Grilled Chicken Breast (With Brown Rice),Chicken,Lunch,182,31.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Chicken Breast (With Salad),Chicken,Lunch,173,32.6,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Chicken (Small Portion),Chicken,Lunch,90,16.8,0.0,2.4,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Boiled Chicken (Large Portion),Chicken,Lunch,225,42.0,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Chicken (Extra Protein),Chicken,Lunch,165,39.2,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Chicken (Low Fat Version),Chicken,Lunch,128,28.0,0.0,2.0,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Boiled Chicken (With Brown Rice),Chicken,Lunch,165,28.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Boiled Chicken (With Salad),Chicken,Lunch,158,29.4,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Chicken Tikka (Small Portion),Chicken,Dinner,132,18.0,3.0,5.4,1,4 pieces,non-veg,Pakistani,1,0,0,0,0,1,0,0
+Chicken Tikka (Large Portion),Chicken,Dinner,330,45.0,7.5,13.5,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Tikka (Extra Protein),Chicken,Dinner,242,42.0,4.5,9.0,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Tikka (Low Fat Version),Chicken,Dinner,187,30.0,5.0,4.5,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Tikka (With Brown Rice),Chicken,Dinner,242,30.0,6.0,9.0,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Tikka (With Salad),Chicken,Dinner,231,31.5,5.2,9.0,1,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Seekh Kebab (Small Portion),Chicken,Dinner,144,16.8,3.6,7.2,1,3 pieces,non-veg,Pakistani,1,0,0,0,0,1,0,0
+Chicken Seekh Kebab (Large Portion),Chicken,Dinner,360,42.0,9.0,18.0,1,3 pieces,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Seekh Kebab (Extra Protein),Chicken,Dinner,264,39.2,5.4,12.0,1,3 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Seekh Kebab (Low Fat Version),Chicken,Dinner,204,28.0,6.0,6.0,1,3 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Seekh Kebab (With Brown Rice),Chicken,Dinner,264,28.0,7.2,12.0,1,3 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Seekh Kebab (With Salad),Chicken,Dinner,252,29.4,6.3,12.0,1,3 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Karahi (Small Portion),Curries,Dinner,192,16.8,4.8,12.0,2,1 serving,non-veg,Pakistani,1,1,0,1,1,1,0,0
+Chicken Karahi (Large Portion),Curries,Dinner,480,42.0,12.0,30.0,2,1 serving,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Karahi (Extra Protein),Curries,Dinner,352,39.2,7.2,20.0,2,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Karahi (Low Fat Version),Curries,Dinner,272,28.0,8.0,10.0,2,1 serving,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Karahi (With Brown Rice),Curries,Dinner,352,28.0,9.6,20.0,2,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Karahi (With Salad),Curries,Dinner,336,29.4,8.4,20.0,2,1 serving,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Chicken Jalfrezi (Small Portion),Curries,Dinner,168,15.6,7.2,9.0,3,1 serving,non-veg,Both,1,1,0,1,1,1,1,1
+Chicken Jalfrezi (Large Portion),Curries,Dinner,420,39.0,18.0,22.5,3,1 serving,non-veg,Both,1,0,1,1,1,1,0,0
+Chicken Jalfrezi (Extra Protein),Curries,Dinner,308,36.4,10.8,15.0,3,1 serving,non-veg,Both,1,0,0,1,1,1,0,0
+Chicken Jalfrezi (Low Fat Version),Curries,Dinner,238,26.0,12.0,7.5,3,1 serving,non-veg,Both,1,1,0,1,1,1,1,1
+Chicken Jalfrezi (With Brown Rice),Curries,Dinner,308,26.0,14.4,15.0,3,1 serving,non-veg,Both,1,0,0,1,1,1,0,0
+Chicken Jalfrezi (With Salad),Curries,Dinner,294,27.3,12.6,15.0,3,1 serving,non-veg,Both,1,0,0,1,1,1,1,0
+Chicken Biryani (Small Portion),Rice Dishes,Lunch,240,15.0,30.0,7.2,2,1 plate,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Biryani (Large Portion),Rice Dishes,Lunch,600,37.5,75.0,18.0,2,1 plate,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Biryani (Extra Protein),Rice Dishes,Lunch,440,35.0,45.0,12.0,2,1 plate,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Biryani (Low Fat Version),Rice Dishes,Lunch,340,25.0,50.0,6.0,2,1 plate,non-veg,Pakistani,1,0,0,1,1,1,0,1
+Chicken Biryani (With Brown Rice),Rice Dishes,Lunch,440,25.0,60.0,12.0,2,1 plate,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Biryani (With Salad),Rice Dishes,Lunch,420,26.2,52.5,12.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Pulao (Small Portion),Rice Dishes,Lunch,216,13.2,28.8,6.0,2,1 plate,non-veg,Pakistani,1,1,0,0,1,1,0,1
+Chicken Pulao (Large Portion),Rice Dishes,Lunch,540,33.0,72.0,15.0,2,1 plate,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Chicken Pulao (Extra Protein),Rice Dishes,Lunch,396,30.8,43.2,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Pulao (Low Fat Version),Rice Dishes,Lunch,306,22.0,48.0,5.0,2,1 plate,non-veg,Pakistani,1,0,0,1,1,1,0,1
+Chicken Pulao (With Brown Rice),Rice Dishes,Lunch,396,22.0,57.6,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Pulao (With Salad),Rice Dishes,Lunch,378,23.1,50.4,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Saag (Small Portion),Curries,Dinner,156,15.0,4.8,9.0,4,1 bowl,non-veg,Pakistani,1,1,0,1,1,1,1,1
+Chicken Saag (Large Portion),Curries,Dinner,390,37.5,12.0,22.5,4,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Saag (Extra Protein),Curries,Dinner,286,35.0,7.2,15.0,4,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,1,0
+Chicken Saag (Low Fat Version),Curries,Dinner,221,25.0,8.0,7.5,4,1 bowl,non-veg,Pakistani,1,1,0,1,1,1,1,1
+Chicken Saag (With Brown Rice),Curries,Dinner,286,25.0,9.6,15.0,4,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,1,0
+Chicken Saag (With Salad),Curries,Dinner,273,26.2,8.4,15.0,4,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,1,0
+Chicken Korma (Small Portion),Curries,Dinner,228,15.6,7.2,15.6,2,1 serving,non-veg,Both,0,0,0,1,0,1,0,0
+Chicken Korma (Large Portion),Curries,Dinner,570,39.0,18.0,39.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Korma (Extra Protein),Curries,Dinner,418,36.4,10.8,26.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Korma (Low Fat Version),Curries,Dinner,323,26.0,12.0,13.0,2,1 serving,non-veg,Both,0,0,0,1,0,1,0,0
+Chicken Korma (With Brown Rice),Curries,Dinner,418,26.0,14.4,26.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Korma (With Salad),Curries,Dinner,399,27.3,12.6,26.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Soup (Small Portion),Soups,Dinner,72,10.8,3.6,1.8,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Soup (Large Portion),Soups,Dinner,180,27.0,9.0,4.5,1,1 bowl,non-veg,Both,1,0,0,1,0,1,0,0
+Chicken Soup (Extra Protein),Soups,Dinner,132,25.2,5.4,3.0,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Soup (Low Fat Version),Soups,Dinner,102,18.0,6.0,1.5,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Soup (With Brown Rice),Soups,Dinner,132,18.0,7.2,3.0,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Soup (With Salad),Soups,Dinner,126,18.9,6.3,3.0,1,1 bowl,non-veg,Both,1,0,0,0,0,1,0,0
+Chicken Shami Kebab (Small Portion),Chicken,Snack,108,9.6,6.0,5.4,2,2 pieces,non-veg,Pakistani,1,1,0,0,1,1,0,1
+Chicken Shami Kebab (Large Portion),Chicken,Snack,270,24.0,15.0,13.5,2,2 pieces,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Chicken Shami Kebab (Extra Protein),Chicken,Snack,198,22.4,9.0,9.0,2,2 pieces,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Shami Kebab (Low Fat Version),Chicken,Snack,153,16.0,10.0,4.5,2,2 pieces,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Shami Kebab (With Brown Rice),Chicken,Snack,198,16.0,12.0,9.0,2,2 pieces,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Shami Kebab (With Salad),Chicken,Snack,189,16.8,10.5,9.0,2,2 pieces,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Chicken Boti (Small Portion),Chicken,Dinner,120,16.8,1.2,5.4,0,4 pieces,non-veg,Pakistani,1,0,0,0,0,1,0,0
+Chicken Boti (Large Portion),Chicken,Dinner,300,42.0,3.0,13.5,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Boti (Extra Protein),Chicken,Dinner,220,39.2,1.8,9.0,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Boti (Low Fat Version),Chicken,Dinner,170,28.0,2.0,4.5,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Boti (With Brown Rice),Chicken,Dinner,220,28.0,2.4,9.0,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Boti (With Salad),Chicken,Dinner,210,29.4,2.1,9.0,0,4 pieces,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Chicken Chargha (Small Portion),Chicken,Dinner,252,24.0,4.8,15.6,1,0.5 chicken,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Chargha (Large Portion),Chicken,Dinner,630,60.0,12.0,39.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Chargha (Extra Protein),Chicken,Dinner,462,56.0,7.2,26.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Chargha (Low Fat Version),Chicken,Dinner,357,40.0,8.0,13.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Chargha (With Brown Rice),Chicken,Dinner,462,40.0,9.6,26.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Chargha (With Salad),Chicken,Dinner,441,42.0,8.4,26.0,1,0.5 chicken,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Murgh Cholay (Small Portion),Curries,Lunch,210,16.8,18.0,8.4,6,1 serving,non-veg,Pakistani,1,1,0,1,1,0,1,1
+Murgh Cholay (Large Portion),Curries,Lunch,525,42.0,45.0,21.0,6,1 serving,non-veg,Pakistani,1,0,1,1,0,0,0,0
+Murgh Cholay (Extra Protein),Curries,Lunch,385,39.2,27.0,14.0,6,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Murgh Cholay (Low Fat Version),Curries,Lunch,298,28.0,30.0,7.0,6,1 serving,non-veg,Pakistani,1,0,0,1,1,1,1,1
+Murgh Cholay (With Brown Rice),Curries,Lunch,385,28.0,36.0,14.0,6,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Murgh Cholay (With Salad),Curries,Lunch,368,29.4,31.5,14.0,6,1 serving,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Chicken Handi (Small Portion),Curries,Dinner,204,16.2,6.0,13.2,2,1 serving,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Handi (Large Portion),Curries,Dinner,510,40.5,15.0,33.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Handi (Extra Protein),Curries,Dinner,374,37.8,9.0,22.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Handi (Low Fat Version),Curries,Dinner,289,27.0,10.0,11.0,2,1 serving,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Handi (With Brown Rice),Curries,Dinner,374,27.0,12.0,22.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Handi (With Salad),Curries,Dinner,357,28.4,10.5,22.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+BBQ Chicken (Small Portion),Chicken,Dinner,150,18.0,1.8,7.8,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+BBQ Chicken (Large Portion),Chicken,Dinner,375,45.0,4.5,19.5,0,150g,non-veg,Both,1,0,1,1,0,1,0,0
+BBQ Chicken (Extra Protein),Chicken,Dinner,275,42.0,2.7,13.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+BBQ Chicken (Low Fat Version),Chicken,Dinner,212,30.0,3.0,6.5,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+BBQ Chicken (With Brown Rice),Chicken,Dinner,275,30.0,3.6,13.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+BBQ Chicken (With Salad),Chicken,Dinner,262,31.5,3.2,13.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Chicken Chapli Kebab (Small Portion),Chicken,Dinner,168,14.4,4.8,10.8,2,2 pieces,non-veg,Pakistani,0,1,0,1,0,1,0,0
+Chicken Chapli Kebab (Large Portion),Chicken,Dinner,420,36.0,12.0,27.0,2,2 pieces,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Chapli Kebab (Extra Protein),Chicken,Dinner,308,33.6,7.2,18.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Chapli Kebab (Low Fat Version),Chicken,Dinner,238,24.0,8.0,9.0,2,2 pieces,non-veg,Pakistani,0,1,0,1,0,1,0,1
+Chicken Chapli Kebab (With Brown Rice),Chicken,Dinner,308,24.0,9.6,18.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Chapli Kebab (With Salad),Chicken,Dinner,294,25.2,8.4,18.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Chicken Makhni (Small Portion),Curries,Dinner,216,14.4,8.4,14.4,2,1 serving,non-veg,Both,0,0,0,1,0,1,0,0
+Chicken Makhni (Large Portion),Curries,Dinner,540,36.0,21.0,36.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Makhni (Extra Protein),Curries,Dinner,396,33.6,12.6,24.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Makhni (Low Fat Version),Curries,Dinner,306,24.0,14.0,12.0,2,1 serving,non-veg,Both,0,0,0,1,0,1,0,0
+Chicken Makhni (With Brown Rice),Curries,Dinner,396,24.0,16.8,24.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Chicken Makhni (With Salad),Curries,Dinner,378,25.2,14.7,24.0,2,1 serving,non-veg,Both,0,0,1,1,0,1,0,0
+Tandoori Chicken (Small Portion),Chicken,Dinner,138,19.2,2.4,5.4,1,2 pieces,non-veg,Both,1,0,0,0,0,1,0,0
+Tandoori Chicken (Large Portion),Chicken,Dinner,345,48.0,6.0,13.5,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Tandoori Chicken (Extra Protein),Chicken,Dinner,253,44.8,3.6,9.0,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Tandoori Chicken (Low Fat Version),Chicken,Dinner,196,32.0,4.0,4.5,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Tandoori Chicken (With Brown Rice),Chicken,Dinner,253,32.0,4.8,9.0,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Tandoori Chicken (With Salad),Chicken,Dinner,242,33.6,4.2,9.0,1,2 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish (Small Portion),Fish,Dinner,108,18.0,0.0,3.6,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Grilled Fish (Large Portion),Fish,Dinner,270,45.0,0.0,9.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish (Extra Protein),Fish,Dinner,198,42.0,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish (Low Fat Version),Fish,Dinner,153,30.0,0.0,3.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish (With Brown Rice),Fish,Dinner,198,30.0,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Grilled Fish (With Salad),Fish,Dinner,189,31.5,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Tawa Fish (Small Portion),Fish,Dinner,144,16.8,3.0,7.2,1,150g,non-veg,Pakistani,1,0,0,0,0,1,0,0
+Tawa Fish (Large Portion),Fish,Dinner,360,42.0,7.5,18.0,1,150g,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Tawa Fish (Extra Protein),Fish,Dinner,264,39.2,4.5,12.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Tawa Fish (Low Fat Version),Fish,Dinner,204,28.0,5.0,6.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Tawa Fish (With Brown Rice),Fish,Dinner,264,28.0,6.0,12.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Tawa Fish (With Salad),Fish,Dinner,252,29.4,5.2,12.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Fish Curry (Small Portion),Fish,Dinner,156,15.6,4.8,8.4,2,1 bowl,non-veg,Both,1,1,0,1,1,1,0,1
+Fish Curry (Large Portion),Fish,Dinner,390,39.0,12.0,21.0,2,1 bowl,non-veg,Both,1,0,1,1,1,1,0,0
+Fish Curry (Extra Protein),Fish,Dinner,286,36.4,7.2,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,1,0,0
+Fish Curry (Low Fat Version),Fish,Dinner,221,26.0,8.0,7.0,2,1 bowl,non-veg,Both,1,1,0,1,1,1,0,1
+Fish Curry (With Brown Rice),Fish,Dinner,286,26.0,9.6,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,1,0,0
+Fish Curry (With Salad),Fish,Dinner,273,27.3,8.4,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,1,0,0
+Fish Biryani (Small Portion),Rice Dishes,Lunch,228,14.4,28.8,6.0,2,1 plate,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Fish Biryani (Large Portion),Rice Dishes,Lunch,570,36.0,72.0,15.0,2,1 plate,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Fish Biryani (Extra Protein),Rice Dishes,Lunch,418,33.6,43.2,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Fish Biryani (Low Fat Version),Rice Dishes,Lunch,323,24.0,48.0,5.0,2,1 plate,non-veg,Pakistani,1,0,0,1,1,1,0,1
+Fish Biryani (With Brown Rice),Rice Dishes,Lunch,418,24.0,57.6,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Fish Biryani (With Salad),Rice Dishes,Lunch,399,25.2,50.4,10.0,2,1 plate,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Steamed Fish (Small Portion),Fish,Dinner,90,16.8,0.0,2.4,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Steamed Fish (Large Portion),Fish,Dinner,225,42.0,0.0,6.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Steamed Fish (Extra Protein),Fish,Dinner,165,39.2,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Steamed Fish (Low Fat Version),Fish,Dinner,128,28.0,0.0,2.0,0,150g,non-veg,Both,1,0,0,0,0,1,0,0
+Steamed Fish (With Brown Rice),Fish,Dinner,165,28.0,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Steamed Fish (With Salad),Fish,Dinner,158,29.4,0.0,4.0,0,150g,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka (Small Portion),Fish,Dinner,120,15.6,2.4,5.4,1,3 pieces,non-veg,Both,1,0,0,0,0,1,0,0
+Fish Tikka (Large Portion),Fish,Dinner,300,39.0,6.0,13.5,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka (Extra Protein),Fish,Dinner,220,36.4,3.6,9.0,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka (Low Fat Version),Fish,Dinner,170,26.0,4.0,4.5,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka (With Brown Rice),Fish,Dinner,220,26.0,4.8,9.0,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Fish Tikka (With Salad),Fish,Dinner,210,27.3,4.2,9.0,1,3 pieces,non-veg,Both,1,0,0,1,0,1,0,0
+Prawn Curry (Small Portion),Fish,Dinner,144,13.2,6.0,8.4,2,1 bowl,non-veg,Both,1,1,0,0,1,0,0,1
+Prawn Curry (Large Portion),Fish,Dinner,360,33.0,15.0,21.0,2,1 bowl,non-veg,Both,1,0,1,1,1,0,0,0
+Prawn Curry (Extra Protein),Fish,Dinner,264,30.8,9.0,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,0,0,0
+Prawn Curry (Low Fat Version),Fish,Dinner,204,22.0,10.0,7.0,2,1 bowl,non-veg,Both,1,1,0,1,1,0,0,1
+Prawn Curry (With Brown Rice),Fish,Dinner,264,22.0,12.0,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,0,0,0
+Prawn Curry (With Salad),Fish,Dinner,252,23.1,10.5,14.0,2,1 bowl,non-veg,Both,1,0,0,1,1,0,0,0
+Grilled Prawns (Small Portion),Fish,Dinner,90,14.4,1.2,3.0,0,10 prawns,non-veg,Both,1,0,0,0,0,0,0,0
+Grilled Prawns (Large Portion),Fish,Dinner,225,36.0,3.0,7.5,0,10 prawns,non-veg,Both,1,0,0,1,0,0,0,0
+Grilled Prawns (Extra Protein),Fish,Dinner,165,33.6,1.8,5.0,0,10 prawns,non-veg,Both,1,0,0,1,0,0,0,0
+Grilled Prawns (Low Fat Version),Fish,Dinner,128,24.0,2.0,2.5,0,10 prawns,non-veg,Both,1,0,0,0,0,0,0,0
+Grilled Prawns (With Brown Rice),Fish,Dinner,165,24.0,2.4,5.0,0,10 prawns,non-veg,Both,1,0,0,1,0,0,0,0
+Grilled Prawns (With Salad),Fish,Dinner,158,25.2,2.1,5.0,0,10 prawns,non-veg,Both,1,0,0,1,0,0,0,0
+Rohu Fish Fry (Small Portion),Fish,Dinner,168,15.6,3.6,9.6,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Rohu Fish Fry (Large Portion),Fish,Dinner,420,39.0,9.0,24.0,1,150g,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Rohu Fish Fry (Extra Protein),Fish,Dinner,308,36.4,5.4,16.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Rohu Fish Fry (Low Fat Version),Fish,Dinner,238,26.0,6.0,8.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Rohu Fish Fry (With Brown Rice),Fish,Dinner,308,26.0,7.2,16.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Rohu Fish Fry (With Salad),Fish,Dinner,294,27.3,6.3,16.0,1,150g,non-veg,Pakistani,1,0,0,1,0,1,0,0
+Singhara Fish Curry (Small Portion),Fish,Dinner,150,14.4,4.8,8.4,2,1 bowl,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Singhara Fish Curry (Large Portion),Fish,Dinner,375,36.0,12.0,21.0,2,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Singhara Fish Curry (Extra Protein),Fish,Dinner,275,33.6,7.2,14.0,2,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Singhara Fish Curry (Low Fat Version),Fish,Dinner,212,24.0,8.0,7.0,2,1 bowl,non-veg,Pakistani,1,1,0,1,1,1,0,1
+Singhara Fish Curry (With Brown Rice),Fish,Dinner,275,24.0,9.6,14.0,2,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Singhara Fish Curry (With Salad),Fish,Dinner,262,25.2,8.4,14.0,2,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,0,0
+Mutton Karahi (Small Portion),Curries,Dinner,252,18.0,3.6,19.2,1,1 serving,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Mutton Karahi (Large Portion),Curries,Dinner,630,45.0,9.0,48.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Karahi (Extra Protein),Curries,Dinner,462,42.0,5.4,32.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Karahi (Low Fat Version),Curries,Dinner,357,30.0,6.0,16.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Karahi (With Brown Rice),Curries,Dinner,462,30.0,7.2,32.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Karahi (With Salad),Curries,Dinner,441,31.5,6.3,32.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Nihari (Small Portion),Curries,Breakfast,288,20.4,8.4,20.4,2,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Nihari (Large Portion),Curries,Breakfast,720,51.0,21.0,51.0,2,1 bowl,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Beef Nihari (Extra Protein),Curries,Breakfast,528,47.6,12.6,34.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Nihari (Low Fat Version),Curries,Breakfast,408,34.0,14.0,17.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Nihari (With Brown Rice),Curries,Breakfast,528,34.0,16.8,34.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Nihari (With Salad),Curries,Breakfast,504,35.7,14.7,34.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Biryani (Small Portion),Rice Dishes,Lunch,288,16.8,30.0,13.2,2,1 plate,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Mutton Biryani (Large Portion),Rice Dishes,Lunch,720,42.0,75.0,33.0,2,1 plate,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Mutton Biryani (Extra Protein),Rice Dishes,Lunch,528,39.2,45.0,22.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Biryani (Low Fat Version),Rice Dishes,Lunch,408,28.0,50.0,11.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Mutton Biryani (With Brown Rice),Rice Dishes,Lunch,528,28.0,60.0,22.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Biryani (With Salad),Rice Dishes,Lunch,504,29.4,52.5,22.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Biryani (Small Portion),Rice Dishes,Lunch,276,15.6,30.0,12.0,2,1 plate,non-veg,Pakistani,0,1,0,1,0,1,0,0
+Beef Biryani (Large Portion),Rice Dishes,Lunch,690,39.0,75.0,30.0,2,1 plate,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Beef Biryani (Extra Protein),Rice Dishes,Lunch,506,36.4,45.0,20.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Biryani (Low Fat Version),Rice Dishes,Lunch,391,26.0,50.0,10.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Beef Biryani (With Brown Rice),Rice Dishes,Lunch,506,26.0,60.0,20.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Biryani (With Salad),Rice Dishes,Lunch,483,27.3,52.5,20.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Haleem (Small Portion),Stews,Lunch,228,16.8,18.0,9.6,5,1 bowl,non-veg,Pakistani,1,1,0,1,1,1,1,1
+Haleem (Large Portion),Stews,Lunch,570,42.0,45.0,24.0,5,1 bowl,non-veg,Pakistani,1,0,1,1,0,1,0,0
+Haleem (Extra Protein),Stews,Lunch,418,39.2,27.0,16.0,5,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Haleem (Low Fat Version),Stews,Lunch,323,28.0,30.0,8.0,5,1 bowl,non-veg,Pakistani,1,0,0,1,1,1,0,1
+Haleem (With Brown Rice),Stews,Lunch,418,28.0,36.0,16.0,5,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Haleem (With Salad),Stews,Lunch,399,29.4,31.5,16.0,5,1 bowl,non-veg,Pakistani,1,0,1,1,1,1,0,0
+Beef Karahi (Small Portion),Curries,Dinner,264,19.2,3.6,20.4,1,1 serving,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Karahi (Large Portion),Curries,Dinner,660,48.0,9.0,51.0,1,1 serving,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Beef Karahi (Extra Protein),Curries,Dinner,484,44.8,5.4,34.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Karahi (Low Fat Version),Curries,Dinner,374,32.0,6.0,17.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Karahi (With Brown Rice),Curries,Dinner,484,32.0,7.2,34.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Karahi (With Salad),Curries,Dinner,462,33.6,6.3,34.0,1,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Mutton Pulao (Small Portion),Rice Dishes,Lunch,264,15.6,28.8,10.8,2,1 plate,non-veg,Pakistani,0,1,0,1,0,1,0,0
+Mutton Pulao (Large Portion),Rice Dishes,Lunch,660,39.0,72.0,27.0,2,1 plate,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Mutton Pulao (Extra Protein),Rice Dishes,Lunch,484,36.4,43.2,18.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Mutton Pulao (Low Fat Version),Rice Dishes,Lunch,374,26.0,48.0,9.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Mutton Pulao (With Brown Rice),Rice Dishes,Lunch,484,26.0,57.6,18.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Mutton Pulao (With Salad),Rice Dishes,Lunch,462,27.3,50.4,18.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Seekh Kebab (Small Portion),Meat,Dinner,168,14.4,4.8,10.8,2,3 pieces,non-veg,Pakistani,0,1,0,1,0,0,0,0
+Seekh Kebab (Large Portion),Meat,Dinner,420,36.0,12.0,27.0,2,3 pieces,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Seekh Kebab (Extra Protein),Meat,Dinner,308,33.6,7.2,18.0,2,3 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Seekh Kebab (Low Fat Version),Meat,Dinner,238,24.0,8.0,9.0,2,3 pieces,non-veg,Pakistani,0,1,0,1,0,0,0,1
+Seekh Kebab (With Brown Rice),Meat,Dinner,308,24.0,9.6,18.0,2,3 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Seekh Kebab (With Salad),Meat,Dinner,294,25.2,8.4,18.0,2,3 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Kofta Curry (Small Portion),Curries,Dinner,216,15.6,7.2,14.4,2,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Kofta Curry (Large Portion),Curries,Dinner,540,39.0,18.0,36.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Kofta Curry (Extra Protein),Curries,Dinner,396,36.4,10.8,24.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Kofta Curry (Low Fat Version),Curries,Dinner,306,26.0,12.0,12.0,2,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Kofta Curry (With Brown Rice),Curries,Dinner,396,26.0,14.4,24.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Kofta Curry (With Salad),Curries,Dinner,378,27.3,12.6,24.0,2,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Paya Soup (Small Portion),Soups,Breakfast,192,14.4,6.0,13.2,1,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Paya Soup (Large Portion),Soups,Breakfast,480,36.0,15.0,33.0,1,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Paya Soup (Extra Protein),Soups,Breakfast,352,33.6,9.0,22.0,1,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Paya Soup (Low Fat Version),Soups,Breakfast,272,24.0,10.0,11.0,1,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Paya Soup (With Brown Rice),Soups,Breakfast,352,24.0,12.0,22.0,1,1 bowl,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Paya Soup (With Salad),Soups,Breakfast,336,25.2,10.5,22.0,1,1 bowl,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Lamb Chops (Small Portion),Meat,Dinner,210,16.8,0.0,15.6,0,3 pieces,non-veg,Both,0,0,0,1,0,0,0,0
+Lamb Chops (Large Portion),Meat,Dinner,525,42.0,0.0,39.0,0,3 pieces,non-veg,Both,0,0,1,1,0,0,0,0
+Lamb Chops (Extra Protein),Meat,Dinner,385,39.2,0.0,26.0,0,3 pieces,non-veg,Both,0,0,1,1,0,0,0,0
+Lamb Chops (Low Fat Version),Meat,Dinner,298,28.0,0.0,13.0,0,3 pieces,non-veg,Both,0,0,0,1,0,0,0,0
+Lamb Chops (With Brown Rice),Meat,Dinner,385,28.0,0.0,26.0,0,3 pieces,non-veg,Both,0,0,1,1,0,0,0,0
+Lamb Chops (With Salad),Meat,Dinner,368,29.4,0.0,26.0,0,3 pieces,non-veg,Both,0,0,1,1,0,0,0,0
+Mutton Rogan Josh (Small Portion),Curries,Dinner,240,16.8,6.0,16.8,2,1 serving,non-veg,Both,0,0,0,1,0,0,0,0
+Mutton Rogan Josh (Large Portion),Curries,Dinner,600,42.0,15.0,42.0,2,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Mutton Rogan Josh (Extra Protein),Curries,Dinner,440,39.2,9.0,28.0,2,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Mutton Rogan Josh (Low Fat Version),Curries,Dinner,340,28.0,10.0,14.0,2,1 serving,non-veg,Both,0,0,0,1,0,0,0,0
+Mutton Rogan Josh (With Brown Rice),Curries,Dinner,440,28.0,12.0,28.0,2,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Mutton Rogan Josh (With Salad),Curries,Dinner,420,29.4,10.5,28.0,2,1 serving,non-veg,Both,0,0,1,1,0,0,0,0
+Achar Gosht (Small Portion),Curries,Dinner,210,16.8,4.8,14.4,2,1 serving,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Achar Gosht (Large Portion),Curries,Dinner,525,42.0,12.0,36.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Achar Gosht (Extra Protein),Curries,Dinner,385,39.2,7.2,24.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Achar Gosht (Low Fat Version),Curries,Dinner,298,28.0,8.0,12.0,2,1 serving,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Achar Gosht (With Brown Rice),Curries,Dinner,385,28.0,9.6,24.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Achar Gosht (With Salad),Curries,Dinner,368,29.4,8.4,24.0,2,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Chapli Kebab (Small Portion),Meat,Dinner,192,15.6,6.0,13.2,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Beef Chapli Kebab (Large Portion),Meat,Dinner,480,39.0,15.0,33.0,2,2 pieces,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Chapli Kebab (Extra Protein),Meat,Dinner,352,36.4,9.0,22.0,2,2 pieces,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Chapli Kebab (Low Fat Version),Meat,Dinner,272,26.0,10.0,11.0,2,2 pieces,non-veg,Pakistani,0,1,0,1,0,0,0,0
+Beef Chapli Kebab (With Brown Rice),Meat,Dinner,352,26.0,12.0,22.0,2,2 pieces,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Beef Chapli Kebab (With Salad),Meat,Dinner,336,27.3,10.5,22.0,2,2 pieces,non-veg,Pakistani,0,0,0,1,0,0,0,0
+Shami Kebab (Small Portion),Meat,Snack,120,9.6,7.2,6.6,3,2 pieces,non-veg,Pakistani,1,1,0,0,1,0,1,1
+Shami Kebab (Large Portion),Meat,Snack,300,24.0,18.0,16.5,3,2 pieces,non-veg,Pakistani,1,0,0,1,1,0,1,0
+Shami Kebab (Extra Protein),Meat,Snack,220,22.4,10.8,11.0,3,2 pieces,non-veg,Pakistani,1,1,0,1,1,0,1,0
+Shami Kebab (Low Fat Version),Meat,Snack,170,16.0,12.0,5.5,3,2 pieces,non-veg,Pakistani,1,1,0,1,1,0,1,1
+Shami Kebab (With Brown Rice),Meat,Snack,220,16.0,14.4,11.0,3,2 pieces,non-veg,Pakistani,1,1,0,1,1,0,1,0
+Shami Kebab (With Salad),Meat,Snack,210,16.8,12.6,11.0,3,2 pieces,non-veg,Pakistani,1,1,0,1,1,0,1,0
+Daal Mash (Small Portion),Dals,Dinner,120,7.2,16.8,3.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Daal Mash (Large Portion),Dals,Dinner,300,18.0,42.0,7.5,8,1 bowl,veg,Pakistani,1,0,0,1,1,1,0,1
+Daal Mash (Extra Protein),Dals,Dinner,220,16.8,25.2,5.0,8,1 bowl,veg,Pakistani,1,1,0,1,1,1,1,1
+Daal Mash (Low Fat Version),Dals,Dinner,170,12.0,28.0,2.5,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Daal Mash (With Brown Rice),Dals,Dinner,220,12.0,33.6,5.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Daal Mash (With Salad),Dals,Dinner,210,12.6,29.4,5.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Daal Chawal (Small Portion),Rice Dishes,Lunch,210,8.4,34.8,3.6,8,1 plate,veg,Pakistani,1,1,0,0,1,1,0,1
+Daal Chawal (Large Portion),Rice Dishes,Lunch,525,21.0,87.0,9.0,8,1 plate,veg,Pakistani,1,0,1,1,0,0,0,0
+Daal Chawal (Extra Protein),Rice Dishes,Lunch,385,19.6,52.2,6.0,8,1 plate,veg,Pakistani,1,0,1,1,1,1,0,0
+Daal Chawal (Low Fat Version),Rice Dishes,Lunch,298,14.0,58.0,3.0,8,1 plate,veg,Pakistani,1,0,0,1,1,1,0,1
+Daal Chawal (With Brown Rice),Rice Dishes,Lunch,385,14.0,69.6,6.0,8,1 plate,veg,Pakistani,1,0,1,1,1,0,0,0
+Daal Chawal (With Salad),Rice Dishes,Lunch,368,14.7,60.9,6.0,8,1 plate,veg,Pakistani,1,0,1,1,1,1,0,0
+Daal Chana (Small Portion),Dals,Lunch,138,8.4,21.6,2.4,10,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Daal Chana (Large Portion),Dals,Lunch,345,21.0,54.0,6.0,10,1 bowl,veg,Pakistani,1,0,0,1,1,1,0,1
+Daal Chana (Extra Protein),Dals,Lunch,253,19.6,32.4,4.0,10,1 bowl,veg,Pakistani,1,1,0,1,1,1,0,1
+Daal Chana (Low Fat Version),Dals,Lunch,196,14.0,36.0,2.0,10,1 bowl,veg,Pakistani,1,1,0,1,1,1,0,1
+Daal Chana (With Brown Rice),Dals,Lunch,253,14.0,43.2,4.0,10,1 bowl,veg,Pakistani,1,1,0,1,1,1,0,1
+Daal Chana (With Salad),Dals,Lunch,242,14.7,37.8,4.0,10,1 bowl,veg,Pakistani,1,1,0,1,1,1,0,1
+Daal Moong (Small Portion),Dals,Dinner,102,7.2,13.2,1.8,8,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Daal Moong (Large Portion),Dals,Dinner,255,18.0,33.0,4.5,8,1 bowl,veg,Both,1,1,0,1,1,1,0,1
+Daal Moong (Extra Protein),Dals,Dinner,187,16.8,19.8,3.0,8,1 bowl,veg,Both,1,1,0,1,1,0,1,1
+Daal Moong (Low Fat Version),Dals,Dinner,144,12.0,22.0,1.5,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Moong (With Brown Rice),Dals,Dinner,187,12.0,26.4,3.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Moong (With Salad),Dals,Dinner,178,12.6,23.1,3.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Masoor (Small Portion),Dals,Dinner,108,7.8,14.4,1.8,9,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Daal Masoor (Large Portion),Dals,Dinner,270,19.5,36.0,4.5,9,1 bowl,veg,Both,1,1,0,1,1,1,0,1
+Daal Masoor (Extra Protein),Dals,Dinner,198,18.2,21.6,3.0,9,1 bowl,veg,Both,1,1,0,1,1,1,1,1
+Daal Masoor (Low Fat Version),Dals,Dinner,153,13.0,24.0,1.5,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Masoor (With Brown Rice),Dals,Dinner,198,13.0,28.8,3.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Masoor (With Salad),Dals,Dinner,189,13.7,25.2,3.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Tarka (Small Portion),Dals,Dinner,126,7.2,16.8,3.6,8,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Daal Tarka (Large Portion),Dals,Dinner,315,18.0,42.0,9.0,8,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Daal Tarka (Extra Protein),Dals,Dinner,231,16.8,25.2,6.0,8,1 bowl,veg,Both,1,1,0,1,1,1,1,1
+Daal Tarka (Low Fat Version),Dals,Dinner,178,12.0,28.0,3.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Tarka (With Brown Rice),Dals,Dinner,231,12.0,33.6,6.0,8,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Daal Tarka (With Salad),Dals,Dinner,220,12.6,29.4,6.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Soup (Small Portion),Soups,Dinner,84,6.0,10.8,1.2,7,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Daal Soup (Large Portion),Soups,Dinner,210,15.0,27.0,3.0,7,1 bowl,veg,Both,1,1,0,1,1,1,1,1
+Daal Soup (Extra Protein),Soups,Dinner,154,14.0,16.2,2.0,7,1 bowl,veg,Both,1,1,0,1,1,0,1,1
+Daal Soup (Low Fat Version),Soups,Dinner,119,10.0,18.0,1.0,7,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Daal Soup (With Brown Rice),Soups,Dinner,154,10.0,21.6,2.0,7,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Daal Soup (With Salad),Soups,Dinner,147,10.5,18.9,2.0,7,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Chana Masala (Small Portion),Dals,Lunch,162,8.4,24.0,3.6,12,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Masala (Large Portion),Dals,Lunch,405,21.0,60.0,9.0,12,1 bowl,veg,Both,1,0,1,1,1,1,0,0
+Chana Masala (Extra Protein),Dals,Lunch,297,19.6,36.0,6.0,12,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Chana Masala (Low Fat Version),Dals,Lunch,230,14.0,40.0,3.0,12,1 bowl,veg,Both,1,1,0,1,1,1,0,1
+Chana Masala (With Brown Rice),Dals,Lunch,297,14.0,48.0,6.0,12,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Chana Masala (With Salad),Dals,Lunch,284,14.7,42.0,6.0,12,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Rajma Chawal (Small Portion),Rice Dishes,Lunch,240,9.6,38.4,3.6,14,1 plate,veg,Indian,1,1,0,0,1,1,0,1
+Rajma Chawal (Large Portion),Rice Dishes,Lunch,600,24.0,96.0,9.0,14,1 plate,veg,Indian,1,0,1,1,0,0,0,0
+Rajma Chawal (Extra Protein),Rice Dishes,Lunch,440,22.4,57.6,6.0,14,1 plate,veg,Indian,1,0,1,1,0,1,0,0
+Rajma Chawal (Low Fat Version),Rice Dishes,Lunch,340,16.0,64.0,3.0,14,1 plate,veg,Indian,1,0,0,1,1,1,0,1
+Rajma Chawal (With Brown Rice),Rice Dishes,Lunch,440,16.0,76.8,6.0,14,1 plate,veg,Indian,1,0,1,1,0,0,0,0
+Rajma Chawal (With Salad),Rice Dishes,Lunch,420,16.8,67.2,6.0,14,1 plate,veg,Indian,1,0,1,1,1,0,0,0
+Rajma (Small Portion),Dals,Lunch,132,8.4,20.4,2.4,12,1 bowl,veg,Indian,1,1,0,0,1,1,1,1
+Rajma (Large Portion),Dals,Lunch,330,21.0,51.0,6.0,12,1 bowl,veg,Indian,1,0,0,1,1,1,0,1
+Rajma (Extra Protein),Dals,Lunch,242,19.6,30.6,4.0,12,1 bowl,veg,Indian,1,1,0,1,1,1,0,1
+Rajma (Low Fat Version),Dals,Lunch,187,14.0,34.0,2.0,12,1 bowl,veg,Indian,1,1,0,1,1,1,0,1
+Rajma (With Brown Rice),Dals,Lunch,242,14.0,40.8,4.0,12,1 bowl,veg,Indian,1,1,0,1,1,1,0,1
+Rajma (With Salad),Dals,Lunch,231,14.7,35.7,4.0,12,1 bowl,veg,Indian,1,1,0,1,1,1,0,1
+Chole Bhature (Small Portion),Street Food,Breakfast,330,9.6,43.2,12.0,10,1 plate,veg,Indian,0,0,0,0,0,1,0,0
+Chole Bhature (Large Portion),Street Food,Breakfast,825,24.0,108.0,30.0,10,1 plate,veg,Indian,0,0,1,0,0,0,0,0
+Chole Bhature (Extra Protein),Street Food,Breakfast,605,22.4,64.8,20.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Bhature (Low Fat Version),Street Food,Breakfast,468,16.0,72.0,10.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Bhature (With Brown Rice),Street Food,Breakfast,605,16.0,86.4,20.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Bhature (With Salad),Street Food,Breakfast,578,16.8,75.6,20.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Kulche (Small Portion),Street Food,Lunch,288,8.4,42.0,8.4,10,1 plate,veg,Indian,0,0,0,0,0,1,0,1
+Chole Kulche (Large Portion),Street Food,Lunch,720,21.0,105.0,21.0,10,1 plate,veg,Indian,0,0,1,0,0,0,0,0
+Chole Kulche (Extra Protein),Street Food,Lunch,528,19.6,63.0,14.0,10,1 plate,veg,Indian,0,0,1,1,0,1,0,0
+Chole Kulche (Low Fat Version),Street Food,Lunch,408,14.0,70.0,7.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Kulche (With Brown Rice),Street Food,Lunch,528,14.0,84.0,14.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Chole Kulche (With Salad),Street Food,Lunch,504,14.7,73.5,14.0,10,1 plate,veg,Indian,0,0,1,1,0,0,0,0
+Masoor Soup (Small Portion),Soups,Dinner,78,6.0,9.6,1.2,6,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Masoor Soup (Large Portion),Soups,Dinner,195,15.0,24.0,3.0,6,1 bowl,veg,Both,1,1,0,1,1,1,1,1
+Masoor Soup (Extra Protein),Soups,Dinner,143,14.0,14.4,2.0,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Masoor Soup (Low Fat Version),Soups,Dinner,110,10.0,16.0,1.0,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Masoor Soup (With Brown Rice),Soups,Dinner,143,10.0,19.2,2.0,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Masoor Soup (With Salad),Soups,Dinner,136,10.5,16.8,2.0,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Moong Dal Soup (Small Portion),Soups,Dinner,72,5.4,9.6,0.6,6,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Moong Dal Soup (Large Portion),Soups,Dinner,180,13.5,24.0,1.5,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Moong Dal Soup (Extra Protein),Soups,Dinner,132,12.6,14.4,1.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Moong Dal Soup (Low Fat Version),Soups,Dinner,102,9.0,16.0,0.5,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Moong Dal Soup (With Brown Rice),Soups,Dinner,132,9.0,19.2,1.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Moong Dal Soup (With Salad),Soups,Dinner,126,9.5,16.8,1.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Chaat (Small Portion),Street Food,Snack,108,5.4,16.8,2.4,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Chaat (Large Portion),Street Food,Snack,270,13.5,42.0,6.0,8,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Chana Chaat (Extra Protein),Street Food,Snack,198,12.6,25.2,4.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Chaat (Low Fat Version),Street Food,Snack,153,9.0,28.0,2.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chana Chaat (With Brown Rice),Street Food,Snack,198,9.0,33.6,4.0,8,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Chana Chaat (With Salad),Street Food,Snack,189,9.5,29.4,4.0,8,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Chana (Small Portion),Curries,Lunch,156,6.0,24.0,3.6,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Aloo Chana (Large Portion),Curries,Lunch,390,15.0,60.0,9.0,8,1 bowl,veg,Pakistani,1,0,1,1,1,1,0,0
+Aloo Chana (Extra Protein),Curries,Lunch,286,14.0,36.0,6.0,8,1 bowl,veg,Pakistani,1,0,0,1,1,1,0,1
+Aloo Chana (Low Fat Version),Curries,Lunch,221,10.0,40.0,3.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Aloo Chana (With Brown Rice),Curries,Lunch,286,10.0,48.0,6.0,8,1 bowl,veg,Pakistani,1,0,0,0,1,1,0,1
+Aloo Chana (With Salad),Curries,Lunch,273,10.5,42.0,6.0,8,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Saag Dal (Small Portion),Dals,Dinner,114,7.2,14.4,3.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Saag Dal (Large Portion),Dals,Dinner,285,18.0,36.0,7.5,9,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Saag Dal (Extra Protein),Dals,Dinner,209,16.8,21.6,5.0,9,1 bowl,veg,Both,1,1,0,1,1,1,1,1
+Saag Dal (Low Fat Version),Dals,Dinner,162,12.0,24.0,2.5,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Saag Dal (With Brown Rice),Dals,Dinner,209,12.0,28.8,5.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Saag Dal (With Salad),Dals,Dinner,200,12.6,25.2,5.0,9,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry) (Small Portion),Vegetables,Dinner,78,3.6,8.4,3.6,5,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Palak (Spinach Curry) (Large Portion),Vegetables,Dinner,195,9.0,21.0,9.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry) (Extra Protein),Vegetables,Dinner,143,8.4,12.6,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry) (Low Fat Version),Vegetables,Dinner,110,6.0,14.0,3.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry) (With Brown Rice),Vegetables,Dinner,143,6.0,16.8,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Palak (Spinach Curry) (With Salad),Vegetables,Dinner,136,6.3,14.7,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Bhindi (Okra) (Small Portion),Vegetables,Lunch,60,1.8,8.4,2.4,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Bhindi (Okra) (Large Portion),Vegetables,Lunch,150,4.5,21.0,6.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Bhindi (Okra) (Extra Protein),Vegetables,Lunch,110,4.2,12.6,4.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Bhindi (Okra) (Low Fat Version),Vegetables,Lunch,85,3.0,14.0,2.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Bhindi (Okra) (With Brown Rice),Vegetables,Lunch,110,3.0,16.8,4.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Bhindi (Okra) (With Salad),Vegetables,Lunch,105,3.2,14.7,4.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Aloo Palak (Small Portion),Vegetables,Dinner,108,3.0,15.6,4.2,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Palak (Large Portion),Vegetables,Dinner,270,7.5,39.0,10.5,5,1 bowl,veg,Both,1,1,0,0,1,1,0,0
+Aloo Palak (Extra Protein),Vegetables,Dinner,198,7.0,23.4,7.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Palak (Low Fat Version),Vegetables,Dinner,153,5.0,26.0,3.5,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Palak (With Brown Rice),Vegetables,Dinner,198,5.0,31.2,7.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Aloo Palak (With Salad),Vegetables,Dinner,189,5.2,27.3,7.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Vegetable Curry (Small Portion),Vegetables,Dinner,90,2.4,12.0,3.6,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mixed Vegetable Curry (Large Portion),Vegetables,Dinner,225,6.0,30.0,9.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Vegetable Curry (Extra Protein),Vegetables,Dinner,165,5.6,18.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mixed Vegetable Curry (Low Fat Version),Vegetables,Dinner,128,4.0,20.0,3.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Vegetable Curry (With Brown Rice),Vegetables,Dinner,165,4.0,24.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Vegetable Curry (With Salad),Vegetables,Dinner,158,4.2,21.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Gajar Matar (Small Portion),Vegetables,Lunch,78,2.4,10.8,2.4,5,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Gajar Matar (Large Portion),Vegetables,Lunch,195,6.0,27.0,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Gajar Matar (Extra Protein),Vegetables,Lunch,143,5.6,16.2,4.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Gajar Matar (Low Fat Version),Vegetables,Lunch,110,4.0,18.0,2.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Gajar Matar (With Brown Rice),Vegetables,Lunch,143,4.0,21.6,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Gajar Matar (With Salad),Vegetables,Lunch,136,4.2,18.9,4.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Tinda Curry (Small Portion),Vegetables,Dinner,66,1.8,8.4,2.4,4,1 bowl,veg,Pakistani,1,1,0,0,0,0,1,1
+Tinda Curry (Large Portion),Vegetables,Dinner,165,4.5,21.0,6.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Tinda Curry (Extra Protein),Vegetables,Dinner,121,4.2,12.6,4.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Tinda Curry (Low Fat Version),Vegetables,Dinner,94,3.0,14.0,2.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Tinda Curry (With Brown Rice),Vegetables,Dinner,121,3.0,16.8,4.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Tinda Curry (With Salad),Vegetables,Dinner,116,3.2,14.7,4.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,0,1,1
+Aloo Gobi (Small Portion),Vegetables,Lunch,96,2.4,13.2,3.6,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Aloo Gobi (Large Portion),Vegetables,Lunch,240,6.0,33.0,9.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Aloo Gobi (Extra Protein),Vegetables,Lunch,176,5.6,19.8,6.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Aloo Gobi (Low Fat Version),Vegetables,Lunch,136,4.0,22.0,3.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Gobi (With Brown Rice),Vegetables,Lunch,176,4.0,26.4,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Aloo Gobi (With Salad),Vegetables,Lunch,168,4.2,23.1,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Karela (Bitter Gourd) (Small Portion),Vegetables,Dinner,54,1.8,7.2,1.8,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Karela (Bitter Gourd) (Large Portion),Vegetables,Dinner,135,4.5,18.0,4.5,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Karela (Bitter Gourd) (Extra Protein),Vegetables,Dinner,99,4.2,10.8,3.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Karela (Bitter Gourd) (Low Fat Version),Vegetables,Dinner,76,3.0,12.0,1.5,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Karela (Bitter Gourd) (With Brown Rice),Vegetables,Dinner,99,3.0,14.4,3.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Karela (Bitter Gourd) (With Salad),Vegetables,Dinner,94,3.2,12.6,3.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Baingan Bharta (Small Portion),Vegetables,Dinner,84,1.8,10.8,3.6,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Baingan Bharta (Large Portion),Vegetables,Dinner,210,4.5,27.0,9.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Baingan Bharta (Extra Protein),Vegetables,Dinner,154,4.2,16.2,6.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Baingan Bharta (Low Fat Version),Vegetables,Dinner,119,3.0,18.0,3.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Baingan Bharta (With Brown Rice),Vegetables,Dinner,154,3.0,21.6,6.0,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Baingan Bharta (With Salad),Vegetables,Dinner,147,3.2,18.9,6.0,5,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lauki (Bottle Gourd) (Small Portion),Vegetables,Dinner,48,1.2,7.2,1.2,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Lauki (Bottle Gourd) (Large Portion),Vegetables,Dinner,120,3.0,18.0,3.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lauki (Bottle Gourd) (Extra Protein),Vegetables,Dinner,88,2.8,10.8,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lauki (Bottle Gourd) (Low Fat Version),Vegetables,Dinner,68,2.0,12.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Lauki (Bottle Gourd) (With Brown Rice),Vegetables,Dinner,88,2.0,14.4,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lauki (Bottle Gourd) (With Salad),Vegetables,Dinner,84,2.1,12.6,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mushroom Matar (Small Portion),Vegetables,Lunch,96,3.6,10.8,4.2,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mushroom Matar (Large Portion),Vegetables,Lunch,240,9.0,27.0,10.5,4,1 bowl,veg,Both,1,1,0,0,1,1,1,0
+Mushroom Matar (Extra Protein),Vegetables,Lunch,176,8.4,16.2,7.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mushroom Matar (Low Fat Version),Vegetables,Lunch,136,6.0,18.0,3.5,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Mushroom Matar (With Brown Rice),Vegetables,Lunch,176,6.0,21.6,7.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mushroom Matar (With Salad),Vegetables,Lunch,168,6.3,18.9,7.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Paneer Bhurji (Small Portion),Paneer,Breakfast,156,10.8,4.8,10.8,2,1 serving,veg,Indian,1,1,0,0,1,0,0,0
+Paneer Bhurji (Large Portion),Paneer,Breakfast,390,27.0,12.0,27.0,2,1 serving,veg,Indian,1,0,1,1,1,0,0,0
+Paneer Bhurji (Extra Protein),Paneer,Breakfast,286,25.2,7.2,18.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Paneer Bhurji (Low Fat Version),Paneer,Breakfast,221,18.0,8.0,9.0,2,1 serving,veg,Indian,1,1,0,1,1,0,0,1
+Paneer Bhurji (With Brown Rice),Paneer,Breakfast,286,18.0,9.6,18.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Paneer Bhurji (With Salad),Paneer,Breakfast,273,18.9,8.4,18.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Grilled Paneer (Small Portion),Paneer,Dinner,144,9.6,3.6,10.8,1,100g,veg,Indian,1,0,0,0,0,0,0,0
+Grilled Paneer (Large Portion),Paneer,Dinner,360,24.0,9.0,27.0,1,100g,veg,Indian,1,0,1,1,0,0,0,0
+Grilled Paneer (Extra Protein),Paneer,Dinner,264,22.4,5.4,18.0,1,100g,veg,Indian,1,0,0,1,0,0,0,0
+Grilled Paneer (Low Fat Version),Paneer,Dinner,204,16.0,6.0,9.0,1,100g,veg,Indian,1,0,0,1,0,0,0,0
+Grilled Paneer (With Brown Rice),Paneer,Dinner,264,16.0,7.2,18.0,1,100g,veg,Indian,1,0,0,1,0,0,0,0
+Grilled Paneer (With Salad),Paneer,Dinner,252,16.8,6.3,18.0,1,100g,veg,Indian,1,0,0,1,0,0,0,0
+Palak Paneer (Small Portion),Paneer,Dinner,168,9.6,7.2,12.0,4,1 bowl,veg,Indian,1,1,0,0,1,1,1,0
+Palak Paneer (Large Portion),Paneer,Dinner,420,24.0,18.0,30.0,4,1 bowl,veg,Indian,1,0,1,1,1,1,0,0
+Palak Paneer (Extra Protein),Paneer,Dinner,308,22.4,10.8,20.0,4,1 bowl,veg,Indian,1,0,0,1,1,1,0,0
+Palak Paneer (Low Fat Version),Paneer,Dinner,238,16.0,12.0,10.0,4,1 bowl,veg,Indian,1,1,0,1,1,1,1,1
+Palak Paneer (With Brown Rice),Paneer,Dinner,308,16.0,14.4,20.0,4,1 bowl,veg,Indian,1,0,0,1,1,1,0,0
+Palak Paneer (With Salad),Paneer,Dinner,294,16.8,12.6,20.0,4,1 bowl,veg,Indian,1,0,0,1,1,1,1,0
+Matar Paneer (Small Portion),Paneer,Dinner,180,8.4,12.0,10.8,5,1 bowl,veg,Indian,1,1,0,0,1,0,1,0
+Matar Paneer (Large Portion),Paneer,Dinner,450,21.0,30.0,27.0,5,1 bowl,veg,Indian,1,0,0,1,0,0,0,0
+Matar Paneer (Extra Protein),Paneer,Dinner,330,19.6,18.0,18.0,5,1 bowl,veg,Indian,1,0,0,1,1,0,0,0
+Matar Paneer (Low Fat Version),Paneer,Dinner,255,14.0,20.0,9.0,5,1 bowl,veg,Indian,1,1,0,1,1,1,1,1
+Matar Paneer (With Brown Rice),Paneer,Dinner,330,14.0,24.0,18.0,5,1 bowl,veg,Indian,1,0,0,1,1,1,0,0
+Matar Paneer (With Salad),Paneer,Dinner,315,14.7,21.0,18.0,5,1 bowl,veg,Indian,1,0,0,1,1,1,0,0
+Paneer Tikka (Small Portion),Paneer,Snack,132,8.4,4.8,9.6,2,4 pieces,veg,Indian,1,1,0,0,1,0,0,1
+Paneer Tikka (Large Portion),Paneer,Snack,330,21.0,12.0,24.0,2,4 pieces,veg,Indian,1,0,0,1,1,0,0,0
+Paneer Tikka (Extra Protein),Paneer,Snack,242,19.6,7.2,16.0,2,4 pieces,veg,Indian,1,0,0,1,1,0,0,0
+Paneer Tikka (Low Fat Version),Paneer,Snack,187,14.0,8.0,8.0,2,4 pieces,veg,Indian,1,1,0,1,1,0,0,1
+Paneer Tikka (With Brown Rice),Paneer,Snack,242,14.0,9.6,16.0,2,4 pieces,veg,Indian,1,0,0,1,1,0,0,0
+Paneer Tikka (With Salad),Paneer,Snack,231,14.7,8.4,16.0,2,4 pieces,veg,Indian,1,0,0,1,1,0,0,0
+Shahi Paneer (Small Portion),Paneer,Dinner,216,8.4,10.8,16.8,2,1 bowl,veg,Indian,0,0,0,0,0,0,0,0
+Shahi Paneer (Large Portion),Paneer,Dinner,540,21.0,27.0,42.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Shahi Paneer (Extra Protein),Paneer,Dinner,396,19.6,16.2,28.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Shahi Paneer (Low Fat Version),Paneer,Dinner,306,14.0,18.0,14.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Shahi Paneer (With Brown Rice),Paneer,Dinner,396,14.0,21.6,28.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Shahi Paneer (With Salad),Paneer,Dinner,378,14.7,18.9,28.0,2,1 bowl,veg,Indian,0,0,0,1,0,0,0,0
+Tofu Bhurji (Small Portion),Tofu,Breakfast,96,8.4,3.6,6.0,2,1 serving,veg,Indian,1,1,0,0,1,0,0,1
+Tofu Bhurji (Large Portion),Tofu,Breakfast,240,21.0,9.0,15.0,2,1 serving,veg,Indian,1,0,0,1,1,0,0,0
+Tofu Bhurji (Extra Protein),Tofu,Breakfast,176,19.6,5.4,10.0,2,1 serving,veg,Indian,1,1,0,1,1,0,0,1
+Tofu Bhurji (Low Fat Version),Tofu,Breakfast,136,14.0,6.0,5.0,2,1 serving,veg,Indian,1,1,0,0,1,0,0,1
+Tofu Bhurji (With Brown Rice),Tofu,Breakfast,176,14.0,7.2,10.0,2,1 serving,veg,Indian,1,1,0,1,1,0,0,1
+Tofu Bhurji (With Salad),Tofu,Breakfast,168,14.7,6.3,10.0,2,1 serving,veg,Indian,1,1,0,1,1,0,0,1
+Greek Salad (Small Portion),Salads,Lunch,72,2.4,6.0,4.8,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Greek Salad (Large Portion),Salads,Lunch,180,6.0,15.0,12.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,0
+Greek Salad (Extra Protein),Salads,Lunch,132,5.6,9.0,8.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Greek Salad (Low Fat Version),Salads,Lunch,102,4.0,10.0,4.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Greek Salad (With Brown Rice),Salads,Lunch,132,4.0,12.0,8.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Greek Salad (With Salad),Salads,Lunch,126,4.2,10.5,8.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Raita (Cucumber) (Small Portion),Salads,Lunch,42,2.4,4.8,1.2,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Cucumber) (Large Portion),Salads,Lunch,105,6.0,12.0,3.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Cucumber) (Extra Protein),Salads,Lunch,77,5.6,7.2,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Cucumber) (Low Fat Version),Salads,Lunch,60,4.0,8.0,1.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Cucumber) (With Brown Rice),Salads,Lunch,77,4.0,9.6,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Cucumber) (With Salad),Salads,Lunch,74,4.2,8.4,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Kachumber Salad (Small Portion),Salads,Lunch,36,1.2,6.0,0.6,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Kachumber Salad (Large Portion),Salads,Lunch,90,3.0,15.0,1.5,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Kachumber Salad (Extra Protein),Salads,Lunch,66,2.8,9.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Kachumber Salad (Low Fat Version),Salads,Lunch,51,2.0,10.0,0.5,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Kachumber Salad (With Brown Rice),Salads,Lunch,66,2.0,12.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Kachumber Salad (With Salad),Salads,Lunch,63,2.1,10.5,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Sprouted Moong Salad (Small Portion),Salads,Breakfast,48,3.6,7.2,0.6,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Sprouted Moong Salad (Large Portion),Salads,Breakfast,120,9.0,18.0,1.5,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Sprouted Moong Salad (Extra Protein),Salads,Breakfast,88,8.4,10.8,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Sprouted Moong Salad (Low Fat Version),Salads,Breakfast,68,6.0,12.0,0.5,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Sprouted Moong Salad (With Brown Rice),Salads,Breakfast,88,6.0,14.4,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Sprouted Moong Salad (With Salad),Salads,Breakfast,84,6.3,12.6,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Chickpea Salad (Small Portion),Salads,Lunch,96,4.8,14.4,2.4,6,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Chickpea Salad (Large Portion),Salads,Lunch,240,12.0,36.0,6.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Chickpea Salad (Extra Protein),Salads,Lunch,176,11.2,21.6,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chickpea Salad (Low Fat Version),Salads,Lunch,136,8.0,24.0,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chickpea Salad (With Brown Rice),Salads,Lunch,176,8.0,28.8,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chickpea Salad (With Salad),Salads,Lunch,168,8.4,25.2,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Plain Rice (Small Portion),Rice Dishes,Lunch,120,2.4,26.4,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Plain Rice (Large Portion),Rice Dishes,Lunch,300,6.0,66.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Plain Rice (Extra Protein),Rice Dishes,Lunch,220,5.6,39.6,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Plain Rice (Low Fat Version),Rice Dishes,Lunch,170,4.0,44.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Plain Rice (With Brown Rice),Rice Dishes,Lunch,220,4.0,52.8,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Plain Rice (With Salad),Rice Dishes,Lunch,210,4.2,46.2,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Brown Rice (Small Portion),Rice Dishes,Lunch,129,3.0,26.4,1.2,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Brown Rice (Large Portion),Rice Dishes,Lunch,322,7.5,66.0,3.0,3,1 cup,veg,Both,1,0,0,0,1,0,0,1
+Brown Rice (Extra Protein),Rice Dishes,Lunch,237,7.0,39.6,2.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Brown Rice (Low Fat Version),Rice Dishes,Lunch,183,5.0,44.0,1.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Brown Rice (With Brown Rice),Rice Dishes,Lunch,237,5.0,52.8,2.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Brown Rice (With Salad),Rice Dishes,Lunch,226,5.2,46.2,2.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Vegetable Biryani (Small Portion),Rice Dishes,Lunch,186,4.8,31.2,4.8,4,1 plate,veg,Both,1,1,0,0,1,1,0,1
+Vegetable Biryani (Large Portion),Rice Dishes,Lunch,465,12.0,78.0,12.0,4,1 plate,veg,Both,1,0,1,0,0,0,0,0
+Vegetable Biryani (Extra Protein),Rice Dishes,Lunch,341,11.2,46.8,8.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Vegetable Biryani (Low Fat Version),Rice Dishes,Lunch,264,8.0,52.0,4.0,4,1 plate,veg,Both,1,1,0,0,1,1,0,1
+Vegetable Biryani (With Brown Rice),Rice Dishes,Lunch,341,8.0,62.4,8.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Vegetable Biryani (With Salad),Rice Dishes,Lunch,326,8.4,54.6,8.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Peas Pulao (Small Portion),Rice Dishes,Lunch,168,4.8,30.0,3.0,4,1 plate,veg,Both,1,1,0,0,1,1,1,1
+Peas Pulao (Large Portion),Rice Dishes,Lunch,420,12.0,75.0,7.5,4,1 plate,veg,Both,1,0,1,0,1,0,0,0
+Peas Pulao (Extra Protein),Rice Dishes,Lunch,308,11.2,45.0,5.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Peas Pulao (Low Fat Version),Rice Dishes,Lunch,238,8.0,50.0,2.5,4,1 plate,veg,Both,1,1,0,0,1,1,0,1
+Peas Pulao (With Brown Rice),Rice Dishes,Lunch,308,8.0,60.0,5.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Peas Pulao (With Salad),Rice Dishes,Lunch,294,8.4,52.5,5.0,4,1 plate,veg,Both,1,0,0,0,1,1,0,1
+Khichdi (Small Portion),Rice Dishes,Dinner,132,5.4,22.8,2.4,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Khichdi (Large Portion),Rice Dishes,Dinner,330,13.5,57.0,6.0,5,1 bowl,veg,Both,1,0,0,0,1,1,0,1
+Khichdi (Extra Protein),Rice Dishes,Dinner,242,12.6,34.2,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Khichdi (Low Fat Version),Rice Dishes,Dinner,187,9.0,38.0,2.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Khichdi (With Brown Rice),Rice Dishes,Dinner,242,9.0,45.6,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Khichdi (With Salad),Rice Dishes,Dinner,231,9.5,39.9,4.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Moong Dal Khichdi (Small Portion),Rice Dishes,Dinner,120,6.0,20.4,2.4,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Moong Dal Khichdi (Large Portion),Rice Dishes,Dinner,300,15.0,51.0,6.0,6,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Moong Dal Khichdi (Extra Protein),Rice Dishes,Dinner,220,14.0,30.6,4.0,6,1 bowl,veg,Both,1,1,0,1,1,1,0,1
+Moong Dal Khichdi (Low Fat Version),Rice Dishes,Dinner,170,10.0,34.0,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Moong Dal Khichdi (With Brown Rice),Rice Dishes,Dinner,220,10.0,40.8,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Moong Dal Khichdi (With Salad),Rice Dishes,Dinner,210,10.5,35.7,4.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice (Small Portion),Rice Dishes,Lunch,144,2.4,27.6,2.4,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice (Large Portion),Rice Dishes,Lunch,360,6.0,69.0,6.0,2,1 cup,veg,Both,1,0,1,0,1,0,0,0
+Jeera Rice (Extra Protein),Rice Dishes,Lunch,264,5.6,41.4,4.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice (Low Fat Version),Rice Dishes,Lunch,204,4.0,46.0,2.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice (With Brown Rice),Rice Dishes,Lunch,264,4.0,55.2,4.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Jeera Rice (With Salad),Rice Dishes,Lunch,252,4.2,48.3,4.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Sindhi Biryani (Small Portion),Rice Dishes,Lunch,252,15.6,28.8,9.0,2,1 plate,non-veg,Pakistani,0,1,0,1,0,1,0,1
+Sindhi Biryani (Large Portion),Rice Dishes,Lunch,630,39.0,72.0,22.5,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Sindhi Biryani (Extra Protein),Rice Dishes,Lunch,462,36.4,43.2,15.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Sindhi Biryani (Low Fat Version),Rice Dishes,Lunch,357,26.0,48.0,7.5,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Sindhi Biryani (With Brown Rice),Rice Dishes,Lunch,462,26.0,57.6,15.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Sindhi Biryani (With Salad),Rice Dishes,Lunch,441,27.3,50.4,15.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Hyderabadi Biryani (Small Portion),Rice Dishes,Lunch,270,16.8,30.0,9.6,2,1 plate,non-veg,Indian,0,1,0,1,0,1,0,1
+Hyderabadi Biryani (Large Portion),Rice Dishes,Lunch,675,42.0,75.0,24.0,2,1 plate,non-veg,Indian,0,0,1,0,0,0,0,0
+Hyderabadi Biryani (Extra Protein),Rice Dishes,Lunch,495,39.2,45.0,16.0,2,1 plate,non-veg,Indian,0,0,1,1,0,1,0,0
+Hyderabadi Biryani (Low Fat Version),Rice Dishes,Lunch,382,28.0,50.0,8.0,2,1 plate,non-veg,Indian,0,0,1,1,0,1,0,0
+Hyderabadi Biryani (With Brown Rice),Rice Dishes,Lunch,495,28.0,60.0,16.0,2,1 plate,non-veg,Indian,0,0,1,1,0,1,0,0
+Hyderabadi Biryani (With Salad),Rice Dishes,Lunch,472,29.4,52.5,16.0,2,1 plate,non-veg,Indian,0,0,1,1,0,1,0,0
+Yakhni Pulao (Small Portion),Rice Dishes,Lunch,228,13.2,27.6,7.2,2,1 plate,non-veg,Pakistani,0,1,0,0,0,1,0,1
+Yakhni Pulao (Large Portion),Rice Dishes,Lunch,570,33.0,69.0,18.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Yakhni Pulao (Extra Protein),Rice Dishes,Lunch,418,30.8,41.4,12.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Yakhni Pulao (Low Fat Version),Rice Dishes,Lunch,323,22.0,46.0,6.0,2,1 plate,non-veg,Pakistani,0,0,0,1,0,1,0,1
+Yakhni Pulao (With Brown Rice),Rice Dishes,Lunch,418,22.0,55.2,12.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Yakhni Pulao (With Salad),Rice Dishes,Lunch,399,23.1,48.3,12.0,2,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Kabuli Pulao (Small Portion),Rice Dishes,Lunch,252,12.0,31.2,8.4,3,1 plate,non-veg,Pakistani,0,1,0,0,0,1,0,1
+Kabuli Pulao (Large Portion),Rice Dishes,Lunch,630,30.0,78.0,21.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Kabuli Pulao (Extra Protein),Rice Dishes,Lunch,462,28.0,46.8,14.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Kabuli Pulao (Low Fat Version),Rice Dishes,Lunch,357,20.0,52.0,7.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Kabuli Pulao (With Brown Rice),Rice Dishes,Lunch,462,20.0,62.4,14.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Kabuli Pulao (With Salad),Rice Dishes,Lunch,441,21.0,54.6,14.0,3,1 plate,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chapati (1) (Small Portion),Bread & Roti,Any,48,1.8,9.6,0.6,2,1 chapati,veg,Both,1,1,0,0,0,0,0,1
+Chapati (1) (Large Portion),Bread & Roti,Any,120,4.5,24.0,1.5,2,1 chapati,veg,Both,1,1,0,0,1,1,0,1
+Chapati (1) (Extra Protein),Bread & Roti,Any,88,4.2,14.4,1.0,2,1 chapati,veg,Both,1,1,0,0,1,0,0,1
+Chapati (1) (Low Fat Version),Bread & Roti,Any,68,3.0,16.0,0.5,2,1 chapati,veg,Both,1,1,0,0,0,0,0,1
+Chapati (1) (With Brown Rice),Bread & Roti,Any,88,3.0,19.2,1.0,2,1 chapati,veg,Both,1,1,0,0,1,0,0,1
+Chapati (1) (With Salad),Bread & Roti,Any,84,3.2,16.8,1.0,2,1 chapati,veg,Both,1,1,0,0,1,0,0,1
+Whole Wheat Roti (1) (Small Portion),Bread & Roti,Any,42,1.8,8.4,0.6,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Whole Wheat Roti (1) (Large Portion),Bread & Roti,Any,105,4.5,21.0,1.5,2,1 roti,veg,Both,1,1,0,0,1,1,0,1
+Whole Wheat Roti (1) (Extra Protein),Bread & Roti,Any,77,4.2,12.6,1.0,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Whole Wheat Roti (1) (Low Fat Version),Bread & Roti,Any,60,3.0,14.0,0.5,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Whole Wheat Roti (1) (With Brown Rice),Bread & Roti,Any,77,3.0,16.8,1.0,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Whole Wheat Roti (1) (With Salad),Bread & Roti,Any,74,3.2,14.7,1.0,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Multigrain Roti (1) (Small Portion),Bread & Roti,Any,45,2.4,7.8,1.2,3,1 roti,veg,Both,1,1,0,0,0,0,1,1
+Multigrain Roti (1) (Large Portion),Bread & Roti,Any,112,6.0,19.5,3.0,3,1 roti,veg,Both,1,1,0,0,1,0,1,1
+Multigrain Roti (1) (Extra Protein),Bread & Roti,Any,82,5.6,11.7,2.0,3,1 roti,veg,Both,1,1,0,0,1,0,1,1
+Multigrain Roti (1) (Low Fat Version),Bread & Roti,Any,64,4.0,13.0,1.0,3,1 roti,veg,Both,1,1,0,0,0,0,1,1
+Multigrain Roti (1) (With Brown Rice),Bread & Roti,Any,82,4.0,15.6,2.0,3,1 roti,veg,Both,1,1,0,0,1,0,1,1
+Multigrain Roti (1) (With Salad),Bread & Roti,Any,79,4.2,13.7,2.0,3,1 roti,veg,Both,1,1,0,0,0,0,1,1
+Aloo Paratha (Small Portion),Bread & Roti,Breakfast,228,4.8,33.6,8.4,5,1 paratha,veg,Both,0,1,0,0,0,1,0,1
+Aloo Paratha (Large Portion),Bread & Roti,Breakfast,570,12.0,84.0,21.0,5,1 paratha,veg,Both,0,0,1,0,0,0,0,0
+Aloo Paratha (Extra Protein),Bread & Roti,Breakfast,418,11.2,50.4,14.0,5,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Aloo Paratha (Low Fat Version),Bread & Roti,Breakfast,323,8.0,56.0,7.0,5,1 paratha,veg,Both,0,0,0,0,0,1,0,1
+Aloo Paratha (With Brown Rice),Bread & Roti,Breakfast,418,8.0,67.2,14.0,5,1 paratha,veg,Both,0,0,1,0,0,0,0,0
+Aloo Paratha (With Salad),Bread & Roti,Breakfast,399,8.4,58.8,14.0,5,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Plain Paratha (Small Portion),Bread & Roti,Breakfast,180,3.6,25.2,7.2,3,1 paratha,veg,Both,0,1,0,0,0,1,1,1
+Plain Paratha (Large Portion),Bread & Roti,Breakfast,450,9.0,63.0,18.0,3,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Plain Paratha (Extra Protein),Bread & Roti,Breakfast,330,8.4,37.8,12.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Plain Paratha (Low Fat Version),Bread & Roti,Breakfast,255,6.0,42.0,6.0,3,1 paratha,veg,Both,0,1,0,0,0,1,0,1
+Plain Paratha (With Brown Rice),Bread & Roti,Breakfast,330,6.0,50.4,12.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Plain Paratha (With Salad),Bread & Roti,Breakfast,315,6.3,44.1,12.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Missi Roti (Small Portion),Bread & Roti,Breakfast,108,4.8,16.8,3.0,5,1 roti,veg,Pakistani,1,1,0,0,1,0,1,1
+Missi Roti (Large Portion),Bread & Roti,Breakfast,270,12.0,42.0,7.5,5,1 roti,veg,Pakistani,1,1,0,0,1,1,0,1
+Missi Roti (Extra Protein),Bread & Roti,Breakfast,198,11.2,25.2,5.0,5,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Missi Roti (Low Fat Version),Bread & Roti,Breakfast,153,8.0,28.0,2.5,5,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Missi Roti (With Brown Rice),Bread & Roti,Breakfast,198,8.0,33.6,5.0,5,1 roti,veg,Pakistani,1,1,0,0,1,1,0,1
+Missi Roti (With Salad),Bread & Roti,Breakfast,189,8.4,29.4,5.0,5,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Naan (1) (Small Portion),Bread & Roti,Any,156,4.8,28.8,2.4,2,1 naan,veg,Both,0,1,0,0,0,1,0,1
+Naan (1) (Large Portion),Bread & Roti,Any,390,12.0,72.0,6.0,2,1 naan,veg,Both,0,0,1,0,0,0,0,0
+Naan (1) (Extra Protein),Bread & Roti,Any,286,11.2,43.2,4.0,2,1 naan,veg,Both,0,0,0,0,0,1,0,1
+Naan (1) (Low Fat Version),Bread & Roti,Any,221,8.0,48.0,2.0,2,1 naan,veg,Both,0,1,0,0,0,1,0,1
+Naan (1) (With Brown Rice),Bread & Roti,Any,286,8.0,57.6,4.0,2,1 naan,veg,Both,0,0,0,0,0,1,0,1
+Naan (1) (With Salad),Bread & Roti,Any,273,8.4,50.4,4.0,2,1 naan,veg,Both,0,1,0,0,0,1,0,1
+Tandoori Roti (Small Portion),Bread & Roti,Any,60,2.4,10.8,1.2,2,1 roti,veg,Both,1,1,0,0,0,0,0,1
+Tandoori Roti (Large Portion),Bread & Roti,Any,150,6.0,27.0,3.0,2,1 roti,veg,Both,1,1,0,0,1,1,0,1
+Tandoori Roti (Extra Protein),Bread & Roti,Any,110,5.6,16.2,2.0,2,1 roti,veg,Both,1,1,0,0,1,0,0,1
+Tandoori Roti (Low Fat Version),Bread & Roti,Any,85,4.0,18.0,1.0,2,1 roti,veg,Both,1,1,0,0,1,0,0,1
+Tandoori Roti (With Brown Rice),Bread & Roti,Any,110,4.0,21.6,2.0,2,1 roti,veg,Both,1,1,0,0,1,1,0,1
+Tandoori Roti (With Salad),Bread & Roti,Any,105,4.2,18.9,2.0,2,1 roti,veg,Both,1,1,0,0,1,0,0,1
+Puri (1) (Small Portion),Bread & Roti,Breakfast,96,1.8,13.2,4.2,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Puri (1) (Large Portion),Bread & Roti,Breakfast,240,4.5,33.0,10.5,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Puri (1) (Extra Protein),Bread & Roti,Breakfast,176,4.2,19.8,7.0,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Puri (1) (Low Fat Version),Bread & Roti,Breakfast,136,3.0,22.0,3.5,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Puri (1) (With Brown Rice),Bread & Roti,Breakfast,176,3.0,26.4,7.0,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Puri (1) (With Salad),Bread & Roti,Breakfast,168,3.2,23.1,7.0,1,1 puri,veg,Indian,0,0,0,0,0,0,0,0
+Halwa Puri (Small Portion),Street Food,Breakfast,330,4.8,48.0,13.2,4,1 plate,veg,Pakistani,0,0,0,0,0,1,0,0
+Halwa Puri (Large Portion),Street Food,Breakfast,825,12.0,120.0,33.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Halwa Puri (Extra Protein),Street Food,Breakfast,605,11.2,72.0,22.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Halwa Puri (Low Fat Version),Street Food,Breakfast,468,8.0,80.0,11.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Halwa Puri (With Brown Rice),Street Food,Breakfast,605,8.0,96.0,22.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Halwa Puri (With Salad),Street Food,Breakfast,578,8.4,84.0,22.0,4,1 plate,veg,Pakistani,0,0,1,0,0,0,0,0
+Lachha Paratha (Small Portion),Bread & Roti,Breakfast,192,4.2,26.4,7.8,3,1 paratha,veg,Both,0,1,0,0,0,1,1,1
+Lachha Paratha (Large Portion),Bread & Roti,Breakfast,480,10.5,66.0,19.5,3,1 paratha,veg,Both,0,0,1,0,0,0,0,0
+Lachha Paratha (Extra Protein),Bread & Roti,Breakfast,352,9.8,39.6,13.0,3,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Lachha Paratha (Low Fat Version),Bread & Roti,Breakfast,272,7.0,44.0,6.5,3,1 paratha,veg,Both,0,1,0,0,0,1,0,1
+Lachha Paratha (With Brown Rice),Bread & Roti,Breakfast,352,7.0,52.8,13.0,3,1 paratha,veg,Both,0,0,1,0,0,1,0,0
+Lachha Paratha (With Salad),Bread & Roti,Breakfast,336,7.4,46.2,13.0,3,1 paratha,veg,Both,0,0,0,0,0,1,0,0
+Besan Roti (Small Portion),Bread & Roti,Breakfast,96,4.2,14.4,3.0,4,1 roti,veg,Pakistani,1,1,0,0,1,0,1,1
+Besan Roti (Large Portion),Bread & Roti,Breakfast,240,10.5,36.0,7.5,4,1 roti,veg,Pakistani,1,1,0,0,1,1,0,1
+Besan Roti (Extra Protein),Bread & Roti,Breakfast,176,9.8,21.6,5.0,4,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Besan Roti (Low Fat Version),Bread & Roti,Breakfast,136,7.0,24.0,2.5,4,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Besan Roti (With Brown Rice),Bread & Roti,Breakfast,176,7.0,28.8,5.0,4,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Besan Roti (With Salad),Bread & Roti,Breakfast,168,7.4,25.2,5.0,4,1 roti,veg,Pakistani,1,1,0,0,1,1,1,1
+Oats with Banana (Small Portion),Breakfast,Breakfast,150,4.8,26.4,3.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Oats with Banana (Large Portion),Breakfast,Breakfast,375,12.0,66.0,7.5,6,1 bowl,veg,Both,1,0,1,0,1,1,0,0
+Oats with Banana (Extra Protein),Breakfast,Breakfast,275,11.2,39.6,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oats with Banana (Low Fat Version),Breakfast,Breakfast,212,8.0,44.0,2.5,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oats with Banana (With Brown Rice),Breakfast,Breakfast,275,8.0,52.8,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oats with Banana (With Salad),Breakfast,Breakfast,262,8.4,46.2,5.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oatmeal with Milk (Small Portion),Breakfast,Breakfast,168,6.0,27.6,3.6,5,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Oatmeal with Milk (Large Portion),Breakfast,Breakfast,420,15.0,69.0,9.0,5,1 bowl,veg,Both,1,0,1,1,1,1,0,0
+Oatmeal with Milk (Extra Protein),Breakfast,Breakfast,308,14.0,41.4,6.0,5,1 bowl,veg,Both,1,0,0,1,1,1,0,1
+Oatmeal with Milk (Low Fat Version),Breakfast,Breakfast,238,10.0,46.0,3.0,5,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oatmeal with Milk (With Brown Rice),Breakfast,Breakfast,308,10.0,55.2,6.0,5,1 bowl,veg,Both,1,0,0,0,1,1,0,1
+Oatmeal with Milk (With Salad),Breakfast,Breakfast,294,10.5,48.3,6.0,5,1 bowl,veg,Both,1,0,0,0,1,1,0,1
+Oats with Nuts (Small Portion),Breakfast,Breakfast,192,6.0,25.2,7.2,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Oats with Nuts (Large Portion),Breakfast,Breakfast,480,15.0,63.0,18.0,6,1 bowl,veg,Both,1,0,1,1,0,1,0,0
+Oats with Nuts (Extra Protein),Breakfast,Breakfast,352,14.0,37.8,12.0,6,1 bowl,veg,Both,1,0,0,1,1,1,0,0
+Oats with Nuts (Low Fat Version),Breakfast,Breakfast,272,10.0,42.0,6.0,6,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Oats with Nuts (With Brown Rice),Breakfast,Breakfast,352,10.0,50.4,12.0,6,1 bowl,veg,Both,1,0,1,0,1,1,0,0
+Oats with Nuts (With Salad),Breakfast,Breakfast,336,10.5,44.1,12.0,6,1 bowl,veg,Both,1,0,0,0,1,1,0,0
+Doodh Dalia (Milk Porridge) (Small Portion),Breakfast,Breakfast,132,5.4,21.6,3.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,1,1
+Doodh Dalia (Milk Porridge) (Large Portion),Breakfast,Breakfast,330,13.5,54.0,7.5,4,1 bowl,veg,Pakistani,1,0,0,0,1,1,0,1
+Doodh Dalia (Milk Porridge) (Extra Protein),Breakfast,Breakfast,242,12.6,32.4,5.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Doodh Dalia (Milk Porridge) (Low Fat Version),Breakfast,Breakfast,187,9.0,36.0,2.5,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Doodh Dalia (Milk Porridge) (With Brown Rice),Breakfast,Breakfast,242,9.0,43.2,5.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Doodh Dalia (Milk Porridge) (With Salad),Breakfast,Breakfast,231,9.5,37.8,5.0,4,1 bowl,veg,Pakistani,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge (Small Portion),Breakfast,Breakfast,120,3.0,22.8,2.4,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge (Large Portion),Breakfast,Breakfast,300,7.5,57.0,6.0,2,1 bowl,veg,Both,1,0,0,0,1,1,0,1
+Semolina (Suji) Porridge (Extra Protein),Breakfast,Breakfast,220,7.0,34.2,4.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge (Low Fat Version),Breakfast,Breakfast,170,5.0,38.0,2.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge (With Brown Rice),Breakfast,Breakfast,220,5.0,45.6,4.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Semolina (Suji) Porridge (With Salad),Breakfast,Breakfast,210,5.2,39.9,4.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Besan Chilla (Small Portion),Breakfast,Breakfast,108,6.0,13.2,3.6,5,2 pieces,veg,Indian,1,1,0,0,1,0,1,1
+Besan Chilla (Large Portion),Breakfast,Breakfast,270,15.0,33.0,9.0,5,2 pieces,veg,Indian,1,1,0,1,1,1,0,1
+Besan Chilla (Extra Protein),Breakfast,Breakfast,198,14.0,19.8,6.0,5,2 pieces,veg,Indian,1,1,0,1,1,0,1,1
+Besan Chilla (Low Fat Version),Breakfast,Breakfast,153,10.0,22.0,3.0,5,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Besan Chilla (With Brown Rice),Breakfast,Breakfast,198,10.0,26.4,6.0,5,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Besan Chilla (With Salad),Breakfast,Breakfast,189,10.5,23.1,6.0,5,2 pieces,veg,Indian,1,1,0,0,1,1,1,1
+Poha (Small Portion),Breakfast,Breakfast,120,2.4,21.6,3.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,1,1
+Poha (Large Portion),Breakfast,Breakfast,300,6.0,54.0,7.5,3,1 bowl,veg,Indian,1,0,0,0,1,1,0,1
+Poha (Extra Protein),Breakfast,Breakfast,220,5.6,32.4,5.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Poha (Low Fat Version),Breakfast,Breakfast,170,4.0,36.0,2.5,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Poha (With Brown Rice),Breakfast,Breakfast,220,4.0,43.2,5.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Poha (With Salad),Breakfast,Breakfast,210,4.2,37.8,5.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Upma (Small Portion),Breakfast,Breakfast,132,3.0,22.8,3.6,3,1 bowl,veg,Indian,1,1,0,0,1,1,1,1
+Upma (Large Portion),Breakfast,Breakfast,330,7.5,57.0,9.0,3,1 bowl,veg,Indian,1,0,0,0,1,1,0,1
+Upma (Extra Protein),Breakfast,Breakfast,242,7.0,34.2,6.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Upma (Low Fat Version),Breakfast,Breakfast,187,5.0,38.0,3.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Upma (With Brown Rice),Breakfast,Breakfast,242,5.0,45.6,6.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Upma (With Salad),Breakfast,Breakfast,231,5.2,39.9,6.0,3,1 bowl,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2) (Small Portion),Breakfast,Breakfast,78,2.4,15.6,0.6,2,2 pieces,veg,Indian,1,1,0,0,0,0,0,1
+Idli (2) (Large Portion),Breakfast,Breakfast,195,6.0,39.0,1.5,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2) (Extra Protein),Breakfast,Breakfast,143,5.6,23.4,1.0,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2) (Low Fat Version),Breakfast,Breakfast,110,4.0,26.0,0.5,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2) (With Brown Rice),Breakfast,Breakfast,143,4.0,31.2,1.0,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Idli (2) (With Salad),Breakfast,Breakfast,136,4.2,27.3,1.0,2,2 pieces,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain) (Small Portion),Breakfast,Breakfast,96,2.4,18.0,1.8,2,1 piece,veg,Indian,1,1,0,0,1,0,0,1
+Dosa (Plain) (Large Portion),Breakfast,Breakfast,240,6.0,45.0,4.5,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain) (Extra Protein),Breakfast,Breakfast,176,5.6,27.0,3.0,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain) (Low Fat Version),Breakfast,Breakfast,136,4.0,30.0,1.5,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain) (With Brown Rice),Breakfast,Breakfast,176,4.0,36.0,3.0,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Dosa (Plain) (With Salad),Breakfast,Breakfast,168,4.2,31.5,3.0,2,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Masala Dosa (Small Portion),Breakfast,Breakfast,168,3.6,26.4,5.4,4,1 piece,veg,Indian,1,1,0,0,1,1,1,1
+Masala Dosa (Large Portion),Breakfast,Breakfast,420,9.0,66.0,13.5,4,1 piece,veg,Indian,1,0,1,0,1,0,0,0
+Masala Dosa (Extra Protein),Breakfast,Breakfast,308,8.4,39.6,9.0,4,1 piece,veg,Indian,1,0,0,0,1,1,0,1
+Masala Dosa (Low Fat Version),Breakfast,Breakfast,238,6.0,44.0,4.5,4,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Masala Dosa (With Brown Rice),Breakfast,Breakfast,308,6.0,52.8,9.0,4,1 piece,veg,Indian,1,0,0,0,1,1,0,1
+Masala Dosa (With Salad),Breakfast,Breakfast,294,6.3,46.2,9.0,4,1 piece,veg,Indian,1,0,0,0,1,1,0,1
+Uttapam (Small Portion),Breakfast,Breakfast,132,3.6,21.6,3.6,3,1 piece,veg,Indian,1,1,0,0,1,1,1,1
+Uttapam (Large Portion),Breakfast,Breakfast,330,9.0,54.0,9.0,3,1 piece,veg,Indian,1,0,0,0,1,1,0,1
+Uttapam (Extra Protein),Breakfast,Breakfast,242,8.4,32.4,6.0,3,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Uttapam (Low Fat Version),Breakfast,Breakfast,187,6.0,36.0,3.0,3,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Uttapam (With Brown Rice),Breakfast,Breakfast,242,6.0,43.2,6.0,3,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Uttapam (With Salad),Breakfast,Breakfast,231,6.3,37.8,6.0,3,1 piece,veg,Indian,1,1,0,0,1,1,0,1
+Prata/Paratha with Dahi (Small Portion),Breakfast,Breakfast,228,6.0,31.2,8.4,4,1 serving,veg,Both,0,1,0,0,0,1,0,1
+Prata/Paratha with Dahi (Large Portion),Breakfast,Breakfast,570,15.0,78.0,21.0,4,1 serving,veg,Both,0,0,1,1,0,1,0,0
+Prata/Paratha with Dahi (Extra Protein),Breakfast,Breakfast,418,14.0,46.8,14.0,4,1 serving,veg,Both,0,0,1,1,0,1,0,0
+Prata/Paratha with Dahi (Low Fat Version),Breakfast,Breakfast,323,10.0,52.0,7.0,4,1 serving,veg,Both,0,0,0,0,0,1,0,1
+Prata/Paratha with Dahi (With Brown Rice),Breakfast,Breakfast,418,10.0,62.4,14.0,4,1 serving,veg,Both,0,0,1,0,0,1,0,0
+Prata/Paratha with Dahi (With Salad),Breakfast,Breakfast,399,10.5,54.6,14.0,4,1 serving,veg,Both,0,0,1,0,0,1,0,0
+Greek Yogurt (Small Portion),Eggs & Dairy,Breakfast,60,6.0,3.6,2.4,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Greek Yogurt (Large Portion),Eggs & Dairy,Breakfast,150,15.0,9.0,6.0,0,150g,veg,Both,1,0,0,1,0,1,0,0
+Greek Yogurt (Extra Protein),Eggs & Dairy,Breakfast,110,14.0,5.4,4.0,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Greek Yogurt (Low Fat Version),Eggs & Dairy,Breakfast,85,10.0,6.0,2.0,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Greek Yogurt (With Brown Rice),Eggs & Dairy,Breakfast,110,10.0,7.2,4.0,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Greek Yogurt (With Salad),Eggs & Dairy,Breakfast,105,10.5,6.3,4.0,0,150g,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (Small Portion),Eggs & Dairy,Any,48,3.0,4.8,1.8,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (Large Portion),Eggs & Dairy,Any,120,7.5,12.0,4.5,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (Extra Protein),Eggs & Dairy,Any,88,7.0,7.2,3.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (Low Fat Version),Eggs & Dairy,Any,68,5.0,8.0,1.5,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (With Brown Rice),Eggs & Dairy,Any,88,5.0,9.6,3.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Dahi (Plain Yogurt) (With Salad),Eggs & Dairy,Any,84,5.2,8.4,3.0,0,1 cup,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (Small Portion),Eggs & Dairy,Any,54,4.8,7.2,1.2,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (Large Portion),Eggs & Dairy,Any,135,12.0,18.0,3.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (Extra Protein),Eggs & Dairy,Any,99,11.2,10.8,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (Low Fat Version),Eggs & Dairy,Any,76,8.0,12.0,1.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (With Brown Rice),Eggs & Dairy,Any,99,8.0,14.4,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Low Fat Milk (With Salad),Eggs & Dairy,Any,94,8.4,12.6,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (Small Portion),Eggs & Dairy,Any,90,4.8,7.2,4.8,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (Large Portion),Eggs & Dairy,Any,225,12.0,18.0,12.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (Extra Protein),Eggs & Dairy,Any,165,11.2,10.8,8.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (Low Fat Version),Eggs & Dairy,Any,128,8.0,12.0,4.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (With Brown Rice),Eggs & Dairy,Any,165,8.0,14.4,8.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Full Fat Milk (With Salad),Eggs & Dairy,Any,158,8.4,12.6,8.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Lassi (Sweet) (Small Portion),Drinks,Any,108,3.6,16.8,3.6,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Sweet) (Large Portion),Drinks,Any,270,9.0,42.0,9.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Sweet) (Extra Protein),Drinks,Any,198,8.4,25.2,6.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Sweet) (Low Fat Version),Drinks,Any,153,6.0,28.0,3.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Sweet) (With Brown Rice),Drinks,Any,198,6.0,33.6,6.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Sweet) (With Salad),Drinks,Any,189,6.3,29.4,6.0,0,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Lassi (Salted) (Small Portion),Drinks,Any,60,3.6,6.0,2.4,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Lassi (Salted) (Large Portion),Drinks,Any,150,9.0,15.0,6.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Lassi (Salted) (Extra Protein),Drinks,Any,110,8.4,9.0,4.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Lassi (Salted) (Low Fat Version),Drinks,Any,85,6.0,10.0,2.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Lassi (Salted) (With Brown Rice),Drinks,Any,110,6.0,12.0,4.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Lassi (Salted) (With Salad),Drinks,Any,105,6.3,10.5,4.0,0,1 glass,veg,Pakistani,1,0,0,0,0,1,0,0
+Mango Lassi (Small Portion),Drinks,Any,132,3.0,22.8,3.0,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Mango Lassi (Large Portion),Drinks,Any,330,7.5,57.0,7.5,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Mango Lassi (Extra Protein),Drinks,Any,242,7.0,34.2,5.0,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Mango Lassi (Low Fat Version),Drinks,Any,187,5.0,38.0,2.5,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Mango Lassi (With Brown Rice),Drinks,Any,242,5.0,45.6,5.0,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Mango Lassi (With Salad),Drinks,Any,231,5.2,39.9,5.0,1,1 glass,veg,Pakistani,0,0,0,0,0,1,0,0
+Chaas (Buttermilk) (Small Portion),Drinks,Any,36,1.8,3.6,1.2,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chaas (Buttermilk) (Large Portion),Drinks,Any,90,4.5,9.0,3.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chaas (Buttermilk) (Extra Protein),Drinks,Any,66,4.2,5.4,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chaas (Buttermilk) (Low Fat Version),Drinks,Any,51,3.0,6.0,1.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chaas (Buttermilk) (With Brown Rice),Drinks,Any,66,3.0,7.2,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Chaas (Buttermilk) (With Salad),Drinks,Any,63,3.2,6.3,2.0,0,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Paneer (Cottage Cheese) (Small Portion),Paneer,Any,156,10.8,2.4,12.0,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Paneer (Cottage Cheese) (Large Portion),Paneer,Any,390,27.0,6.0,30.0,0,100g,veg,Both,1,0,1,1,0,0,0,0
+Paneer (Cottage Cheese) (Extra Protein),Paneer,Any,286,25.2,3.6,20.0,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Paneer (Cottage Cheese) (Low Fat Version),Paneer,Any,221,18.0,4.0,10.0,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Paneer (Cottage Cheese) (With Brown Rice),Paneer,Any,286,18.0,4.8,20.0,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Paneer (Cottage Cheese) (With Salad),Paneer,Any,273,18.9,4.2,20.0,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Cottage Cheese (Low Fat) (Small Portion),Eggs & Dairy,Breakfast,66,9.6,2.4,1.8,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Cottage Cheese (Low Fat) (Large Portion),Eggs & Dairy,Breakfast,165,24.0,6.0,4.5,0,100g,veg,Both,1,0,0,1,0,0,0,0
+Cottage Cheese (Low Fat) (Extra Protein),Eggs & Dairy,Breakfast,121,22.4,3.6,3.0,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Cottage Cheese (Low Fat) (Low Fat Version),Eggs & Dairy,Breakfast,94,16.0,4.0,1.5,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Cottage Cheese (Low Fat) (With Brown Rice),Eggs & Dairy,Breakfast,121,16.0,4.8,3.0,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Cottage Cheese (Low Fat) (With Salad),Eggs & Dairy,Breakfast,116,16.8,4.2,3.0,0,100g,veg,Both,1,0,0,0,0,0,0,0
+Kheer (Small Portion),Desserts,Dinner,156,4.2,26.4,4.2,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Kheer (Large Portion),Desserts,Dinner,390,10.5,66.0,10.5,1,1 bowl,veg,Both,0,0,1,0,0,0,0,0
+Kheer (Extra Protein),Desserts,Dinner,286,9.8,39.6,7.0,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Kheer (Low Fat Version),Desserts,Dinner,221,7.0,44.0,3.5,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Kheer (With Brown Rice),Desserts,Dinner,286,7.0,52.8,7.0,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Kheer (With Salad),Desserts,Dinner,273,7.4,46.2,7.0,1,1 bowl,veg,Both,0,0,0,0,0,0,0,0
+Raita (Small Portion),Eggs & Dairy,Lunch,48,2.4,6.0,1.2,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Large Portion),Eggs & Dairy,Lunch,120,6.0,15.0,3.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Extra Protein),Eggs & Dairy,Lunch,88,5.6,9.0,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (Low Fat Version),Eggs & Dairy,Lunch,68,4.0,10.0,1.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (With Brown Rice),Eggs & Dairy,Lunch,88,4.0,12.0,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Raita (With Salad),Eggs & Dairy,Lunch,84,4.2,10.5,2.0,1,1 bowl,veg,Both,1,0,0,0,0,0,0,0
+Sheer Khurma (Small Portion),Desserts,Breakfast,228,5.4,32.4,8.4,2,1 bowl,veg,Pakistani,0,1,0,0,0,1,0,1
+Sheer Khurma (Large Portion),Desserts,Breakfast,570,13.5,81.0,21.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,0,0,0
+Sheer Khurma (Extra Protein),Desserts,Breakfast,418,12.6,48.6,14.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+Sheer Khurma (Low Fat Version),Desserts,Breakfast,323,9.0,54.0,7.0,2,1 bowl,veg,Pakistani,0,0,0,0,0,1,0,1
+Sheer Khurma (With Brown Rice),Desserts,Breakfast,418,9.0,64.8,14.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+Sheer Khurma (With Salad),Desserts,Breakfast,399,9.5,56.7,14.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+"Mixed Nuts (Almonds, Walnuts) (Small Portion)",Nuts,Snack,120,3.0,4.8,10.8,3,30g,veg,Both,1,1,0,0,1,1,1,0
+"Mixed Nuts (Almonds, Walnuts) (Large Portion)",Nuts,Snack,300,7.5,12.0,27.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+"Mixed Nuts (Almonds, Walnuts) (Extra Protein)",Nuts,Snack,220,7.0,7.2,18.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+"Mixed Nuts (Almonds, Walnuts) (Low Fat Version)",Nuts,Snack,170,5.0,8.0,9.0,3,30g,veg,Both,1,1,0,0,1,1,1,1
+"Mixed Nuts (Almonds, Walnuts) (With Brown Rice)",Nuts,Snack,220,5.0,9.6,18.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+"Mixed Nuts (Almonds, Walnuts) (With Salad)",Nuts,Snack,210,5.2,8.4,18.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Almonds (Small Portion),Nuts,Snack,102,3.6,3.6,9.0,3,30g,veg,Both,1,1,0,0,1,1,1,1
+Almonds (Large Portion),Nuts,Snack,255,9.0,9.0,22.5,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Almonds (Extra Protein),Nuts,Snack,187,8.4,5.4,15.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Almonds (Low Fat Version),Nuts,Snack,144,6.0,6.0,7.5,3,30g,veg,Both,1,1,0,0,1,1,1,1
+Almonds (With Brown Rice),Nuts,Snack,187,6.0,7.2,15.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Almonds (With Salad),Nuts,Snack,178,6.3,6.3,15.0,3,30g,veg,Both,1,0,0,0,1,1,1,0
+Walnuts (Small Portion),Nuts,Snack,114,2.4,2.4,11.4,2,30g,veg,Both,1,1,0,0,1,1,0,0
+Walnuts (Large Portion),Nuts,Snack,285,6.0,6.0,28.5,2,30g,veg,Both,1,0,0,0,1,1,0,0
+Walnuts (Extra Protein),Nuts,Snack,209,5.6,3.6,19.0,2,30g,veg,Both,1,0,0,0,1,1,0,0
+Walnuts (Low Fat Version),Nuts,Snack,162,4.0,4.0,9.5,2,30g,veg,Both,1,1,0,0,1,1,0,1
+Walnuts (With Brown Rice),Nuts,Snack,209,4.0,4.8,19.0,2,30g,veg,Both,1,0,0,0,1,1,0,0
+Walnuts (With Salad),Nuts,Snack,200,4.2,4.2,19.0,2,30g,veg,Both,1,0,0,0,1,1,0,0
+Peanuts (Roasted) (Small Portion),Nuts,Snack,108,4.8,3.6,8.4,2,30g,veg,Both,1,1,0,0,1,0,0,1
+Peanuts (Roasted) (Large Portion),Nuts,Snack,270,12.0,9.0,21.0,2,30g,veg,Both,1,0,0,0,1,0,0,0
+Peanuts (Roasted) (Extra Protein),Nuts,Snack,198,11.2,5.4,14.0,2,30g,veg,Both,1,0,0,0,1,0,0,0
+Peanuts (Roasted) (Low Fat Version),Nuts,Snack,153,8.0,6.0,7.0,2,30g,veg,Both,1,1,0,0,1,0,0,1
+Peanuts (Roasted) (With Brown Rice),Nuts,Snack,198,8.0,7.2,14.0,2,30g,veg,Both,1,0,0,0,1,0,0,0
+Peanuts (Roasted) (With Salad),Nuts,Snack,189,8.4,6.3,14.0,2,30g,veg,Both,1,0,0,0,1,0,0,0
+Peanut Butter on Toast (Small Portion),Nuts,Breakfast,168,6.0,16.8,9.6,3,2 slices,veg,Both,1,1,0,0,1,0,1,1
+Peanut Butter on Toast (Large Portion),Nuts,Breakfast,420,15.0,42.0,24.0,3,2 slices,veg,Both,1,0,1,1,1,0,0,0
+Peanut Butter on Toast (Extra Protein),Nuts,Breakfast,308,14.0,25.2,16.0,3,2 slices,veg,Both,1,0,0,1,1,1,0,0
+Peanut Butter on Toast (Low Fat Version),Nuts,Breakfast,238,10.0,28.0,8.0,3,2 slices,veg,Both,1,1,0,0,1,1,1,1
+Peanut Butter on Toast (With Brown Rice),Nuts,Breakfast,308,10.0,33.6,16.0,3,2 slices,veg,Both,1,0,0,0,1,1,0,0
+Peanut Butter on Toast (With Salad),Nuts,Breakfast,294,10.5,29.4,16.0,3,2 slices,veg,Both,1,0,0,0,1,1,1,0
+Cashews (Small Portion),Nuts,Snack,96,3.0,5.4,7.8,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Cashews (Large Portion),Nuts,Snack,240,7.5,13.5,19.5,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Cashews (Extra Protein),Nuts,Snack,176,7.0,8.1,13.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Cashews (Low Fat Version),Nuts,Snack,136,5.0,9.0,6.5,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Cashews (With Brown Rice),Nuts,Snack,176,5.0,10.8,13.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Cashews (With Salad),Nuts,Snack,168,5.2,9.5,13.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Dates (Khajoor) (Small Portion),Fruits,Snack,72,0.6,19.2,0.0,3,4 dates,veg,Both,1,1,0,0,0,1,1,1
+Dates (Khajoor) (Large Portion),Fruits,Snack,180,1.5,48.0,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,0,1
+Dates (Khajoor) (Extra Protein),Fruits,Snack,132,1.4,28.8,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,1,1
+Dates (Khajoor) (Low Fat Version),Fruits,Snack,102,1.0,32.0,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,0,1
+Dates (Khajoor) (With Brown Rice),Fruits,Snack,132,1.0,38.4,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,0,1
+Dates (Khajoor) (With Salad),Fruits,Snack,126,1.1,33.6,0.0,3,4 dates,veg,Both,1,1,0,0,1,1,0,1
+Chikki (Peanut Brittle) (Small Portion),Snacks,Snack,132,3.0,18.0,6.0,2,2 pieces,veg,Indian,0,1,0,0,0,0,0,1
+Chikki (Peanut Brittle) (Large Portion),Snacks,Snack,330,7.5,45.0,15.0,2,2 pieces,veg,Indian,0,0,0,0,0,1,0,0
+Chikki (Peanut Brittle) (Extra Protein),Snacks,Snack,242,7.0,27.0,10.0,2,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Chikki (Peanut Brittle) (Low Fat Version),Snacks,Snack,187,5.0,30.0,5.0,2,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Chikki (Peanut Brittle) (With Brown Rice),Snacks,Snack,242,5.0,36.0,10.0,2,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Chikki (Peanut Brittle) (With Salad),Snacks,Snack,231,5.2,31.5,10.0,2,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Trail Mix (Small Portion),Nuts,Snack,144,3.6,14.4,8.4,4,40g,veg,Both,1,1,0,0,1,0,1,1
+Trail Mix (Large Portion),Nuts,Snack,360,9.0,36.0,21.0,4,40g,veg,Both,1,0,0,0,1,0,0,0
+Trail Mix (Extra Protein),Nuts,Snack,264,8.4,21.6,14.0,4,40g,veg,Both,1,0,0,0,1,1,1,0
+Trail Mix (Low Fat Version),Nuts,Snack,204,6.0,24.0,7.0,4,40g,veg,Both,1,1,0,0,1,1,1,1
+Trail Mix (With Brown Rice),Nuts,Snack,264,6.0,28.8,14.0,4,40g,veg,Both,1,0,0,0,1,1,1,0
+Trail Mix (With Salad),Nuts,Snack,252,6.3,25.2,14.0,4,40g,veg,Both,1,0,0,0,1,1,1,0
+Chia Seeds Pudding (Small Portion),Healthy Options,Breakfast,108,3.0,12.0,5.4,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chia Seeds Pudding (Large Portion),Healthy Options,Breakfast,270,7.5,30.0,13.5,10,1 bowl,veg,Both,1,0,0,0,1,1,1,0
+Chia Seeds Pudding (Extra Protein),Healthy Options,Breakfast,198,7.0,18.0,9.0,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chia Seeds Pudding (Low Fat Version),Healthy Options,Breakfast,153,5.0,20.0,4.5,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chia Seeds Pudding (With Brown Rice),Healthy Options,Breakfast,198,5.0,24.0,9.0,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Chia Seeds Pudding (With Salad),Healthy Options,Breakfast,189,5.2,21.0,9.0,10,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie (Small Portion),Healthy Options,Breakfast,120,3.6,14.4,5.4,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie (Large Portion),Healthy Options,Breakfast,300,9.0,36.0,13.5,8,1 glass,veg,Both,1,0,0,0,1,1,0,0
+Flaxseed Smoothie (Extra Protein),Healthy Options,Breakfast,220,8.4,21.6,9.0,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie (Low Fat Version),Healthy Options,Breakfast,170,6.0,24.0,4.5,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie (With Brown Rice),Healthy Options,Breakfast,220,6.0,28.8,9.0,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Flaxseed Smoothie (With Salad),Healthy Options,Breakfast,210,6.3,25.2,9.0,8,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Banana (Small Portion),Fruits,Snack,54,0.6,13.8,0.0,3,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Banana (Large Portion),Fruits,Snack,135,1.5,34.5,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,0,1
+Banana (Extra Protein),Fruits,Snack,99,1.4,20.7,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Banana (Low Fat Version),Fruits,Snack,76,1.0,23.0,0.0,3,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Banana (With Brown Rice),Fruits,Snack,99,1.0,27.6,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Banana (With Salad),Fruits,Snack,94,1.1,24.2,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Apple (Small Portion),Fruits,Snack,48,0.0,12.6,0.0,4,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Apple (Large Portion),Fruits,Snack,120,0.0,31.5,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,0,1
+Apple (Extra Protein),Fruits,Snack,88,0.0,18.9,0.0,4,1 medium,veg,Both,1,1,0,0,1,0,1,1
+Apple (Low Fat Version),Fruits,Snack,68,0.0,21.0,0.0,4,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Apple (With Brown Rice),Fruits,Snack,88,0.0,25.2,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Apple (With Salad),Fruits,Snack,84,0.0,22.1,0.0,4,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Mango (Small Portion),Fruits,Snack,60,0.6,15.0,0.0,3,1 cup,veg,Both,1,1,0,0,0,0,1,1
+Mango (Large Portion),Fruits,Snack,150,1.5,37.5,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Mango (Extra Protein),Fruits,Snack,110,1.4,22.5,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Mango (Low Fat Version),Fruits,Snack,85,1.0,25.0,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Mango (With Brown Rice),Fruits,Snack,110,1.0,30.0,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Mango (With Salad),Fruits,Snack,105,1.1,26.2,0.0,3,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Papaya (Small Portion),Fruits,Breakfast,36,0.6,9.0,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Papaya (Large Portion),Fruits,Breakfast,90,1.5,22.5,0.0,2,1 cup,veg,Both,1,1,0,0,1,1,0,1
+Papaya (Extra Protein),Fruits,Breakfast,66,1.4,13.5,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Papaya (Low Fat Version),Fruits,Breakfast,51,1.0,15.0,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Papaya (With Brown Rice),Fruits,Breakfast,66,1.0,18.0,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Papaya (With Salad),Fruits,Breakfast,63,1.1,15.8,0.0,2,1 cup,veg,Both,1,1,0,0,0,1,0,1
+Guava (Small Portion),Fruits,Snack,42,1.8,9.6,0.6,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Guava (Large Portion),Fruits,Snack,105,4.5,24.0,1.5,5,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Guava (Extra Protein),Fruits,Snack,77,4.2,14.4,1.0,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Guava (Low Fat Version),Fruits,Snack,60,3.0,16.0,0.5,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Guava (With Brown Rice),Fruits,Snack,77,3.0,19.2,1.0,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Guava (With Salad),Fruits,Snack,74,3.2,16.8,1.0,5,1 medium,veg,Both,1,1,0,0,0,1,1,1
+Pomegranate (Small Portion),Fruits,Snack,48,1.2,10.8,0.6,4,1 cup,veg,Both,1,1,0,0,0,1,1,1
+Pomegranate (Large Portion),Fruits,Snack,120,3.0,27.0,1.5,4,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Pomegranate (Extra Protein),Fruits,Snack,88,2.8,16.2,1.0,4,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Pomegranate (Low Fat Version),Fruits,Snack,68,2.0,18.0,0.5,4,1 cup,veg,Both,1,1,0,0,0,1,1,1
+Pomegranate (With Brown Rice),Fruits,Snack,88,2.0,21.6,1.0,4,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Pomegranate (With Salad),Fruits,Snack,84,2.1,18.9,1.0,4,1 cup,veg,Both,1,1,0,0,1,1,1,1
+Grapes (Small Portion),Fruits,Snack,42,0.6,10.8,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Grapes (Large Portion),Fruits,Snack,105,1.5,27.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Grapes (Extra Protein),Fruits,Snack,77,1.4,16.2,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Grapes (Low Fat Version),Fruits,Snack,60,1.0,18.0,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Grapes (With Brown Rice),Fruits,Snack,77,1.0,21.6,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Grapes (With Salad),Fruits,Snack,74,1.1,18.9,0.0,1,1 cup,veg,Both,1,0,0,0,0,0,0,0
+Orange (Small Portion),Fruits,Snack,36,0.6,9.0,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Orange (Large Portion),Fruits,Snack,90,1.5,22.5,0.0,3,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Orange (Extra Protein),Fruits,Snack,66,1.4,13.5,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Orange (Low Fat Version),Fruits,Snack,51,1.0,15.0,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Orange (With Brown Rice),Fruits,Snack,66,1.0,18.0,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Orange (With Salad),Fruits,Snack,63,1.1,15.8,0.0,3,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Chikoo (Sapodilla) (Small Portion),Fruits,Snack,60,0.6,15.6,0.6,5,1 medium,veg,Both,1,1,0,0,0,0,1,1
+Chikoo (Sapodilla) (Large Portion),Fruits,Snack,150,1.5,39.0,1.5,5,1 medium,veg,Both,1,1,0,0,1,1,0,1
+Chikoo (Sapodilla) (Extra Protein),Fruits,Snack,110,1.4,23.4,1.0,5,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Chikoo (Sapodilla) (Low Fat Version),Fruits,Snack,85,1.0,26.0,0.5,5,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Chikoo (Sapodilla) (With Brown Rice),Fruits,Snack,110,1.0,31.2,1.0,5,1 medium,veg,Both,1,1,0,0,1,1,0,1
+Chikoo (Sapodilla) (With Salad),Fruits,Snack,105,1.1,27.3,1.0,5,1 medium,veg,Both,1,1,0,0,1,1,1,1
+Lychee (Small Portion),Fruits,Snack,39,0.6,10.2,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Lychee (Large Portion),Fruits,Snack,98,1.5,25.5,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Lychee (Extra Protein),Fruits,Snack,72,1.4,15.3,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Lychee (Low Fat Version),Fruits,Snack,55,1.0,17.0,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Lychee (With Brown Rice),Fruits,Snack,72,1.0,20.4,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Lychee (With Salad),Fruits,Snack,68,1.1,17.9,0.0,1,10 pieces,veg,Both,1,0,0,0,0,0,0,0
+Mixed Fruit Salad (Small Portion),Fruits,Breakfast,60,1.2,14.4,0.6,4,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Mixed Fruit Salad (Large Portion),Fruits,Breakfast,150,3.0,36.0,1.5,4,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Mixed Fruit Salad (Extra Protein),Fruits,Breakfast,110,2.8,21.6,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Fruit Salad (Low Fat Version),Fruits,Breakfast,85,2.0,24.0,0.5,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Fruit Salad (With Brown Rice),Fruits,Breakfast,110,2.0,28.8,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Mixed Fruit Salad (With Salad),Fruits,Breakfast,105,2.1,25.2,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Banana Milk Shake (Small Portion),Drinks,Breakfast,168,4.8,28.8,3.6,3,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Banana Milk Shake (Large Portion),Drinks,Breakfast,420,12.0,72.0,9.0,3,1 glass,veg,Both,1,0,1,0,1,1,0,0
+Banana Milk Shake (Extra Protein),Drinks,Breakfast,308,11.2,43.2,6.0,3,1 glass,veg,Both,1,0,0,0,1,1,0,1
+Banana Milk Shake (Low Fat Version),Drinks,Breakfast,238,8.0,48.0,3.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Banana Milk Shake (With Brown Rice),Drinks,Breakfast,308,8.0,57.6,6.0,3,1 glass,veg,Both,1,0,0,0,1,1,0,1
+Banana Milk Shake (With Salad),Drinks,Breakfast,294,8.4,50.4,6.0,3,1 glass,veg,Both,1,0,0,0,1,1,0,1
+Mango Shake (Small Portion),Drinks,Breakfast,180,3.6,31.2,4.2,2,1 glass,veg,Both,0,1,0,0,0,1,0,1
+Mango Shake (Large Portion),Drinks,Breakfast,450,9.0,78.0,10.5,2,1 glass,veg,Both,0,0,1,0,0,0,0,0
+Mango Shake (Extra Protein),Drinks,Breakfast,330,8.4,46.8,7.0,2,1 glass,veg,Both,0,0,0,0,0,1,0,1
+Mango Shake (Low Fat Version),Drinks,Breakfast,255,6.0,52.0,3.5,2,1 glass,veg,Both,0,1,0,0,0,1,0,1
+Mango Shake (With Brown Rice),Drinks,Breakfast,330,6.0,62.4,7.0,2,1 glass,veg,Both,0,0,0,0,0,1,0,1
+Mango Shake (With Salad),Drinks,Breakfast,315,6.3,54.6,7.0,2,1 glass,veg,Both,0,0,0,0,0,1,0,1
+Protein Shake (Milk) (Small Portion),Drinks,Breakfast,120,14.4,10.8,2.4,1,1 glass,non-veg,Both,1,0,0,0,0,1,0,0
+Protein Shake (Milk) (Large Portion),Drinks,Breakfast,300,36.0,27.0,6.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Protein Shake (Milk) (Extra Protein),Drinks,Breakfast,220,33.6,16.2,4.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Protein Shake (Milk) (Low Fat Version),Drinks,Breakfast,170,24.0,18.0,2.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Protein Shake (Milk) (With Brown Rice),Drinks,Breakfast,220,24.0,21.6,4.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Protein Shake (Milk) (With Salad),Drinks,Breakfast,210,25.2,18.9,4.0,1,1 glass,non-veg,Both,1,0,0,1,0,1,0,0
+Almond Milk (Small Portion),Drinks,Any,36,1.2,3.6,1.8,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Almond Milk (Large Portion),Drinks,Any,90,3.0,9.0,4.5,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Almond Milk (Extra Protein),Drinks,Any,66,2.8,5.4,3.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Almond Milk (Low Fat Version),Drinks,Any,51,2.0,6.0,1.5,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Almond Milk (With Brown Rice),Drinks,Any,66,2.0,7.2,3.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Almond Milk (With Salad),Drinks,Any,63,2.1,6.3,3.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (Small Portion),Drinks,Any,78,3.6,8.4,3.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (Large Portion),Drinks,Any,195,9.0,21.0,7.5,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (Extra Protein),Drinks,Any,143,8.4,12.6,5.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (Low Fat Version),Drinks,Any,110,6.0,14.0,2.5,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (With Brown Rice),Drinks,Any,143,6.0,16.8,5.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Turmeric Milk (Haldi Doodh) (With Salad),Drinks,Any,136,6.3,14.7,5.0,1,1 glass,veg,Both,1,0,0,0,0,1,0,0
+Fruit Smoothie (Small Portion),Drinks,Breakfast,96,2.4,19.2,1.2,3,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Fruit Smoothie (Large Portion),Drinks,Breakfast,240,6.0,48.0,3.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Fruit Smoothie (Extra Protein),Drinks,Breakfast,176,5.6,28.8,2.0,3,1 glass,veg,Both,1,1,0,0,1,1,1,1
+Fruit Smoothie (Low Fat Version),Drinks,Breakfast,136,4.0,32.0,1.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Fruit Smoothie (With Brown Rice),Drinks,Breakfast,176,4.0,38.4,2.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Fruit Smoothie (With Salad),Drinks,Breakfast,168,4.2,33.6,2.0,3,1 glass,veg,Both,1,1,0,0,1,1,0,1
+Rooh Afza Drink (Small Portion),Drinks,Any,60,0.0,15.6,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Rooh Afza Drink (Large Portion),Drinks,Any,150,0.0,39.0,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Rooh Afza Drink (Extra Protein),Drinks,Any,110,0.0,23.4,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Rooh Afza Drink (Low Fat Version),Drinks,Any,85,0.0,26.0,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Rooh Afza Drink (With Brown Rice),Drinks,Any,110,0.0,31.2,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Rooh Afza Drink (With Salad),Drinks,Any,105,0.0,27.3,0.0,0,1 glass,veg,Pakistani,0,0,0,0,0,0,0,0
+Sattu Drink (Small Portion),Drinks,Breakfast,90,4.8,14.4,1.2,4,1 glass,veg,Indian,1,1,0,0,1,0,1,1
+Sattu Drink (Large Portion),Drinks,Breakfast,225,12.0,36.0,3.0,4,1 glass,veg,Indian,1,1,0,0,1,1,0,1
+Sattu Drink (Extra Protein),Drinks,Breakfast,165,11.2,21.6,2.0,4,1 glass,veg,Indian,1,1,0,0,1,1,1,1
+Sattu Drink (Low Fat Version),Drinks,Breakfast,128,8.0,24.0,1.0,4,1 glass,veg,Indian,1,1,0,0,1,1,1,1
+Sattu Drink (With Brown Rice),Drinks,Breakfast,165,8.0,28.8,2.0,4,1 glass,veg,Indian,1,1,0,0,1,1,1,1
+Sattu Drink (With Salad),Drinks,Breakfast,158,8.4,25.2,2.0,4,1 glass,veg,Indian,1,1,0,0,1,1,1,1
+Samosa (2) (Small Portion),Street Food,Snack,156,3.0,20.4,7.2,3,2 pieces,veg,Both,0,1,0,0,0,1,1,1
+Samosa (2) (Large Portion),Street Food,Snack,390,7.5,51.0,18.0,3,2 pieces,veg,Both,0,0,1,0,0,1,0,0
+Samosa (2) (Extra Protein),Street Food,Snack,286,7.0,30.6,12.0,3,2 pieces,veg,Both,0,0,0,0,0,1,0,0
+Samosa (2) (Low Fat Version),Street Food,Snack,221,5.0,34.0,6.0,3,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Samosa (2) (With Brown Rice),Street Food,Snack,286,5.0,40.8,12.0,3,2 pieces,veg,Both,0,0,0,0,0,1,0,0
+Samosa (2) (With Salad),Street Food,Snack,273,5.2,35.7,12.0,3,2 pieces,veg,Both,0,1,0,0,0,1,0,0
+Pakora (Mixed) (Small Portion),Street Food,Snack,144,3.6,16.8,7.2,3,5 pieces,veg,Both,0,1,0,0,0,0,1,1
+Pakora (Mixed) (Large Portion),Street Food,Snack,360,9.0,42.0,18.0,3,5 pieces,veg,Both,0,0,1,0,0,1,0,0
+Pakora (Mixed) (Extra Protein),Street Food,Snack,264,8.4,25.2,12.0,3,5 pieces,veg,Both,0,1,0,0,0,1,1,0
+Pakora (Mixed) (Low Fat Version),Street Food,Snack,204,6.0,28.0,6.0,3,5 pieces,veg,Both,0,1,0,0,0,1,1,1
+Pakora (Mixed) (With Brown Rice),Street Food,Snack,264,6.0,33.6,12.0,3,5 pieces,veg,Both,0,1,0,0,0,1,0,0
+Pakora (Mixed) (With Salad),Street Food,Snack,252,6.3,29.4,12.0,3,5 pieces,veg,Both,0,1,0,0,0,1,1,0
+Aloo Tikki (Small Portion),Street Food,Snack,120,2.4,18.0,4.8,4,2 pieces,veg,Indian,0,1,0,0,0,0,1,1
+Aloo Tikki (Large Portion),Street Food,Snack,300,6.0,45.0,12.0,4,2 pieces,veg,Indian,0,0,0,0,0,1,0,0
+Aloo Tikki (Extra Protein),Street Food,Snack,220,5.6,27.0,8.0,4,2 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Aloo Tikki (Low Fat Version),Street Food,Snack,170,4.0,30.0,4.0,4,2 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Aloo Tikki (With Brown Rice),Street Food,Snack,220,4.0,36.0,8.0,4,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Aloo Tikki (With Salad),Street Food,Snack,210,4.2,31.5,8.0,4,2 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Dahi Puri (Small Portion),Street Food,Snack,108,3.0,16.8,3.6,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Dahi Puri (Large Portion),Street Food,Snack,270,7.5,42.0,9.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Dahi Puri (Extra Protein),Street Food,Snack,198,7.0,25.2,6.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Dahi Puri (Low Fat Version),Street Food,Snack,153,5.0,28.0,3.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Dahi Puri (With Brown Rice),Street Food,Snack,198,5.0,33.6,6.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Dahi Puri (With Salad),Street Food,Snack,189,5.2,29.4,6.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Pani Puri (Small Portion),Street Food,Snack,90,1.8,16.8,2.4,3,6 pieces,veg,Indian,0,1,0,0,0,0,1,1
+Pani Puri (Large Portion),Street Food,Snack,225,4.5,42.0,6.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Pani Puri (Extra Protein),Street Food,Snack,165,4.2,25.2,4.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Pani Puri (Low Fat Version),Street Food,Snack,128,3.0,28.0,2.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Pani Puri (With Brown Rice),Street Food,Snack,165,3.0,33.6,4.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,0,1
+Pani Puri (With Salad),Street Food,Snack,158,3.2,29.4,4.0,3,6 pieces,veg,Indian,0,1,0,0,0,1,1,1
+Vada Pav (Small Portion),Street Food,Snack,168,3.6,25.2,6.0,4,1 serving,veg,Indian,0,1,0,0,0,1,1,1
+Vada Pav (Large Portion),Street Food,Snack,420,9.0,63.0,15.0,4,1 serving,veg,Indian,0,0,1,0,0,1,0,0
+Vada Pav (Extra Protein),Street Food,Snack,308,8.4,37.8,10.0,4,1 serving,veg,Indian,0,0,0,0,0,1,0,1
+Vada Pav (Low Fat Version),Street Food,Snack,238,6.0,42.0,5.0,4,1 serving,veg,Indian,0,1,0,0,0,1,0,1
+Vada Pav (With Brown Rice),Street Food,Snack,308,6.0,50.4,10.0,4,1 serving,veg,Indian,0,0,0,0,0,1,0,1
+Vada Pav (With Salad),Street Food,Snack,294,6.3,44.1,10.0,4,1 serving,veg,Indian,0,0,0,0,0,1,0,1
+Shawarma (Small Portion),Street Food,Lunch,240,12.0,24.0,12.0,3,1 wrap,non-veg,Pakistani,0,1,0,0,0,1,1,0
+Shawarma (Large Portion),Street Food,Lunch,600,30.0,60.0,30.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Shawarma (Extra Protein),Street Food,Lunch,440,28.0,36.0,20.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Shawarma (Low Fat Version),Street Food,Lunch,340,20.0,40.0,10.0,3,1 wrap,non-veg,Pakistani,0,0,0,1,0,1,0,1
+Shawarma (With Brown Rice),Street Food,Lunch,440,20.0,48.0,20.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Shawarma (With Salad),Street Food,Lunch,420,21.0,42.0,20.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Gol Gappa (Small Portion),Street Food,Snack,84,1.8,15.6,2.4,3,6 pieces,veg,Both,0,1,0,0,0,0,1,1
+Gol Gappa (Large Portion),Street Food,Snack,210,4.5,39.0,6.0,3,6 pieces,veg,Both,0,1,0,0,0,1,0,1
+Gol Gappa (Extra Protein),Street Food,Snack,154,4.2,23.4,4.0,3,6 pieces,veg,Both,0,1,0,0,0,1,1,1
+Gol Gappa (Low Fat Version),Street Food,Snack,119,3.0,26.0,2.0,3,6 pieces,veg,Both,0,1,0,0,0,1,1,1
+Gol Gappa (With Brown Rice),Street Food,Snack,154,3.0,31.2,4.0,3,6 pieces,veg,Both,0,1,0,0,0,1,0,1
+Gol Gappa (With Salad),Street Food,Snack,147,3.2,27.3,4.0,3,6 pieces,veg,Both,0,1,0,0,0,1,1,1
+Tikka Roll (Small Portion),Street Food,Lunch,252,13.2,28.8,9.6,3,1 roll,non-veg,Pakistani,0,1,0,0,0,1,1,1
+Tikka Roll (Large Portion),Street Food,Lunch,630,33.0,72.0,24.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Tikka Roll (Extra Protein),Street Food,Lunch,462,30.8,43.2,16.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Tikka Roll (Low Fat Version),Street Food,Lunch,357,22.0,48.0,8.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Tikka Roll (With Brown Rice),Street Food,Lunch,462,22.0,57.6,16.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Tikka Roll (With Salad),Street Food,Lunch,441,23.1,50.4,16.0,3,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Nihari with Naan (Small Portion),Street Food,Breakfast,360,21.6,36.0,16.8,3,1 serving,non-veg,Pakistani,0,0,0,1,0,1,0,0
+Nihari with Naan (Large Portion),Street Food,Breakfast,900,54.0,90.0,42.0,3,1 serving,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Nihari with Naan (Extra Protein),Street Food,Breakfast,660,50.4,54.0,28.0,3,1 serving,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Nihari with Naan (Low Fat Version),Street Food,Breakfast,510,36.0,60.0,14.0,3,1 serving,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Nihari with Naan (With Brown Rice),Street Food,Breakfast,660,36.0,72.0,28.0,3,1 serving,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Nihari with Naan (With Salad),Street Food,Breakfast,630,37.8,63.0,28.0,3,1 serving,non-veg,Pakistani,0,0,1,1,0,0,0,0
+Chicken Shawarma Wrap (Small Portion),Street Food,Lunch,252,14.4,25.2,10.8,3,1 wrap,non-veg,Pakistani,0,1,0,1,0,1,1,0
+Chicken Shawarma Wrap (Large Portion),Street Food,Lunch,630,36.0,63.0,27.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Shawarma Wrap (Extra Protein),Street Food,Lunch,462,33.6,37.8,18.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Shawarma Wrap (Low Fat Version),Street Food,Lunch,357,24.0,42.0,9.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Shawarma Wrap (With Brown Rice),Street Food,Lunch,462,24.0,50.4,18.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Chicken Shawarma Wrap (With Salad),Street Food,Lunch,441,25.2,44.1,18.0,3,1 wrap,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Falafel Wrap (Small Portion),Street Food,Lunch,228,8.4,28.8,9.6,6,1 wrap,veg,Both,1,1,0,0,1,1,1,1
+Falafel Wrap (Large Portion),Street Food,Lunch,570,21.0,72.0,24.0,6,1 wrap,veg,Both,1,0,1,1,0,0,0,0
+Falafel Wrap (Extra Protein),Street Food,Lunch,418,19.6,43.2,16.0,6,1 wrap,veg,Both,1,0,1,1,1,1,0,0
+Falafel Wrap (Low Fat Version),Street Food,Lunch,323,14.0,48.0,8.0,6,1 wrap,veg,Both,1,0,0,1,1,1,0,1
+Falafel Wrap (With Brown Rice),Street Food,Lunch,418,14.0,57.6,16.0,6,1 wrap,veg,Both,1,0,1,1,1,1,0,0
+Falafel Wrap (With Salad),Street Food,Lunch,399,14.7,50.4,16.0,6,1 wrap,veg,Both,1,0,1,1,1,1,0,0
+Paratha Roll (Small Portion),Street Food,Lunch,264,10.8,32.4,10.8,4,1 roll,non-veg,Pakistani,0,1,0,0,0,1,0,0
+Paratha Roll (Large Portion),Street Food,Lunch,660,27.0,81.0,27.0,4,1 roll,non-veg,Pakistani,0,0,1,0,0,0,0,0
+Paratha Roll (Extra Protein),Street Food,Lunch,484,25.2,48.6,18.0,4,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Paratha Roll (Low Fat Version),Street Food,Lunch,374,18.0,54.0,9.0,4,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Paratha Roll (With Brown Rice),Street Food,Lunch,484,18.0,64.8,18.0,4,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Paratha Roll (With Salad),Street Food,Lunch,462,18.9,56.7,18.0,4,1 roll,non-veg,Pakistani,0,0,1,1,0,1,0,0
+Roasted Chana (Small Portion),Healthy Options,Snack,78,4.8,10.8,1.8,5,40g,veg,Both,1,1,0,0,0,1,1,1
+Roasted Chana (Large Portion),Healthy Options,Snack,195,12.0,27.0,4.5,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Roasted Chana (Extra Protein),Healthy Options,Snack,143,11.2,16.2,3.0,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Roasted Chana (Low Fat Version),Healthy Options,Snack,110,8.0,18.0,1.5,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Roasted Chana (With Brown Rice),Healthy Options,Snack,143,8.0,21.6,3.0,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Roasted Chana (With Salad),Healthy Options,Snack,136,8.4,18.9,3.0,5,40g,veg,Both,1,1,0,0,1,1,1,1
+Makhana (Fox Nuts) (Small Portion),Healthy Options,Snack,66,2.4,12.0,1.2,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Makhana (Fox Nuts) (Large Portion),Healthy Options,Snack,165,6.0,30.0,3.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Makhana (Fox Nuts) (Extra Protein),Healthy Options,Snack,121,5.6,18.0,2.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Makhana (Fox Nuts) (Low Fat Version),Healthy Options,Snack,94,4.0,20.0,1.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Makhana (Fox Nuts) (With Brown Rice),Healthy Options,Snack,121,4.0,24.0,2.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Makhana (Fox Nuts) (With Salad),Healthy Options,Snack,116,4.2,21.0,2.0,1,30g,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (Small Portion),Healthy Options,Snack,60,1.2,13.2,0.6,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (Large Portion),Healthy Options,Snack,150,3.0,33.0,1.5,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (Extra Protein),Healthy Options,Snack,110,2.8,19.8,1.0,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (Low Fat Version),Healthy Options,Snack,85,2.0,22.0,0.5,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (With Brown Rice),Healthy Options,Snack,110,2.0,26.4,1.0,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Rice Cakes (With Salad),Healthy Options,Snack,105,2.1,23.1,1.0,1,2 pieces,veg,Both,1,0,0,0,0,0,0,0
+Whole Wheat Biscuits (Small Portion),Snacks,Snack,84,1.8,14.4,2.4,2,4 pieces,veg,Both,1,1,0,0,1,0,0,1
+Whole Wheat Biscuits (Large Portion),Snacks,Snack,210,4.5,36.0,6.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Whole Wheat Biscuits (Extra Protein),Snacks,Snack,154,4.2,21.6,4.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Whole Wheat Biscuits (Low Fat Version),Snacks,Snack,119,3.0,24.0,2.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Whole Wheat Biscuits (With Brown Rice),Snacks,Snack,154,3.0,28.8,4.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Whole Wheat Biscuits (With Salad),Snacks,Snack,147,3.2,25.2,4.0,2,4 pieces,veg,Both,1,1,0,0,1,1,0,1
+Sprouts (Mixed) (Small Portion),Healthy Options,Breakfast,54,3.6,8.4,0.6,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Sprouts (Mixed) (Large Portion),Healthy Options,Breakfast,135,9.0,21.0,1.5,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Sprouts (Mixed) (Extra Protein),Healthy Options,Breakfast,99,8.4,12.6,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Sprouts (Mixed) (Low Fat Version),Healthy Options,Breakfast,76,6.0,14.0,0.5,4,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Sprouts (Mixed) (With Brown Rice),Healthy Options,Breakfast,99,6.0,16.8,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Sprouts (Mixed) (With Salad),Healthy Options,Breakfast,94,6.3,14.7,1.0,4,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Corn on the Cob (Small Portion),Healthy Options,Snack,78,1.8,16.8,1.2,3,1 cob,veg,Both,1,1,0,0,0,0,1,1
+Corn on the Cob (Large Portion),Healthy Options,Snack,195,4.5,42.0,3.0,3,1 cob,veg,Both,1,1,0,0,1,1,0,1
+Corn on the Cob (Extra Protein),Healthy Options,Snack,143,4.2,25.2,2.0,3,1 cob,veg,Both,1,1,0,0,1,1,1,1
+Corn on the Cob (Low Fat Version),Healthy Options,Snack,110,3.0,28.0,1.0,3,1 cob,veg,Both,1,1,0,0,1,1,1,1
+Corn on the Cob (With Brown Rice),Healthy Options,Snack,143,3.0,33.6,2.0,3,1 cob,veg,Both,1,1,0,0,1,1,0,1
+Corn on the Cob (With Salad),Healthy Options,Snack,136,3.2,29.4,2.0,3,1 cob,veg,Both,1,1,0,0,1,1,1,1
+Hummus with Pita (Small Portion),Healthy Options,Snack,132,4.8,16.8,5.4,5,1 serving,veg,Both,1,1,0,0,1,0,1,1
+Hummus with Pita (Large Portion),Healthy Options,Snack,330,12.0,42.0,13.5,5,1 serving,veg,Both,1,0,0,0,1,1,0,0
+Hummus with Pita (Extra Protein),Healthy Options,Snack,242,11.2,25.2,9.0,5,1 serving,veg,Both,1,1,0,0,1,1,1,1
+Hummus with Pita (Low Fat Version),Healthy Options,Snack,187,8.0,28.0,4.5,5,1 serving,veg,Both,1,1,0,0,1,1,1,1
+Hummus with Pita (With Brown Rice),Healthy Options,Snack,242,8.0,33.6,9.0,5,1 serving,veg,Both,1,1,0,0,1,1,0,1
+Hummus with Pita (With Salad),Healthy Options,Snack,231,8.4,29.4,9.0,5,1 serving,veg,Both,1,1,0,0,1,1,1,1
+Cucumber Sticks with Dip (Small Portion),Healthy Options,Snack,36,1.2,6.0,1.2,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Cucumber Sticks with Dip (Large Portion),Healthy Options,Snack,90,3.0,15.0,3.0,2,1 serving,veg,Both,1,1,0,0,1,0,0,1
+Cucumber Sticks with Dip (Extra Protein),Healthy Options,Snack,66,2.8,9.0,2.0,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Cucumber Sticks with Dip (Low Fat Version),Healthy Options,Snack,51,2.0,10.0,1.0,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Cucumber Sticks with Dip (With Brown Rice),Healthy Options,Snack,66,2.0,12.0,2.0,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Cucumber Sticks with Dip (With Salad),Healthy Options,Snack,63,2.1,10.5,2.0,2,1 serving,veg,Both,1,1,0,0,0,0,0,1
+Fruit Chaat (Small Portion),Healthy Options,Snack,66,1.2,15.6,0.6,4,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Fruit Chaat (Large Portion),Healthy Options,Snack,165,3.0,39.0,1.5,4,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Fruit Chaat (Extra Protein),Healthy Options,Snack,121,2.8,23.4,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Fruit Chaat (Low Fat Version),Healthy Options,Snack,94,2.0,26.0,0.5,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Fruit Chaat (With Brown Rice),Healthy Options,Snack,121,2.0,31.2,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Fruit Chaat (With Salad),Healthy Options,Snack,116,2.1,27.3,1.0,4,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Tomato Soup (Small Portion),Soups,Dinner,54,1.2,8.4,1.8,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Tomato Soup (Large Portion),Soups,Dinner,135,3.0,21.0,4.5,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Tomato Soup (Extra Protein),Soups,Dinner,99,2.8,12.6,3.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Tomato Soup (Low Fat Version),Soups,Dinner,76,2.0,14.0,1.5,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Tomato Soup (With Brown Rice),Soups,Dinner,99,2.0,16.8,3.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Tomato Soup (With Salad),Soups,Dinner,94,2.1,14.7,3.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Vegetable Soup (Small Portion),Soups,Dinner,48,1.8,7.2,1.2,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Vegetable Soup (Large Portion),Soups,Dinner,120,4.5,18.0,3.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Vegetable Soup (Extra Protein),Soups,Dinner,88,4.2,10.8,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Vegetable Soup (Low Fat Version),Soups,Dinner,68,3.0,12.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,0,1,1
+Vegetable Soup (With Brown Rice),Soups,Dinner,88,3.0,14.4,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Vegetable Soup (With Salad),Soups,Dinner,84,3.2,12.6,2.0,3,1 bowl,veg,Both,1,1,0,0,1,0,1,1
+Lentil Soup (Small Portion),Soups,Dinner,78,5.4,10.8,1.2,6,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Lentil Soup (Large Portion),Soups,Dinner,195,13.5,27.0,3.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Lentil Soup (Extra Protein),Soups,Dinner,143,12.6,16.2,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Lentil Soup (Low Fat Version),Soups,Dinner,110,9.0,18.0,1.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Lentil Soup (With Brown Rice),Soups,Dinner,143,9.0,21.6,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Lentil Soup (With Salad),Soups,Dinner,136,9.5,18.9,2.0,6,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Spinach Soup (Small Portion),Soups,Dinner,42,2.4,4.8,1.2,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Spinach Soup (Large Portion),Soups,Dinner,105,6.0,12.0,3.0,3,1 bowl,veg,Both,1,1,0,0,1,1,1,1
+Spinach Soup (Extra Protein),Soups,Dinner,77,5.6,7.2,2.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Spinach Soup (Low Fat Version),Soups,Dinner,60,4.0,8.0,1.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Spinach Soup (With Brown Rice),Soups,Dinner,77,4.0,9.6,2.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Spinach Soup (With Salad),Soups,Dinner,74,4.2,8.4,2.0,3,1 bowl,veg,Both,1,1,0,0,0,1,1,1
+Pumpkin Soup (Small Portion),Soups,Dinner,48,1.2,8.4,1.2,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Pumpkin Soup (Large Portion),Soups,Dinner,120,3.0,21.0,3.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Pumpkin Soup (Extra Protein),Soups,Dinner,88,2.8,12.6,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Pumpkin Soup (Low Fat Version),Soups,Dinner,68,2.0,14.0,1.0,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Pumpkin Soup (With Brown Rice),Soups,Dinner,88,2.0,16.8,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Pumpkin Soup (With Salad),Soups,Dinner,84,2.1,14.7,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Shorba (Meat Broth) (Small Portion),Soups,Dinner,60,7.2,2.4,2.4,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Shorba (Meat Broth) (Large Portion),Soups,Dinner,150,18.0,6.0,6.0,1,1 bowl,non-veg,Pakistani,1,0,0,1,0,0,0,0
+Shorba (Meat Broth) (Extra Protein),Soups,Dinner,110,16.8,3.6,4.0,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Shorba (Meat Broth) (Low Fat Version),Soups,Dinner,85,12.0,4.0,2.0,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Shorba (Meat Broth) (With Brown Rice),Soups,Dinner,110,12.0,4.8,4.0,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Shorba (Meat Broth) (With Salad),Soups,Dinner,105,12.6,4.2,4.0,1,1 bowl,non-veg,Pakistani,1,0,0,0,0,0,0,0
+Corn Soup (Small Portion),Soups,Dinner,60,1.8,10.8,1.2,2,1 bowl,veg,Both,1,1,0,0,0,0,0,1
+Corn Soup (Large Portion),Soups,Dinner,150,4.5,27.0,3.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Corn Soup (Extra Protein),Soups,Dinner,110,4.2,16.2,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Corn Soup (Low Fat Version),Soups,Dinner,85,3.0,18.0,1.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Corn Soup (With Brown Rice),Soups,Dinner,110,3.0,21.6,2.0,2,1 bowl,veg,Both,1,1,0,0,1,1,0,1
+Corn Soup (With Salad),Soups,Dinner,105,3.2,18.9,2.0,2,1 bowl,veg,Both,1,1,0,0,1,0,0,1
+Mulligatawny Soup (Small Portion),Soups,Dinner,90,4.8,9.6,3.6,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Mulligatawny Soup (Large Portion),Soups,Dinner,225,12.0,24.0,9.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,1,1,1
+Mulligatawny Soup (Extra Protein),Soups,Dinner,165,11.2,14.4,6.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Mulligatawny Soup (Low Fat Version),Soups,Dinner,128,8.0,16.0,3.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Mulligatawny Soup (With Brown Rice),Soups,Dinner,165,8.0,19.2,6.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Mulligatawny Soup (With Salad),Soups,Dinner,158,8.4,16.8,6.0,3,1 bowl,non-veg,Indian,1,1,0,0,1,0,1,1
+Gulab Jamun (2) (Small Portion),Desserts,Dinner,120,1.8,21.6,3.6,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gulab Jamun (2) (Large Portion),Desserts,Dinner,300,4.5,54.0,9.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gulab Jamun (2) (Extra Protein),Desserts,Dinner,220,4.2,32.4,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gulab Jamun (2) (Low Fat Version),Desserts,Dinner,170,3.0,36.0,3.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gulab Jamun (2) (With Brown Rice),Desserts,Dinner,220,3.0,43.2,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gulab Jamun (2) (With Salad),Desserts,Dinner,210,3.2,37.8,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (Small Portion),Desserts,Breakfast,108,1.2,22.8,2.4,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (Large Portion),Desserts,Breakfast,270,3.0,57.0,6.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (Extra Protein),Desserts,Breakfast,198,2.8,34.2,4.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (Low Fat Version),Desserts,Breakfast,153,2.0,38.0,2.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (With Brown Rice),Desserts,Breakfast,198,2.0,45.6,4.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Jalebi (2) (With Salad),Desserts,Breakfast,189,2.1,39.9,4.0,0,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Ladoo (Besan) (Small Portion),Desserts,Snack,96,2.4,14.4,3.6,2,2 pieces,veg,Both,0,1,0,0,0,0,0,1
+Ladoo (Besan) (Large Portion),Desserts,Snack,240,6.0,36.0,9.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Ladoo (Besan) (Extra Protein),Desserts,Snack,176,5.6,21.6,6.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Ladoo (Besan) (Low Fat Version),Desserts,Snack,136,4.0,24.0,3.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Ladoo (Besan) (With Brown Rice),Desserts,Snack,176,4.0,28.8,6.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Ladoo (Besan) (With Salad),Desserts,Snack,168,4.2,25.2,6.0,2,2 pieces,veg,Both,0,1,0,0,0,1,0,1
+Barfi (Small Portion),Desserts,Snack,108,2.4,16.8,3.6,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Barfi (Large Portion),Desserts,Snack,270,6.0,42.0,9.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Barfi (Extra Protein),Desserts,Snack,198,5.6,25.2,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Barfi (Low Fat Version),Desserts,Snack,153,4.0,28.0,3.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Barfi (With Brown Rice),Desserts,Snack,198,4.0,33.6,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Barfi (With Salad),Desserts,Snack,189,4.2,29.4,6.0,1,2 pieces,veg,Both,0,0,0,0,0,0,0,0
+Gajar Halwa (Small Portion),Desserts,Dinner,132,2.4,21.6,4.8,3,1 bowl,veg,Both,0,1,0,0,0,1,1,1
+Gajar Halwa (Large Portion),Desserts,Dinner,330,6.0,54.0,12.0,3,1 bowl,veg,Both,0,0,0,0,0,1,0,0
+Gajar Halwa (Extra Protein),Desserts,Dinner,242,5.6,32.4,8.0,3,1 bowl,veg,Both,0,1,0,0,0,1,0,1
+Gajar Halwa (Low Fat Version),Desserts,Dinner,187,4.0,36.0,4.0,3,1 bowl,veg,Both,0,1,0,0,0,1,0,1
+Gajar Halwa (With Brown Rice),Desserts,Dinner,242,4.0,43.2,8.0,3,1 bowl,veg,Both,0,1,0,0,0,1,0,1
+Gajar Halwa (With Salad),Desserts,Dinner,231,4.2,37.8,8.0,3,1 bowl,veg,Both,0,1,0,0,0,1,0,1
+Shahi Tukda (Small Portion),Desserts,Dinner,180,4.2,28.8,6.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Shahi Tukda (Large Portion),Desserts,Dinner,450,10.5,72.0,15.0,1,1 serving,veg,Pakistani,0,0,1,0,0,0,0,0
+Shahi Tukda (Extra Protein),Desserts,Dinner,330,9.8,43.2,10.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Shahi Tukda (Low Fat Version),Desserts,Dinner,255,7.0,48.0,5.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Shahi Tukda (With Brown Rice),Desserts,Dinner,330,7.0,57.6,10.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Shahi Tukda (With Salad),Desserts,Dinner,315,7.4,50.4,10.0,1,1 serving,veg,Pakistani,0,0,0,0,0,0,0,0
+Sewaiyan (Small Portion),Desserts,Breakfast,168,4.2,27.6,4.8,2,1 bowl,veg,Pakistani,0,1,0,0,0,1,0,1
+Sewaiyan (Large Portion),Desserts,Breakfast,420,10.5,69.0,12.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,0,0,0
+Sewaiyan (Extra Protein),Desserts,Breakfast,308,9.8,41.4,8.0,2,1 bowl,veg,Pakistani,0,0,0,0,0,1,0,1
+Sewaiyan (Low Fat Version),Desserts,Breakfast,238,7.0,46.0,4.0,2,1 bowl,veg,Pakistani,0,1,0,0,0,1,0,1
+Sewaiyan (With Brown Rice),Desserts,Breakfast,308,7.0,55.2,8.0,2,1 bowl,veg,Pakistani,0,0,0,0,0,1,0,1
+Sewaiyan (With Salad),Desserts,Breakfast,294,7.4,48.3,8.0,2,1 bowl,veg,Pakistani,0,0,0,0,0,1,0,1
+Firni (Small Portion),Desserts,Dinner,120,3.0,20.4,3.0,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Firni (Large Portion),Desserts,Dinner,300,7.5,51.0,7.5,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Firni (Extra Protein),Desserts,Dinner,220,7.0,30.6,5.0,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Firni (Low Fat Version),Desserts,Dinner,170,5.0,34.0,2.5,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Firni (With Brown Rice),Desserts,Dinner,220,5.0,40.8,5.0,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Firni (With Salad),Desserts,Dinner,210,5.2,35.7,5.0,1,1 bowl,veg,Pakistani,0,0,0,0,0,0,0,0
+Kulfi (Small Portion),Desserts,Snack,108,3.0,15.6,3.6,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Kulfi (Large Portion),Desserts,Snack,270,7.5,39.0,9.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Kulfi (Extra Protein),Desserts,Snack,198,7.0,23.4,6.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Kulfi (Low Fat Version),Desserts,Snack,153,5.0,26.0,3.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Kulfi (With Brown Rice),Desserts,Snack,198,5.0,31.2,6.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Kulfi (With Salad),Desserts,Snack,189,5.2,27.3,6.0,0,1 piece,veg,Both,0,0,0,0,0,0,0,0
+Rasmalai (Small Portion),Desserts,Dinner,132,4.8,19.2,4.2,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Rasmalai (Large Portion),Desserts,Dinner,330,12.0,48.0,10.5,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Rasmalai (Extra Protein),Desserts,Dinner,242,11.2,28.8,7.0,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Rasmalai (Low Fat Version),Desserts,Dinner,187,8.0,32.0,3.5,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Rasmalai (With Brown Rice),Desserts,Dinner,242,8.0,38.4,7.0,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Rasmalai (With Salad),Desserts,Dinner,231,8.4,33.6,7.0,0,2 pieces,veg,Indian,0,0,0,0,0,0,0,0
+Zarda (Small Portion),Desserts,Dinner,216,3.0,36.0,7.2,2,1 bowl,veg,Pakistani,0,1,0,0,0,1,0,1
+Zarda (Large Portion),Desserts,Dinner,540,7.5,90.0,18.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,0,0,0
+Zarda (Extra Protein),Desserts,Dinner,396,7.0,54.0,12.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0
+Zarda (Low Fat Version),Desserts,Dinner,306,5.0,60.0,6.0,2,1 bowl,veg,Pakistani,0,0,0,0,0,1,0,1
+Zarda (With Brown Rice),Desserts,Dinner,396,5.0,72.0,12.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,0,0,0
+Zarda (With Salad),Desserts,Dinner,378,5.2,63.0,12.0,2,1 bowl,veg,Pakistani,0,0,1,0,0,1,0,0

@@ -1,0 +1,89 @@
+@startuml CareWell_AI_Architecture_Detailed
+
+skinparam {
+    backgroundColor white
+    shadowing false
+    ArrowColor Black
+    defaultFontSize 11
+}
+
+' Define layers with boxes
+package "Presentation Layer" as UI_Layer #E8F5E9 {
+    [Dashboard & Forms] as UI
+    note right of UI
+        Streamlit UI
+        - User Interface
+        - Forms & Inputs
+    end note
+}
+
+package "API Gateway" as API_Layer #FFF9C4 {
+    [Backend API] as Backend
+    note right of Backend
+        Flask REST API
+        Endpoints:
+        - /auth
+        - /profile
+        - /plans
+        - /nutrition
+        - /wellness
+    end note
+}
+
+package "Authentication Layer" as Auth_Layer #C8E6C9 {
+    [Auth Service] as Auth
+    note right of Auth
+        - bcrypt hashing
+        - Session validation
+        - Token management
+    end note
+}
+
+package "Business Logic Layer" as Logic_Layer #FFE0B2 {
+    [Orchestration] as Logic
+    [Error Handling] as Errors
+    note right of Logic
+        - Request routing
+        - Data validation
+        - Business rules
+    end note
+}
+
+package "Data Access Layer" as DB_Layer #E1F5FE {
+    database "MongoDB" {
+        [users]
+        [profiles]
+        [plans]
+        [nutrition_plans]
+        [wellness_activities]
+    }
+}
+
+package "ML Services Layer" as ML_Layer #F3E5F5 {
+    [Workout\nRecommender] as MLWorkout
+    [Nutrition\nEngine] as MLNutrition
+    [Insights] as MLInsights
+    [BMI Calc] as BMICalc
+}
+
+' Connections
+UI -down-> Backend : "HTTP Requests"
+Backend -down-> Auth : "Authenticate"
+Backend -down-> Logic : "Process Request"
+
+Logic -down-> Errors : "Handle Errors"
+
+Auth -down-> [users] : "Verify Credentials"
+
+Logic -down-> [users] : "Store/Retrieve"
+Logic -down-> [profiles] : "Store/Retrieve"
+Logic -down-> [plans] : "Store/Retrieve"
+Logic -down-> [nutrition_plans] : "Store/Retrieve"
+Logic -down-> [wellness_activities] : "Store/Retrieve"
+
+Logic -right-> MLWorkout : "Get Recommendations"
+Logic -right-> MLNutrition : "Get Meal Plans"
+Logic -right-> MLInsights : "Generate Analytics"
+Logic -right-> BMICalc : "Calculate BMI"
+
+@enduml

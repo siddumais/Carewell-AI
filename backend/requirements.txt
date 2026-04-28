@@ -1,0 +1,12 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+joblib
+pymongo
+openai
+python-dotenv
+google-genai
+dnspython
+openpyxl

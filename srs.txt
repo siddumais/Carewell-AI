@@ -1,0 +1,813 @@
+ 
+
+CareWell AI: A Smart Virtual Fitness Trainer and Healthcare Guide
+22F-45
+Software Requirement Specification Document 
+
+BY
+ALLAH BAKHSH               CMS. ID: 023-22-0100
+SHABANA CHARO           CMS. ID: 023-22-0119
+NITESH KUMAR               CMS. ID: 023-22-0066
+
+      Supervised by: Mr. Abbas Mehdi
+                                    Supervisor Signature: __________________
+                  Co-Supervised by: Dr.  Muhammad Asif Khan
+           Co-Supervisor Signature: ______________
+
+DEPARTMENT OF COMPUTER SCIENCE
+FACULTY OF SCIENCE AND INFORMATION TECHNOLOGY
+SUKKUR IBA UNIVERSITYSupervisor: Abbas Mehdi 
+Supervisor Signature: __________________________________
+Co-Supervisor: Muhammad Asif Khan
+Co-Supervisor Signature: _______________________________
+Supervisor: Abbas Mehdi 
+Supervisor Signature: __________________________________
+Co-Supervisor: Muhammad Asif Khan
+Co-Supervisor Signature: _______________________________
+Contents
+1.	Introduction	3
+1.1	Purpose of Document	3
+1.2	Intended Audience	3
+1.3	Document Convention, abbreviations, and acronyms	4
+2.	Overall System Description	5
+2.1	Project Background	5
+2.2	Project Scope	6
+2.3	Not in Scope	7
+2.4	Project Objectives	8
+2.5	Stakeholders	9
+2.6	Operating Environment	9
+Hardware Environment	9
+Software Environment	10
+Network Environment	10
+2.7	System Constraints	10
+2.8	Assumptions & Dependencies	11
+3.	External Interface Requirements	14
+3.1	Hardware Interfaces	14
+3.2	Software Interfaces	15
+3.3	Communications Interfaces	15
+4.	Functional Requirements	17
+4.1	Functional Hierarchy	17
+4.2	Use Cases	19
+5.	Non-functional Requirements	26
+5.1	Performance Requirements	26
+5.2	Safety Requirements	27
+5.3	Security Requirements	28
+5.4	User Documentation	29
+6.	References	31
+
+
+Introduction 
+
+Purpose of Document  
+The Software Requirements Specification (SRS) document provides a comprehensive and detailed description of all functional and non-functional requirements for the CareWell AI system, which is being developed as part of our Final Year Project. It defines the overall purpose, features, and operational behavior of the system, along with the constraints and assumptions that guide its development. The SRS serves as a formal reference document that ensures a common understanding between the project team, supervisors, and any potential stakeholders regarding the system’s intended capabilities and performance standards. This document establishes a clear framework for the design, implementation, and testing phases of the project. It helps to ensure that all system functionalities are accurately represented, verified, and validated against user and stakeholder expectations. Additionally, the SRS provides the foundation for creating appropriate testing strategies, system evaluations, and documentation that align with academic and technical standards. By clearly outlining the system requirements, performance objectives, and quality attributes, this SRS aims to guide the successful and systematic development of the CareWell AI system. Ultimately, it ensures that the final product meets the defined goals of the project, demonstrates sound engineering principles, and contributes effectively to the field of intelligent healthcare solutions. 
+  
+    
+Intended Audience 
+ 
+ 
+	•	Development Team: To understand system functionality, architecture, and integration requirements for implementing the frontend, backend, and machine learning modules. 
+	•	Quality Assurance Team: To validate the developed system against the documented requirements and ensure that usability, performance, and reliability standards are achieved. 
+	•	Project Supervisor and Evaluators: To review, assess, and ensure that the project meets both academic standards and functional objectives. 
+	•	End Users: Fitness enthusiasts and health-conscious individuals who will utilize the system. 
+	•	Future Developers: To serve as a reference guide for maintenance, updates, and future enhancements of the CareWell AI system. 
+Document Convention, abbreviations, and acronyms 
+Document Structure:  
+Hierarchical numbering system with clear section identification 
+ 
+Typography: 
+Body Text: Times New Roman, 12pt, single spacing 
+Headers: Arial, 14pt bold for main sections, 12pt bold for subsections 
+ 
+Requirement Identification: 
+FR-XXX: Functional Requirements (e.g., FR-001, FR-002) 
+NFR-XXX: Non-Functional Requirements (e.g., NFR-001, NFR-002) 
+PRF-XXX: Performance Requirements (e.g., PRF-001, PRF-002) 
+ 
+Abbreviations and Acronyms: 
+AI: Artificial Intelligence 
+ML: Machine Learning 
+UI: User Interface 
+UX: User Experience 
+API: Application Programming Interface 
+SRS: Software Requirements Specification 
+HTTP: Hypertext Transfer Protocol 
+HTTPS: HTTP Secure 
+JSON: JavaScript Object Notation 
+REST: Representational State Transfer 
+WebRTC: Web Real-Time Communication uWSGI: universal Web Server Gateway Interface 
+IDE: Integrated Development Environment 
+CI/CD: Continuous Integration and Continuous Deployment / Delivery 
+OAuth: Open Authorization 
+FPS: Frames Per Second 
+WCAG: Web Content Accessibility Guidelines 
+AVX: Advanced Vector Extensions 
+ORM: Object-Relational Mapping 
+AWS: Amazon Web Services (cloud computing platform by Amazon) 
+SMTP: Simple Mail Transfer Protocol 
+SSL: Secure Sockets Layer 
+CDN: Content Delivery Network  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 	 
+Overall System Description
+Project Background 
+The global health crisis precipitated by sedentary lifestyles and poor nutritional habits represents a significant public health challenge. According to World Health Organization statistics, physical inactivity contributes to approximately 3.2 million preventable deaths annually and is a leading risk factor for non-communicable diseases including cardiovascular conditions, type 2 diabetes, and obesity-related complications. Current digital health solutions suffer from critical limitations including platform fragmentation, lack of personalization, and absence of integrated wellness support. CareWell AI addresses these deficiencies through an intelligent, unified platform that leverages cutting-edge artificial intelligence and computer vision technologies to deliver comprehensive health management capabilities. The system represents a paradigm shift from generic health applications to truly adaptive, responsive digital health companions.
+Project Scope 
+The CareWell AI system shall encompass the following core functional domains: 
+ 
+User Management Domain: 
+ 
+	•	Comprehensive user registration and profile establishment. 
+	•	Multi-factor authentication and secure session management. 
+	•	Preference configuration for exercise types, dietary restrictions, and health goals 
+	•	User classification based on fitness levels, medical considerations, and objectives 
+ 
+AI-Powered Fitness Domain: 
+ 
+	•	Intelligent workout recommendation engine adapting to user progress and feedback 
+	•	Real-time human pose estimation and exercise form analysis using MediaPipe framework 
+	•	Corrective feedback generation with visual guidance 
+	•	Exercise library with demonstrations, difficulty ratings, and muscle group targeting 
+	•	Progressive overload principle implementation with automatic intensity adjustment 
+
+ 
+Nutritional Guidance Domain: 
+ 
+	•	Personalized meal planning based on metabolic rate, activity level, and goals 
+	•	Macronutrient and micronutrient tracking with comprehensive food database 
+	•	Dietary preference accommodation (vegetarian, vegan, etc.) 
+	•	Calorie deficit/surplus management for weight loss/muscle gain objectives • Meal timing optimization and portion control recommendations 
+ 
+Progress Analytics Domain: 
+ 
+	•	Multi-dimensional progress tracking (strength, endurance, body composition) 
+	•	Data visualization through interactive charts, graphs, and trend analysis 
+	•	Goal setting and milestone achievement tracking 
+	•	Comparative analytics showing improvement over time periods • Export capabilities for progress reports 
+ 
+Mental Wellness Domain: 
+ 
+	•	Mood tracking with correlation to exercise and nutrition patterns 
+	•	Stress management techniques and relaxation exercises 
+	•	Motivation maintenance through achievement recognition 
+	•	Habit formation support with streak tracking and consistency metrics 
+ 
+Administrative Domain: 
+ 
+	•	System monitoring and user analytics dashboard 
+	•	Content management for exercise and nutrition databases 
+	•	System health monitoring and performance metrics 
+	•	Backup and recovery procedures implementation 
+
+
+Not in Scope 
+The following functionalities are explicitly excluded from the current project scope: 
+	•	Medical Diagnostics: The system shall not diagnose, treat, or claim to cure medical conditions Clinical Integration: Direct interfaces with electronic medical records or healthcare provider systems 
+	•	Emergency Services: No emergency response capabilities or direct alerting of medical professionals 
+	•	Pharmaceutical Recommendations: Suggestions regarding medications or supplements are excluded 
+	•	In-person Training Replacement: The system complements but does not replace professional personal training 
+	•	Mobile Application: Native iOS or Android applications are beyond current scope (webresponsive only) 
+	•	Offline Operation: Full functionality requires persistent internet connectivity 
+	•	Multi-language Support: Initial release supports English language only 
+	•	Wearable Device Integration: Connectivity with fitness trackers or smartwatches 
+	•	Social Features: User-to-user interactions, competitions, or social sharing capabilities 
+	•	Advanced Biometrics: Integration with medical-grade monitoring devices 
+2.4 Project Objectives 
+ 
+Primary Objectives: 
+ 
+	•	Centralized Health Platform: Create a unified ecosystem that eliminates the need for multiple disconnected health applications. 
+	•	Personalized Adaptation: Implement AI-driven personalization that continuously. refines recommendations based on user progress, preferences, and feedback. 
+	•	Exercise Safety Assurance: Utilize computer vision technology to provide real-time. form correction, reducing injury risk and improving exercise efficacy. 
+	•	Behavioural Sustainability: Foster long-term health habit formation through motivational design, progress tracking, and incremental challenge progression. 
+	•	Accessibility Enhancement: Deliver professional-grade fitness and nutrition guidance to users regardless of geographical location or financial constraints. 
+
+
+Quantitative Objectives:
+
+Achieve 95% accuracy in exercise pose detection and classification for supported movements. 
+	•	Reduce user onboarding time to under 10 minutes for basic profile setup. 
+	•	Support concurrent usage by 500+ users during peak operational hours. 
+	•	Maintain system response time under 2 seconds for 95% of user interactions. 
+	•	Achieve 80% user retention rate at 30 days post-registration in pilot testing. 
+
+Qualitative Objectives: 
+ 
+	•	Deliver intuitive user experience requiring minimal technical proficiency. 
+	•	Establish trust through transparent data practices and clear limitation of disclosures. 
+	•	Provide educational value through exercise demonstrations and nutritional information. 
+	•	Create an engaging user experience that encourages consistent application usage. 
+	•	Build scalable architecture supporting future feature expansion
+2.5    Stakeholders 
+ 
+Primary Stakeholders: 
+ 
+End Users: Individuals aged 18-65 seeking to improve fitness, manage weight, or adopt healthier lifestyles. 
+Development Team: Responsible for designing, developing, and testing the CareWell AI system. Ensuring that all functional and non-functional requirements are accurately implemented. The team collaborates with supervisors and stakeholders to deliver a reliable and efficient final product.  
+Academic Supervisors: Faculty members providing guidance, evaluation, and project oversight University Administration: Institutional stakeholders ensuring academic standards and resource allocation. 
+ 
+Stakeholder Responsibilities: 
+ 
+	•	Users: Provide accurate health information, use the system consistently, and report issues. 
+Developers: Implement requirements, maintain code quality,and ensure system reliability. 
+	•	Supervisors: Provide technical guidance, evaluate progress, and ensure academic rigor. 
+	•	Administrators: Allocate resources, facilitate academic requirements, and maintain institutional standards. 
+ 
+	•	Operating Environment 
+ 
+The CareWell AI system requires specific hardware, software, and network conditions to function effectively. 
+Hardware Environment 
+The system needs a computer with at least a 4-core processor, 8 GB RAM, and 50 GB storage. A minimum screen resolution of 1280×720 is required, while 1920×1080 or higher is recommended. Devices should have a web camera and microphone for real-time video processing. 
+Software Environment 
+The system runs on Ubuntu 20.04 LTS or Windows Server 2019 and uses Python 3.8+ in a virtual environment. It supports Nginx (1.18+) or Apache (2.4+) as web servers and Gunicorn or uWSGI for deployment. Users can access the system through modern browsers like Chrome 90+, Firefox 88+, Safari 14+, or Edge 90+, with JavaScript ES6+ support. 
+Network Environment 
+A stable internet connection with a minimum speed of 5 Mbps is required for smooth performance and real-time features. The network should provide low latency and secure data transmission to ensure reliable operation. 
+ 
+System Constraints 
+ 
+Technical Constraints: 
+	•	Real-time Processing: Pose detection must operate at minimum 15 FPS for accurate feedback 
+Browser Compatibility: Must support major browsers without requiring plugins or extensions 
+	•	Data Volume: System must efficiently handle user data accumulation over extended usage periods 
+	•	Algorithm Complexity: ML models must balance accuracy with computational efficiency. 
+	•	Third-party Dependencies: Limited to well-maintained, documented libraries and frameworks. 
+ 
+Resource Constraints: 
+	•	Development Timeline: Complete implementation within the academic year timeframe. 
+	•	Computational Resources: Limited to available university infrastructure and cloud credits. 
+	•	Team Expertise: Requirement for continuous learning of AI/ML technologies during development. 
+	•	Budget Constraints: Utilization of exclusively open-source technologies and free-tier services. 
+ 
+ 
+Regulatory Constraints: 
+	•	Data Protection: Compliance with data privacy principles for health information. 
+	•	Medical Disclaimer: Clear communication of non-medical nature of recommendations. 
+	•	Accessibility: Adherence to WCAG 2.1 Level AA for web accessibility. 
+	•	Intellectual Property: Proper attribution for all third-party technologies and datasets. 
+ 
+Operational Constraints: 
+	•	User Hardware: Dependence on consumer-grade webcams with varying quality. 
+	•	Network Reliability: Performance degradation with unstable internet connections. 
+Environmental Factors: Lighting conditions affecting pose detection accuracy. 
+	•	Physical Space: User must have sufficient room for exercise movements. 
+ 
+Assumptions & Dependencies 
+ 
+Technical Assumptions: 
+ 
+	•	Users possess devices with functional webcams and modern web browsers. 
+	•	Stable internet connectivity is available during system usage sessions. 
+	•	MediaPipe pose estimation provides sufficient accuracy for exercise correction. 
+	•	MongoDB Atlas maintains adequate service availability and performance. 
+	•	Python ecosystem dependencies remain stable and compatible throughout development. 
+ 
+User Behavior Assumptions: 
+	•	Users will provide truthful health information during profile setup. 
+	•	Users will utilize the system consistently for optimal results. 
+	•	Users will follow system recommendations and corrective feedback. 
+	•	Users will maintain appropriate exercise environments with adequate space and lighting. 
+	•	Users will consult healthcare providers before making significant lifestyle changes. 
+ 
+Project Dependencies: 
+	•	MediaPipe Framework: Continuous availability and compatibility of Google's MediaPipe for pose estimation. 
+	•	Dataset Availability: Access to reliable nutrition and exercise datasets for ML training 
+	•	Cloud Services: Ongoing availability of MongoDB Atlas free tier for database operations. 
+	•	Development Tools: Maintenance of open-source libraries including React, Flask, and supporting packages. 
+	•	Academic Support: Continued guidance and resource allocation from university supervisors. 
+
+External Dependencies: 
+	•	Internet Infrastructure: Reliable global internet connectivity for cloud service access. 
+	•	Browser Standards: Continued support for required web technologies across major browsers. 
+	•	Security Environment: Absence of critical vulnerabilities in dependent technologies. 
+	•	Documentation Quality: Adequate documentation for all integrated technologies and APIs. 
+  
+External Interface Requirements 
+ 
+Hardware Interfaces 
+ 
+User Hardware Requirements: 
+	•	Processor: Minimum dual-core 2.0 GHz processor (Intel i3/equivalent or higher recommended) 
+	•	Memory: Minimum 4GB RAM (8GB recommended for optimal performance) • Storage: 500MB available space for browser caching and temporary files 
+	•	Webcam: Minimum 720p resolution with 30 FPS capability for pose detection 
+	•	Display: Minimum 1280x720 resolution with 16:9 aspect ratio 
+	•	Input Devices: Standard keyboard and mouse/touchpad for navigation 
+ 
+Server Hardware Requirements: 
+	•	Processor: 4+ cores, 2.5 GHz or higher (CPU with AVX support for ML optimizations) 
+	•	Memory: 8GB RAM minimum (16GB recommended for production deployment) 
+	•	Storage: 50GB+ SSD storage with backup capabilities 
+	•	Network: 100 Mbps+ dedicated internet connection with static IP allocation 
+ 
+Peripheral Support: 
+	•	Webcam Integration: Support for USB webcams with automatic device detection 
+	•	Audio Output: System audio for exercise instructions and feedback notifications 
+	•	Printing Capability: Basic report printing functionality for progress tracking 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Software Interfaces 
+Frontend Interfaces: 
+	•	React.js Framework: Version 18.0+ with functional components and hooks. 
+	•	State Management: React Context API for global state management. 
+	•	UI Components: Material-UI library version 5.0+ for consistent design system. 
+	•	Charting Library: Chart.js or Recharts for data visualization. 
+	•	Pose Detection: MediaPipe JavaScript API for client-side pose estimation. 
+ 
+Backend Interfaces: 
+	•	Flask Framework: Python Flask 2.0+ with RESTful API design. 
+	•	Database ORM: PyMongo for MongoDB database interactions. 
+	•	Authentication: Flask-Login for session management and user authentication. 
+	•	API Documentation: Swagger/OpenAPI for API specification and testing. 
+	•	Task Queue: Celery with Redis for asynchronous task processing. 
+ 
+Machine Learning Interfaces: 
+	•	MediaPipe: Python bindings for server-side pose analysis refinement. 
+	•	Scikit-learn: Version 1.0+ for recommendation algorithms and clustering. 
+	•	TensorFlow/PyTorch: For advanced neural network implementations if required. 
+	•	NumPy/SciPy: Scientific computing libraries for data processing. 
+ 
+External Service Interfaces: 
+	•	MongoDB Atlas: Cloud database service with connection string authentication. 
+	•	Cloud Storage: Potential integration with AWS S3 or similar for media storage. 
+	•	Email Service: SMTP integration for notification and reminder delivery. 
+	•	Monitoring Services: Integration with application performance monitoring tools. 
+Communications Interfaces 
+ 
+Network Protocols: 
+	•	HTTP/HTTPS: Primary application protocol for client-server communication 
+	•	WebSocket: Real-time bidirectional communication for live pose feedback 
+	•	REST: Architectural style for API design with JSON payloads 
+	•	SMTP: Outbound email delivery for notifications and password resets 
+ 
+API Specifications: 
+	•	Authentication: JWT tokens for stateless authentication in API requests 
+	•	Data Format: JSON for request/response payloads with consistent error handling 
+	•	Rate Limiting: API rate limiting to prevent abuse and ensure service availability • Versioning: API versioning strategy to maintain backward compatibility 
+ 
+Security Protocols: 
+	•	TLS/SSL: HTTPS enforcement with minimum TLS 1.2 for all communications. 
+	•	CORS Policy: Configured Cross-Origin Resource Sharing for web security. 
+	•	Content Security Policy: Implementation to prevent XSS and injection attacks. 
+	•	Data Encryption: AES-256 encryption for sensitive data at rest and in transit. 
+ 
+
+
+
+
+
+
+
+
+
+ 	 
+Functional Requirements 
+Functional Hierarchy 
+Functional Hierarchy illustrates the overall system architecture and relationships between the modules. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Detailed Specifications: 
+	•	Actors 
+	•	User: Main actor who interacts with all modules to receive fitness, nutrition, and wellness guidance. 
+	•	Functional Modules 
+	•	Workout Recommendation: AI suggests personalized exercises based on user profile and goals. 
+	•	Nutrition Plans: Generates meal plans as per dietary needs and calorie targets. 
+	•	Mental Health Support: Provides mood tracking, relaxation tips, and mental wellness guidance. 
+	•	Integration Module 
+	•	Reminders: Alerts for workouts, meals, and hydration. 
+	•	Notifications: Sends updates, tips, and motivational messages. 
+	•	Real-Time Updates: Syncs posture feedback and progress instantly. 
+	•	Backend System 
+	•	Flask: Manages app logic and API communication. 
+	•	MongoDB: Stores user data and activity logs. 
+	•	MediaPipe (Posture Detection): Analyzes body posture and gives real-time correction feedback. 
+ 
+ 
+Use Cases 
+ 
+ 
+ 
+
+
+
+ 
+ 
+4.2.1 UC-001: Signup on Web 
+
+<UC 001: Signup on Web > 
+Use case Id: 
+UC 001 
+Actors: 	                                         User 
+Feature:                            Account Registration 
+Pre-condition: 
+The user does not already have an existing account 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+User selects “Sign Up” on the app’s home screen. 
+Displays registration form for user details. 
+2. 
+User enters name, email, password 
+System validates input fields and checks for existing email. 
+3. 
+User submits the registration form 
+System creates a new account and sends a verification email 
+Alternate Scenarios: If the email already exists or input data is invalid, the system displays an error and prompts             correction. 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+The account is successfully created and verified. 
+2 
+The user can proceed to log in using their credentials 
+  
+ 
+Use Case Cross referenced 
+UC-002 
+ 
+ 
+ 
+ 
+ 
+4.2.2 UC-002: Login on Web 
+
+<UC 002: Login on Web > 
+Use case Id: 
+  UC 002 
+Actors: 	     
+    User 
+Feature:                  Secure Login 
+Pre-condition: 
+   The user has a valid account and credentials (email and password) 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+The user opens the website and enters email and password. 
+System verifies the credentials. 
+2. 
+The credentials are correct. 
+Redirects user to the dashboard 
+3. 
+Credentials are incorrect. 
+Displays an error message and allows retry 
+Alternate Scenarios: If “Forgot Password” is selected, the system will ask to reset password. 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+The account is successfully created and verified. 
+2 
+The user can proceed to log in using their credentials 
+  
+ 
+Use Case Cross referenced 
+UC-003 UC-004 UC-005 UC-006    
+ 
+ 
+
+\
+
+ 
+4.2.3 UC-003: Personalized workout Plan  
+<UC 003: Personalized workout Plan > 
+Use case Id: 
+UC 003 
+Actors: 	                       User 
+Feature:                       Personalized Workout Recommendation 
+Pre-condition: 
+The user must be logged into the CareWell AI system and have provided basic fitness details (age, weight, goals, preferences) 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+User selects “Get Personalized Workout Plan” from the dashboard. 
+System retrieves user profile and fitness data. 
+2. 
+User provides input such as fitness goal, body type, and  	 exercise preference 
+System processes inputs using the AI recommendation engine. 
+3. 
+User selects generate a workout Plan 
+ 
+Displays recommended exercises 
+Alternate Scenarios: If the user skips entering preferences, the system generates a general beginner-level workout plan by default 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+A customized workout plan is generated and saved in the user’s profile. 
+2 
+The user can view or follow the workout plan anytime. 
+  
+ 
+Use Case Cross referenced 
+UC-003 
+ 
+
+
+4.2.4 UC-004: Nutrition Plan 
+<UC 004: Nutrition Plan > 
+Use case Id: 
+  UC 004 
+Actors: 	         User 
+Feature:                  AI-Based Nutrition Recommendation 
+Pre-condition: 
+  The user must be logged into the CareWell AI system and have entered fitness details such as age, weight, dietary preferences, and health goal. 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+User selects “Get Nutrition Plan” from the dashboard. 
+System fetches user profile and dietary data 
+2. 
+ 
+User provides inputs like meal preferences, allergies, and target  calories. 
+System processes data through nutrition database. 
+3. 
+User selects generate Nutrition plan. 
+Displays Nutrition Plan 
+Alternate Scenarios: If the user does not enter specific preferences, the system will generate a balanced default meal plan based on age and BMI. 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+A personalized nutrition plan is generated and stored in the user’s account. 
+2 
+The user can view or update the meal plan anytime. 
+  
+ 
+Use Case Cross referenced 
+UC-004 
+ 
+ 	
+
+
+
+4.2.5 UC-005:  Real-time Posture Feedback  
+<UC 003: Real-time Posture Feedback > 
+Use case Id: 
+UC 005 
+Actors: 	                       User 
+Feature:                       AI-Based Posture Detection and Feedback 
+Pre-condition: 
+The user must be logged into the CareWell AI application and have their camera enabled during a workout session. 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+User starts a workout session using the 
+“Real-Time Posture Feedback” feature 
+System activates the device camera and initializes posture tracking. 
+2. 
+User performs an exercise (e.g., squats, push-ups, yoga pose). 
+System uses AI vision model to detect and analyze body posture in real-time and identifies incorrect posture or misalignment. 
+3. 
+User adjusts posture as per feedback. 
+ 
+System re-analyzes the posture and confirms correct alignment. 
+Alternate Scenarios: If the camera access is denied or internet connection is lost, the system will show an error message and ask the user to retry later. 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+User successfully receives real-time feedback on their exercise posture. 
+2 
+Correct posture data is logged for performance tracking. 
+  
+ 
+Use Case Cross referenced 
+UC-003 
+ 
+ 
+ 
+4.2.6 UC-006:  Mental Wellness Guide 
+<UC 006: Mental Wellness Guide > 
+Use case Id: 
+UC 006 
+Actors: 	                       User 
+Feature:                       AI-Based Mental Wellness Support 
+Pre-condition: 
+The user must be logged into the CareWell AI system and have access to the wellness module within the dashboard. 
+Scenarios 
+Step# 
+Action 
+Software Reaction 
+1. 
+User selects the “Mental Wellness 
+Guide” option from the dashboard. 
+System retrieves user data related to stress level, sleep, and activity patterns 
+2. 
+User answers short mood or wellness check-in questions. 
+System analyzes responses using AI sentiment and pattern recognition and displays mental wellness advice or exercises 
+ 
+ 
+ 
+Alternate Scenarios: If the user skips mood questions, the system provides general motivational content and stress-reduction techniques. 
+ 
+                                                                      Post Conditions  
+Step# 
+Description 
+1 
+The user receives AI-generated mental wellness guidance tailored to their mood and activity 
+2 
+System updates mental wellness trends in the user’s dashboard for future recommendations. 
+  
+ 
+Use Case Cross referenced 
+UC-007 
+ 
+ 	 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Non-functional Requirements 
+  Performance Requirements 
+Response Time Requirements: 
+	•	PRF-001: The system shall load the main dashboard within 3 seconds for returning users. 
+	•	PRF-002: Real-time exercise feedback shall be delivered within 500ms of movement completion. 
+	•	PRF-003: Database queries for user data shall be completed within 2 seconds for 95% of requests. 
+	•	PRF-004: ML recommendation generation shall complete within 10 seconds for routine updates. 
+	•	PRF-005: Image processing for pose detection shall maintain 15+ FPS on supported hardware. 
+ 
+Throughput Requirements: 
+	•	PRF-006: The system shall support 100 concurrent users during peak operation. 
+	•	PRF-007: The database shall handle 1000+ registered user profiles without degradation. 
+	•	PRF-008: The application server shall process 50+ simultaneous exercise sessions. 
+	•	PRF-009: The API shall handle 100+ requests per minute during normal operation. 
+ 
+ 
+Resource Utilization: 
+	•	PRF-010: Client-side application shall utilize a maximum of 80% of available CPU during pose detection. 
+	•	PRF-011: Client memory usage shall not exceed 1GB during normal operation. 
+	•	PRF-012: Initial application load shall transfer less than 5MB of data. 
+	•	PRF-013: Server-side processing shall maintain sub-80% CPU utilization under normal load. 
+ 
+ 
+Scalability Requirements: 
+	•	PRF-014: System architecture shall support horizontal scaling for user load increases. 
+	•	PRF-015: Database design shall accommodate 10x user growth without structural changes. 
+	•	PRF-016: ML models shall be retrainable without system downtime. 
+	•	PRF-017: CDN integration shall support global user distribution. 
+ Safety Requirements 
+ 
+User Physical Safety: 
+ 
+	•	SAF-001: The system shall include clear disclaimers that users should consult healthcare providers before beginning new exercise programs. 
+	•	SAF-002: The system shall not recommend exercises that contradict user-reported medical conditions. 
+	•	SAF-003: The system shall provide exercise alternatives for users with physical limitations. 
+	•	SAF-004: The system shall include warm-up and cool-down recommendations with each workout. 
+	•	SAF-005: The system shall detect and warn against potentially dangerous exercise form. 
+ 
+Data Safety: 
+ 
+	•	SAF-006: The system shall implement regular automated backups of user data. 
+	•	SAF-007: The system shall include data recovery procedures for system failures. 
+	•	SAF-008: The system shall maintain data integrity through transaction management. 
+	•	SAF-009: The system shall validate all inputs to prevent corruption or injection attacks. 
+ 
+Operational Safety: 
+ 
+	•	SAF-010: The system shall include emergency stop functionality during workout sessions. 
+	•	SAF-011: The system shall provide clear instructions for proper equipment usage. 
+	•	SAF-012: The system shall recommend appropriate exercise environments and safety precautions. 
+	•	
+Security Requirements 
+ 
+Authentication & Authorization: 
+	•	SEC-001: The system shall implement secure password policies requiring minimum 8 characters with complexity. 
+	•	SEC-002: The system shall hash passwords using bcrypt with appropriate salt rounds. 
+	•	SEC-003: The system shall implement session management with secure timeout periods. 
+	•	SEC-004: The system shall use HTTPS for all client-server communications. 
+	•	SEC-005: The system shall implement role-based access control for different user types. 
+ 
+
+
+Data Protection: 
+ 
+	•	SEC-006: The system shall encrypt sensitive user data at rest using encryption. 
+	•	SEC-007: The system shall implement data minimization principles collecting only necessary information. 
+	•	SEC-008: The system shall provide users with data export and deletion capabilities. 
+	•	SEC-009: The system shall maintain audit logs of security-relevant activities. 
+	•	SEC-010: The system shall secure API endpoints with proper authentication and rate limiting. 
+ 
+
+
+Privacy Compliance: 
+ 
+	•	SEC-011: The system shall provide clear privacy policy explaining data usage and protection. 
+	•	SEC-012: The system shall obtain user consent for data processing activities. 
+	•	SEC-013: The system shall allow users to control data sharing preferences. 
+	•	SEC-014: The system shall implement privacy by design in all system components. 
+ 
+User Documentation 
+System Documentation: 
+	•	DOC-001: The system shall include comprehensive user manual covering all features. 
+	•	DOC-002: The system shall provide context-sensitive help accessible from within the application. 
+	•	DOC-003: The system shall include video tutorials for complex features like pose detection. 
+	•	DOC-004: The system shall provide FAQ section addressing common user questions. 
+ 
+Administrative Documentation: 
+	•	DOC-005: The system shall include installation and deployment guide for administrators. 
+	•	DOC-006: The system shall provide troubleshooting guide for common technical issues. 
+	•	DOC-007: The system shall include API documentation for developers. 
+	•	DOC-008: The system shall provide maintenance procedures for system administrators. 
+ 
+ 
+ 
+
+Training Materials: 
+	•	DOC-009: The system shall include quick start guide for new users. 
+	•	DOC-010: The system shall provide exercise technique guides with proper form examples. 
+	•	DOC-011: The system shall include nutritional education materials. 
+	•	DOC-012: The system shall provide best practices for optimal results. 	 
+References 
+ 
+	•	World Health Organization. (2010). Global recommendations on physical activity for health. WHO.  
+https://www.who.int/publications/i/item/9789241599979           
+	•	World Health Organization. (2017). Depression and other common mental disorders: Global health estimates. 
+     WHO https://www.who.int/publications/i/item/depression-global-health-estimates  
+	•	World Health Organization. (2020). WHO guidelines on physical activity and sedentary behaviour. WHO https://www.who.int/publications/i/item/9789240015128  
+	•	World Health Organization. (2022). Physical activity fact sheet. WHO.  
+     https://www.who.int/news-room/fact-sheets/detail/physical-activity  
+	•	[Author(s)]. (202X). Effects of a web-based lifestyle intervention on weight loss and cardiometabolic risk factors in adults with overweight and obesity: Randomized controlled clinical trial. [Journal name]. 
+     https://pmc.ncbi.nlm.nih.gov/articles/PMC10337343/  
+	•	Penn Spine & Orthopaedic. (2024, June 4). Effects of bad posture on the muscular and skeletal systems. Penn Spine & Orthopaedic.  
+     https://pennspineandortho.com/general/effects-of-bad-posture-on-the-muscularand-skeletal-systems/ 

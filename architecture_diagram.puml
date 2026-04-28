@@ -1,0 +1,74 @@
+@startuml CareWell_AI_Architecture
+
+' Styling
+skinparam rectangle {
+    BackgroundColor White
+    BorderColor Black
+    FontSize 12
+}
+
+skinparam component {
+    BackgroundColor White
+    BorderColor Black
+}
+
+' Title
+title CareWell AI - System Architecture Design
+
+' UI Layer
+rectangle "UI (Streamlit)" #E8F5E9 {
+    component [Dashboard & Forms] as UI
+}
+
+' Backend Layer
+rectangle "Backend (Python)" #FFF9C4 {
+    component [API: auth, profile, plans,\nnutrition, wellness] as API
+}
+
+' Business Logic Layer
+rectangle "Logic (orchestration, errors)" #FFE0B2 {
+    component [Business Logic] as Logic
+}
+
+' Authentication Service
+rectangle "Auth (bcrypt, validate)" #C8E6C9 {
+    component [Authentication\nService] as Auth
+}
+
+' Database Layer
+rectangle "DB (MongoDB)" #E1F5FE {
+    database "users" as users
+    database "profiles" as profiles
+    database "plans" as plans
+    database "nutrition_plans" as nutrition_plans
+    database "wellness_activities" as wellness_activities
+}
+
+' ML Services Layer
+rectangle "ML Services" #F3E5F5 {
+    component [Workout\nRecommender] as MLWorkout
+    component [Nutrition\nEngine] as MLNutrition
+    component [Insights] as Insights
+    component [BMI Calc] as BMI
+}
+
+' Connections
+UI --> API : "HTTPS/REST"
+API --> Logic
+API --> Auth
+Logic --> Auth
+
+Logic --> users
+Logic --> profiles
+Logic --> plans
+Logic --> nutrition_plans
+Logic --> wellness_activities
+
+Logic --> MLWorkout
+Logic --> MLNutrition
+Logic --> Insights
+Logic --> BMI
+
+Auth --> users
+
+@enduml

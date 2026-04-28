@@ -1,0 +1,431 @@
+CareWell AI: A Smart Virtual Fitness Trainer and Healthcare Guide
+22F-45 
+Software Design Specification 
+
+BY
+ALLAH BAKHSH               CMS. ID: 023-22-0100
+SHABANA CHARO           CMS. ID: 023-22-0119
+NITESH KUMAR               CMS. ID: 023-22-0066
+
+
+
+                                  Supervised by: Mr. Abbas Mehdi 			      Supervisor Signature: ______________
+                     Co- Supervised by: Dr.  Muhammad Asif Khan
+			      Co- Supervisor Signature: ______________
+
+DEPARTMENT OF COMPUTER SCIENCE
+FACULTY OF SCIENCE AND INFORMATION TECHNOLOGY
+SUKKUR IBA UNIVERSITY
+
+NOVEMBER 2025
+Name of Person  
+Date  
+Description of change  
+Allah Bakhsh
+24-10-2025
+Document Created
+Nitesh Kumar
+25-10-2025
+Added Introduction and Overall System Description
+Shabana Charo
+25-10-2025
+Added ER Diagram and Sequence Diagrams
+Allah Bakhsh
+26-10-2025
+Added Class Diagram and System Architecture
+Nitesh Kumar
+27-10-2025
+Added Test Cases
+Shabana Charo
+28-10-2025
+Added Interface Design description
+All Members
+29-10-2025
+Reviewed the whole document
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Contents
+Software Design Specification	i
+ABSTRACT	7
+CHAPTER 1, INTRODUCTION	8
+1.1 Purpose of this Document	8
+1.2 Intended Audience	8
+1.3 Document Conventions	9
+CHAPTER 2, OVERALL SYSTEM DESCRIPTION	10
+2.1 Project Background	10
+2.2 Project Objectives	10
+CHAPTER 3, ENTITY RELATIONSHIP DIAGRAM (ERD)	11
+3.1 Overview	11
+3.2 Entities and Relationships	11
+Entities	11
+Relationships:	13
+CHAPTER 4: SEQUENCE DIAGRAMS	15
+4.1 Overview	15
+4.2 User Registration	15
+4.3 User Login	16
+4.4 Profile Setup and Update	18
+4.5 Workout Plan Generation	19
+4.6 Nutrition Plan Generation	21
+4.7 Wellness Activity Tracking	23
+CHAPTER 5: ARCHITECTURE DESIGN	24
+5.1 Overview	24
+5.2 Components of Architecture	24
+5.2.1 Web Application Interface (Streamlit)	24
+5.2.2 Backend Services (Python)	24
+5.2.3 ML Services Layer	25
+5.2.4 Database Layer (MongoDB)	25
+5.2.5 Authentication Service	25
+CHAPTER 6: CLASS DIAGRAM	27
+6.1 Overview	27
+6.2 Classes and Descriptions	27
+6.2.1 User	27
+6.2.2 Profile	27
+6.2.3 WorkoutPlan	28
+6.2.4 NutritionPlan	28
+6.2.5 WellnessActivity	28
+6.2.6 AuthService	28
+6.2.7 MLRecommender	29
+6.2.8 DatabaseService	29
+CHAPTER 7: INTERFACE DESIGN	31
+7.1 Overview	31
+7.2 Key Interfaces	31
+7.2.1 Welcome and Registration Interface	31
+7.2.2 Login Interface	31
+7.2.3 Main Dashboard Interface	31
+7.2.4 Profile Management Interface	32
+7.2.5 Workout Module Interface	32
+7.2.6 Nutrition Module Interface	32
+7.2.7 Wellness Module Interface	32
+CHAPTER 8, TEST CASES	38
+8.1 Overview	38
+8.2 Test Case Descriptions	38
+
+
+ABSTRACT 
+The modern fitness industry faces significant challenges with fragmented solutions that separate workout tracking, nutrition planning, and mental wellness into disconnected applications. This lack of integration leads to poor user experience, inconsistent progress tracking, and limited personalization. CareWell AI addresses these challenges by providing a unified platform that combines AI-powered workout guidance with real-time posture correction, personalized nutrition planning, and mental wellness tracking. The system features three core modules: an AI workout trainer with MediaPipe pose detection, an ML-driven nutrition advisor, and a wellness activity tracker, all integrated through a centralized dashboard. By combining exercise guidance, dietary management, and wellness support into one cohesive system, CareWell AI enhances user engagement, improves workout safety, and provides comprehensive health management for fitness enthusiasts. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CHAPTER 1, INTRODUCTION 
+This section outlines the purpose and intended audience of the Software Design Specification for the CareWell AI application. CareWell AI is a comprehensive fitness and wellness platform designed to provide personalized workout guidance, nutrition planning, and mental wellness support through an integrated system. The application leverages artificial intelligence and machine learning to deliver tailored fitness experiences while ensuring user safety through real-time form correction.
+1.1 Purpose of this Document 
+This Software Design Specification document defines the detailed design and architectural structure of the CareWell AI system. It serves as a technical blueprint for the development, integration, and testing phases, ensuring that all system components are built according to defined requirements. The document describes the system architecture, module design, database structure, and interface layouts, providing clear guidelines for transforming functional requirements into technical specifications that support reliability, security, and usability.
+1.2 Intended Audience 
+This document is intended for:
+	•	Development Team: To understand system functionality, architecture, and integration requirements for implementing the frontend, backend, and machine learning modules. 
+	•	Quality Assurance Team: To validate the developed system against the documented requirements and ensure that usability, performance, and reliability standards are achieved. 
+	•	Project Supervisor and Evaluators: To review, assess, and ensure that the project meets both academic standards and functional objectives. 
+	•	End Users: Fitness enthusiasts and health-conscious individuals who will utilize the system. 
+	•	Future Developers: To serve as a reference guide for maintenance, updates, and future enhancements of the CareWell AI system.
+1.3 Document Conventions 
+Font Style:  
+Calibri is used for the main text, and Times New Roman is used for headings and subheadings. 
+Font Sizes:  
+12 for regular text, 17 for headings and 16 for sub-headings. 
+Line Spacing:  
+1.5 for all paragraphs to ensure readability and neat presentation.
+ 
+CHAPTER 2, OVERALL SYSTEM DESCRIPTION 
+2.1 Project Background 
+Current fitness applications operate in isolation, forcing users to manage multiple disconnected apps for workout tracking, nutrition planning, and mental wellness. This fragmentation leads to poor user experience, inconsistent data tracking, and limited personalization. 
+Additionally, the absence of real-time exercise form correction increases injury risks for fitness enthusiasts. CareWell AI addresses these challenges by creating a unified platform that combines AI-powered workout guidance with posture correction, personalized nutrition planning, and wellness tracking in a single, cohesive system.
+2.2 Project Objectives 
+The CareWell AI system aims to achieve the following objectives:
+	•	Provide AI-Powered Workout Guidance: Deliver personalized exercise routines with real-time form correction using MediaPipe pose estimation
+	•	Offer Smart Nutrition Planning: Generate ML-driven diet recommendations based on user goals and preferences
+	•	Support Mental Wellness: Provide structured wellness activities and mood tracking
+	•	Deliver Unified Dashboard: Centralize all health metrics and progress tracking
+	•	Ensure User Safety: Prevent injuries through real-time exercise form monitoring
+	•	Enable Personalization: Adapt recommendations based on user progress and feedback 
+CHAPTER 3, ENTITY RELATIONSHIP DIAGRAM (ERD) 
+This section describes the Entity Relationship Diagram of the CareWell AI system, illustrating the key data entities, their attributes, and interrelationships that support personalized fitness guidance, nutrition management, and wellness monitoring. 
+3.1 Overview 
+The Entity Relationship Diagram provides a conceptual design of the CareWell AI database structure. It illustrates how data is stored, accessed, and related among the system's main entities, ensuring smooth data flow and consistency across all three modules. The ERD supports personalized recommendations, progress tracking, and secure information storage.
+3.2 Entities and Relationships 
+Entities 
+	•	User:
+	•	Attributes: userId (Primary Key), email, full_name, password_hash, created_at, updated_at
+	•	Description: Stores user authentication information with bcrypt-hashed passwords
+	•	UserProfile:
+	•	Attributes: profileId (Primary Key), userId (Foreign Key), sex, age, height,
+weight,hypertension, diabetes, BMI, fitness_level, fitness_goal, fitness_type, duration, username
+	•	Description: Stores comprehensive user profile and health information for       personalized recommendations
+	•	WorkoutPlan:
+	•	Attributes: planId (Primary Key), userId (Foreign Key), exercises, intensity, schedule
+	•	Description: Contains personalized workout routines and schedules
+	•	Exercise:
+	•	Attributes: exerciseId (Primary Key), name, description, muscleGroup, difficulty
+	•	Description: Stores exercise details for workout plans
+	•	NutritionPlan:
+	•	Attributes: planId (Primary Key), userId (Foreign Key), dailyCalories, macronutrients,       meals
+	•	Description: Contains personalized meal plans and nutrition targets
+	•	WellnessActivity:
+	•	Attributes: activityId (Primary Key), userId (Foreign Key), activityType, duration, moodScore, date
+	•	Description: Stores wellness activities and mood tracking data
+	•	ProgressRecord:
+	•	Attributes: recordId (Primary Key), userId (Foreign Key), date, metrics, goalsAchieved
+	•	Description: Tracks user progress across all modules
+Relationships:
+	•	A User has one UserProfile (1:1 relationship)
+	•	A User has one WorkoutPlan and one NutritionPlan
+	•	A User completes multiple WellnessActivities
+	•	A WorkoutPlan contains multiple Exercises
+	•	All modules contribute to ProgressRecords
+
+Figure 3.0: ENTITY RELATIONSHIP DIAGRAM (ERD) 
+ 
+CHAPTER 4: SEQUENCE DIAGRAMS 
+This chapter presents the sequence diagrams for the AlzCare Smart Companion Application, illustrating how patients, caregivers, and doctors interact with the system and its backend services. These diagrams describe the dynamic behavior of the system by showing the sequence of actions and communications required to complete key functionalities such as user authentication, patient–caregiver linking, doctor assignment, SOS alerts, missed reminder notifications, and periodic report generation. 
+4.1 Overview
+The sequence diagrams demonstrate how various components of CareWell AI communicate to execute essential operations. Each diagram shows the flow of requests and responses among system actors and internal components, ensuring all interactions are efficient and synchronized.
+4.2 User Registration
+This sequence diagram illustrates how new users create accounts with secure password handling.
+Step-by-Step Process:
+	•	User accesses registration page via Streamlit UI
+	•	User enters full name, email, and password
+	•	Application validates email format and password strength
+	•	System checks if email already exists in users collection
+	•	If email not found:
+	•	Password is hashed using bcrypt
+	•	New user record created in users collection
+	•	Success confirmation displayed
+	•	User redirected to login page
+	•	The session token is securely stored on the device for future logins. 
+
+
+4.3 User Login
+This sequence diagram shows how users securely authenticate to access their fitness dashboard.
+Step-by-Step Process:
+	•	User accesses login page via Streamlit UI
+	•	User enters registered email and password
+	•	Application sends credentials to verify against users collection
+	•	System queries users collection for the email
+	•	If email found:
+	•	System retrieves stored hashed password
+	•	Uses bcrypt.checkpw() to verify password
+	•	If match: sets st.session_state.auth_user with user details
+	•	Redirects to dashboard
+	•	If invalid credentials: error message displayed
+
+
+
+4.4 Profile Setup and Update
+This diagram explains how users create or update their fitness profiles with automatic BMI calculation.
+Step-by-Step Process:
+	•	User accesses profile page via Streamlit UI
+	•	User inputs profile data (sex, age, height, weight, fitness level, goal, type, duration, medical conditions)
+	•	System automatically calculates BMI = Weight / (Height/100)²
+	•	Application sends profile data to profiles collection
+	•	Backend saves/updates profile using upsert operation
+	•	Success confirmation displayed to user
+
+4.5 Workout Plan Generation
+This sequence diagram describes the process of generating personalized workout plans based on user profile data.
+Step-by-Step Process:
+	•	User clicks "Generate Workout Plan" in the application
+	•	System builds user_input from profile data (sex, age, BMI, goal, type, duration, fitness level)
+	•	Application checks plans collection for existing plan using user's email
+	•	If plan exists: retrieve and display existing plan
+	•	If no plan exists:
+	•	Call generate_plan(user_input) function with ML models
+	•	Create new plan dictionary with exercises and schedule
+	•	Save plan to plans collection using upsert operation
+	•	Display generated workout plan to user
+
+
+
+4.6 Nutrition Plan Generation
+This diagram shows how personalized nutrition plans are created based on user profile and fitness goals.
+Step-by-Step Process:
+	•	User accesses nutrition module via application
+	•	System checks nutrition_plans collection for existing plan
+	•	If plan found: display existing nutrition plan
+	•	If no plan exists:
+	•	Fetch user profile data (BMI, fitness_goal, medical conditions)
+	•	Calculate daily calorie needs and macronutrient distribution
+	•	Generate meal plan considering medical restrictions
+	•	Save nutrition plan to database
+	•	User can view and follow the generated plan
+
+ 
+4.7 Wellness Activity Tracking
+This sequence diagram illustrates how users log and track their mental wellness activities with mood scoring.
+Step-by-Step Process:
+	•	User accesses wellness tracking module
+	•	User selects wellness activity type (meditation, yoga, walking, etc.)
+	•	User enters activity duration and mood score (1-10 scale)
+	•	Application sends activity data to wellness_activities collection
+	•	System creates wellness activity record with timestamp
+	•	Success confirmation displayed
+	•	Activity history available for review
+
+CHAPTER 5: ARCHITECTURE DESIGN 
+5.1 Overview 
+The architecture of CareWell AI is designed as a modular, web-based system that enables seamless data exchange between workout, nutrition, and wellness modules. It ensures personalized recommendations through integrated ML services. The layered design promotes scalability, maintainability, and performance, while data security is maintained through proper authentication and access control.
+5.2 Components of Architecture 
+5.2.1 Web Application Interface (Streamlit)
+	•	Provides responsive web interface built with Streamlit
+	•	Displays unified dashboard with all three modules
+	•	Supports cross-platform accessibility through web browser
+	•	Handles user interactions and form submissions
+
+5.2.2 Backend Services (Python)
+	•	Handles business logic and data processing
+	•	Manages user authentication and data validation
+	•	Processes ML recommendations for workouts and nutrition
+	•	Coordinates data flow between frontend and database
+5.2.3 ML Services Layer
+	•	Workout Recommender: ML model for personalized exercise plans
+	•	Nutrition Engine: Diet recommendation system
+	•	Progress Analyzer: Data analysis for personalized insights
+	•	BMI Calculator: Automatic health metric calculations
+5.2.4 Database Layer (MongoDB)
+	•	Stores user profiles, workout plans, and nutrition data
+	•	Maintains exercise library and meal databases
+	•	Tracks wellness activities and progress records
+	•	Supports real-time data synchronization
+
+5.2.5 Authentication Service
+	•	Manages user registration and login
+	•	Secures user sessions with bcrypt password hashing
+	•	Maintains session state management
+	•	Ensures data privacy and security
+
+
+
+
+
+
+
+
+
+
+CHAPTER 6: CLASS DIAGRAM 
+This chapter describes the class diagram for the AlzCare Smart Companion Application, highlighting its main classes, their attributes, and methods. It provides a structured representation of how the system’s components such as patients, caregivers, doctors, reminders, notifications, and backend services interact to deliver the app’s intelligent support features. 
+6.1 Overview
+The class diagram of CareWell AI defines the system's static structure, showing major classes, their attributes, methods, and relationships. It represents how entities interact with the application and backend services to manage fitness activities, generate recommendations, and track progress.
+6.2 Classes and Descriptions
+6.2.1 User
+	•	Attributes: user_id, email, full_name, password, created_at
+	•	Methods: register(), login(), update_profile(), get_dashboard_data()
+
+6.2.2 Profile
+	•	Attributes: profile_id, user_id, age, sex, height, weight, bmi, fitness_level,fitness_goal, fitness_type, duration, hypertension, diabetes, updated_at
+	•	Methods: calculate_bmi(), update_profile(), get_profile_data()
+6.2.3 WorkoutPlan
+	•	Attributes: plan_id, user_id, plan_type, duration_weeks, weekly_schedule, intensity, generated_date
+	•	Methods: generate_plan(), update_plan(), get_plan(), delete_plan()
+6.2.4 NutritionPlan
+	•	Attributes: plan_id, user_id, daily_calories, macronutrients, meal_plan, generated_date
+	•	Methods: generate_plan(), update_plan(), get_plan(), calculate_calories()
+
+6.2.5 WellnessActivity
+	•	Attributes: activity_id, user_id, activity_type, duration, mood_score, notes, logged_at
+	•	Methods: log_activity(), get_activities(), calculate_mood_trends()
+
+6.2.6 AuthService
+	•	Attributes: None
+	•	Methods: hash_password(), verify_password(), create_session(), validate_session()
+
+6.2.7 MLRecommender
+	•	Attributes: model_weights, scaler, encoders
+	•	Methods: load_models(), preprocess_input(), generate_workout_plan(), generate_nutrition_plan()
+
+6.2.8 DatabaseService
+	•	Attributes: db_connection, collections
+	•	Methods: connect_db(), find_one(), update_one(), insert_one(), upsert()
+ 
+
+Figure 6.0: Class Diagram for CareWell AI
+CHAPTER 7: INTERFACE DESIGN 
+7.1 Overview
+The CareWell AI web application provides a user-friendly interface that integrates all three modules through a unified dashboard. The design emphasizes simplicity, accessibility, and seamless navigation between workout guidance, nutrition planning, and wellness tracking.
+7.2 Key Interfaces
+7.2.1 Welcome and Registration Interface
+	•	Purpose: Provides entry point with user registration
+	•	Features: Welcome screen, registration form, fitness goal selection
+
+7.2.2 Login Interface
+	•	Purpose: Secure user authentication
+	•	Features: Email/password fields, password recovery option
+
+7.2.3 Main Dashboard Interface
+	•	Purpose: Central hub displaying all module data
+	•	Features: Progress overview, quick access to all modules, achievement tracking
+7.2.4 Profile Management Interface
+	•	Purpose: User profile setup and updates
+	•	Features: Personal information form, health metrics, BMI calculator
+
+7.2.5 Workout Module Interface
+	•	Purpose: Personalized workout planning and tracking
+	•	Features: Exercise plans, schedule view, progress tracking
+
+7.2.6 Nutrition Module Interface
+	•	Purpose: Personalized meal planning and tracking
+	•	Features: Meal plans, calorie tracker, food diary, progress charts
+
+7.2.7 Wellness Module Interface
+	•	Purpose: Mental wellness activity management
+	•	Features: Activity suggestions, mood tracking, relaxation exercises
+
+
+
+
+
+                             Figure 7.1: Login Interface
+
+
+
+
+		Figure 7.2: Main dashboard interface
+
+
+
+				Figure 7.3: Profile Management interface
+
+
+
+				
+
+
+				     Figure 7.4: Nutrition module interface
+
+				Figure 7.5: Workout module interface
+
+
+
+CHAPTER 8, TEST CASES 
+8.1 Overview
+The test cases ensure that all critical features of CareWell AI function reliably across all modules. Testing validates that the web application and backend services work together seamlessly to deliver personalized recommendations, and accurate progress tracking.
+8.2 Test Case Descriptions
+Test Case ID: TC01 Feature: User Registration Description: Verify new users can create accounts with secure password hashing Expected Outcome: Account created successfully with hashed password stored
+Test Case ID: TC02 Feature: User Login Description: Validate user authentication with correct and incorrect credentials Expected Outcome: Successful login with valid credentials, proper error with invalid
+Test Case ID: TC03 Feature: Profile Management Description: Test profile creation and update with BMI calculation Expected Outcome: Profile saved correctly with accurate BMI computation
+Test Case ID: TC04 Feature: Workout Plan Generation Description: Test ML-driven workout plan creation based on user profile Expected Outcome: Personalized workout plan generated and stored
+Test Case ID: TC05 Feature: Nutrition Plan Generation Description: Validate nutrition plan creation with calorie calculations Expected Outcome: Appropriate nutrition plan generated based on user goals
+Test Case ID: TC06 Feature: Wellness Activity Tracking Description: Verify wellness activity logging and mood tracking Expected Outcome: Activities tracked correctly with mood scores recorded
+Test Case ID: TC07 Feature: Data Persistence Description: Test all CRUD operations across MongoDB collections Expected Outcome: Data properly stored, retrieved, updated, and deleted
+Test Case ID: TC08 Feature: Session Management Description: Validate user session persistence and security Expected Outcome: Sessions maintained securely across application usage
+

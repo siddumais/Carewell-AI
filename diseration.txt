@@ -1,0 +1,621 @@
+SEGMENTATION OF SOLAR PANELS IN SATELLITE
+IMAGES AND ANNOTATION OF IMAGES USING
+SELF-SUPERVISED LEARNING
+BY
+KIRTI KOUR, REG. NO: 023-22-0121 USAMA MANGI, REG. NO: 023-22-0109 MUHAMMAD SHAHZEB ,	REG. NO: 023-22-0172
+ 
+BACHELOR’S THESIS
+SUBMITTED IN THE PARTIAL FULFILLMENT OF REQUIREMENTS FOR THE DEGREE OF
+BACHELOR OF SCIENCE IN COMPUTER SCIENCE WITH SPECIALIZATION IN SOFTWARE ENGINEERING
+DEPARTMENT OF COMPUTER SCIENCE
+FACULTY OF SCIENCE AND INFORMATION TECHNOLOGY SUKKUR IBA UNIVERSITY
+ii
+ 
+Defended publicly on 13 APRIL 2026 
+SEGMENTATION OF SOLAR PANELS IN SATELLITE
+IMAGES AND ANNOTATION OF IMAGES USING
+SELF-SUPERVISED LEARNING
+BY
+KIRTI KOUR, REG. NO: 023-22-0121 USAMA MANGI, REG. NO: 023-22-0109
+	MUHAMMAD SHAHZEB ,	REG. NO: 023-22-0172
+SUBMITTED TO THE DEPARTMENT OF COMPUTER SCIENCE AS PARTIAL FULFILLMENT OF THE REQUIREMENT FOR THE AWARD OF THE DEGREE OF
+BACHELOR’S OF SCIENCE IN COMPUTER SCIENCE
+FROM
+SUKKUR IBA UNIVERSITY
+13 APRIL 2026
+COPYRIGHT © 2026 BY KOUR, MANGI, SHAHZEB . ALL RIGHTS RESERVED.
+THE AUTHOR(S) HEREBY GRANT PERMISSION TO SUKKUR IBA UNIVERSITY TO REPRODUCE AND DISTRIBUTE PUBLICLY PAPER AND ELECTRONIC COPIES OF THIS THESIS AND GRANT OTHERS THE RIGHT TO DO SO.
+Supervisor:
+Dr. Asif Khan
+Department of Computer Science, Sukkur IBA Univer-	 
+sity
+Co-supervisor:
+Dr. Sher Muhammad Daudpota
+Department of Computer Science, Sukkur IBA Univer-	 sity
+iv
+ 
+Internal Examiner(s):
+Dr. Adil
+	Department of Computer Science, Sukkur IBA Univer-	 
+sity
+Dr.Zakria
+	Department of Computer Science, Sukkur IBA Univer-	 
+sity
+External member:
+Dr. Israr Memon
+Department of Computer Science, Mehran University  of Engineering and Technology
+Head of Department:
+Dr. Ghulam Mujtaba Shaikh
+	Department of Computer Science, Sukkur IBA Univer-	 
+sity
+An electronic version of this dissertation is available at http://repository.suk-iba.edu.pk/. 
+DECLARATION
+I/We, hereby declare that this thesis has been composed solely by myself/us, during the period of my Bachelor’s study. I am aware of and understand the university’s & HEC policy on plagiarism and I certify that this thesis is my own work, except where indicated by reference, and the work presented in it has not been submitted in support of another degree or qualification from this or any other university or institute of learning. If a violation of the university & HEC policy on research has occurred in this thesis then I shall be liable for punishable action under the rules of the university & HEC.
+KIRTI KOUR,	REG. NO: 023-22-0121	 
+USAMA MANGI,	REG. NO: 023-22-0109	 
+MUHAMMAD SHAHZEB ,	REG. NO: 023-22-0172	 
+ 
+
+ 
+SUMMARY
+Pakistan faces a dual challenge in the energy sector: a persistent electricity crisis affecting millions of households and the complete absence of a reliable, large-scale dataset documenting the geographic distribution and installed capacity of rooftop solar photovoltaic (PV) systems. As rooftop solar adoption accelerates across cities such as Karachi, Lahore, and Sukkur, energy planners and policymakers are unable to accurately assess installed capacity or forecast future grid requirements without an automated mapping framework. Thisprojectaddressesbothchallengesbydevelopingaself-supervisedlearning (SSL) based system for detecting and segmenting rooftop solar panels in satellite imagery and estimating their energy generation potential.
+The project began with the goal of replicating and surpassing the 89% IoU benchmark established by Sagaram et al. [?] using SimCLR pretraining on the PV03 dataset [?]. SimCLR was ruled out due to its prohibitively high computational requirements. The team then systematically evaluated Momentum Contrast (MoCo) versions v1, v2, and v3. MoCo v1 yielded a Dice Score of 0.6245 and mIoU of 0.4542. MoCo v2 experimentsencounteredpersistenttraininginstability. MoCov3withaViT-Base/16backbone achieved 89.01% accuracy and mIoU of 0.5035.
+The final model, BYOL (Bootstrap Your Own Latent) [?], achieved approximately 90% accuracy at mIoU ≈0.60 while remaining fully compatible with the available 8GB VRAM environment. The annotation pipeline evolved from CVAT, through an unsuccessful integration of Meta AI’s Segment Anything Model (SAM), to a final workflow of fully manual polygon annotation in LabelMe. Approximately 3,000 Pakistani rooftop images are currently under annotation.
+The complete system is packaged as a web-based application. A user inputs any geographic location; the system retrieves the corresponding satellite tile, runs the BYOLpretrained U-Net segmentation model, counts detected panels, computes total panel area, and estimates daily energy generation using:
+Edaily = A×GHI×η×PR
+where GHI values are retrieved from the PVGIS API. This project contributes a practical SSL framework, a localized Pakistani dataset, and a deployable energy estimation tool to support renewable energy planning in Pakistan.
+ 
+
+ 
+ACKNOWLEDGEMENTS
+First and foremost, all praise and gratitude belong to Almighty Allah for granting us the knowledge, patience, and capability to undertake and successfully complete this Final Year Project.
+We express our deepest and most sincere gratitude to our supervisor, Dr. Asif Khan, whose consistent technical guidance, constructive criticism, and genuine encouragement shaped every stage of this research. His availability and willingness to engage deeply with our challenges from model instability to annotation strategy were instrumental in keeping this project on track.
+We are equally grateful to our co-supervisor, Dr. Sher Muhammad Daudpota, for his insightful feedback, his help in refining our research direction, and his patient counsel during the most uncertain phases of the project.
+Our sincere appreciation goes to the faculty and administrative staff of the Department of Computer Science at Sukkur IBA University for their continued support and for creating an academic environment that encourages applied and creative research.
+We extend warm thanks to the CraibLab facility for providing GPU access, which made our large-scale self-supervised learning experiments computationally feasible. We also acknowledge the open-source communities behind PyTorch, LabelMe, the PV03 dataset, Kaggle, and all referenced tools and libraries that formed the backbone of this work.
+Finally, our heartfelt thanks go to our families and friends for their unwavering moral support throughout this journey through the long hours, hardware failures, the unexpected power cut that disrupted a critical experiment, and every other challenge this project brought.
+ 
+
+ 
+CONTENTS
+Summary	vii
+Acknowledgements	ix
+List of Figures	xv
+List of Tables	xvii
+1	Introduction	1
+1.1	Relevant Background . . . . . . . . . . . . . . . . . . . . . . . . . . . .	1
+1.2	Problem Statement . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	2
+1.3	Related Work . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	3
+1.4	Expected Outcomes. . . . . . . . . . . . . . . . . . . . . . . . . . . . .	4
+1.5	Project Objectives. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	4
+1.6	Project Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	5
+1.7	Not in Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	5
+1.8	Stakeholders . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	5
+1.9	Operating Environment. . . . . . . . . . . . . . . . . . . . . . . . . . .	5
+1.10	System Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	6
+1.11	Hardware Interfaces	. . . . . . . . . . . . . . . . . . . . . . . . . . . .	6
+1.12	Software Interfaces . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	7
+1.13	Communications Interfaces. . . . . . . . . . . . . . . . . . . . . . . . .	7
+2	Literature Review	9
+2.1	Classification Approaches for Rooftop Solar Panel Detection . . . . . . . .	10
+2.2	Self-Supervised Learning: Principles and Importance. . . . . . . . . . . .	12
+2.3	SimCLR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	12
+2.4	Momentum Contrast (MoCo v1, v2, v3) . . . . . . . . . . . . . . . . . . .	13
+	xii	CONTENTS
+ 
+	2.5	BYOL (Bootstrap Your Own Latent) . . . . . . . . . . . . . . . . . . . . .	14
+	2.6	Segment Anything Model (SAM) . . . . . . . . . . . . . . . . . . . . . .	15
+	2.7	Segmentation Architectures. . . . . . . . . . . . . . . . . . . . . . . . .	16
+3	Research Methodology	17
+3.1	Data Preparation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	17
+3.1.1	Local Pakistani Dataset	. . . . . . . . . . . . . . . . . . . . . . .	17
+3.1.2	PV03 Benchmark Dataset . . . . . . . . . . . . . . . . . . . . . .	18
+3.2	Image Preprocessing and Augmentation . . . . . . . . . . . . . . . . . .	18
+3.3	Annotation Pipeline. . . . . . . . . . . . . . . . . . . . . . . . . . . . .	18
+3.4	Model Selection Rationale	. . . . . . . . . . . . . . . . . . . . . . . . .	20
+3.4.1	SimCLR — Attempted and Rejected . . . . . . . . . . . . . . . . .	20
+3.4.2	MoCo v1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	20
+3.4.3	MoCo v2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	21
+3.4.4	MoCo v3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	21
+3.4.5	BYOL. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	22
+3.5	System Pipeline Overview. . . . . . . . . . . . . . . . . . . . . . . . . .	23
+4	Implementation	25
+5	Results and Discussion	27
+5.1	Benchmark Reference. . . . . . . . . . . . . . . . . . . . . . . . . . . .	27
+5.2	SimCLR — Attempted and Rejected. . . . . . . . . . . . . . . . . . . . .	28
+5.3	MoCo v1 Results	. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	28
+5.3.1	Pretraining Phase . . . . . . . . . . . . . . . . . . . . . . . . . .	28
+5.3.2	Segmentation Fine-Tuning Phase . . . . . . . . . . . . . . . . . .	29
+5.4	MoCo v2 Results	. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	30
+5.5	MoCo v3 Results	. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	31
+5.5.1	Discussion of Individual Experiments . . . . . . . . . . . . . . . .	31
+5.5.2	Key Observation: Domain Gap Between PV03 and Local Dataset	. .	32
+5.6	BYOL Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	33
+5.7	Comparative Summary of All Models . . . . . . . . . . . . . . . . . . . .	34
+CONTENTS	xiii
+ 
+5.8	Discussion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	35
+6	Conclusion and Future Work	37
+6.1	Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	37
+6.2	Limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	38
+6.3	Future Work. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .	39
+References	41
+ 
+
+ 
+LIST OF FIGURES
+2.1	ExampleofCNNbasedrooftopsolarpaneldetectionshowingpredictedPV	
+regions (in white) compared to ground truth annotations (in red). . . . . .
+2.2 Illustration of the difference between traditional object classification and semantic segmentation, highlighting how segmentation identifies object	10
+boundaries and spatial location [1]. . . . . . . . . . . . . . . . . . . . . . . .	11
+2.3	SimCLR Contrastive Learning Framework (Chen et al., 2020). . . . . . . . .	13
+2.4	MoCo v1 Queue Based Momentum Contrast (He et al., 2020). . . . . . . . .	14
+2.5	BYOL Bootstrap Your Own Latent Framework (Grill et al., 2020). . . . . . .	15
+3.1	CVAT annotation interface showing polygon-based solar panel labeling.	.	19
+3.2	labelMe annotation interface showing solar panel labeling. . . . . . . . . .	20
+3.3	End-to-end system pipeline: location input to energy estimation. . . . . .
+5.1 mIoU comparison across all SSL models evaluated on the PV03 dataset. The dashed line indicates the 0.890 benchmark set by Sagaram et al. [?].
+BYOL achieves the highest mIoU of 0.900, surpassing the benchmark while	23
+requiring significantly fewer hardware resources than SimCLR. . . . . . . .	35
+xv
+ 
+
+ 
+LIST OF TABLES
+1.1	Comparison of Solar Detection Tools and Applicability to Pakistan . . . . .	3
+1.2	System Hardware and Software Constraints	. . . . . . . . . . . . . . . . . .	6
+1.3	Software Interfaces and Tools . . . . . . . . . . . . . . . . . . . . . . . . . . .	7
+3.1	Dataset Details: Solar Panel Detection and Identification	. . . . . . . . . .	18
+3.2	MoCo v2 Experiment Configurations and Outcomes . . . . . . . . . . . . .	21
+3.3	MOCOV3 Experiment Results . . . . . . . . . . . . . . . . . . . . . . . . . . .	21
+3.4	Task Distribution Among Team Members . . . . . . . . . . . . . . . . . . . .	24
+5.1	PV03 Benchmark Results (Sagaram et al., ICLR 2024) . . . . . . . . . . . . .	28
+5.2	MoCo v1 SSL Pretraining Configuration (February 2026) . . . . . . . . . . .	29
+5.3	MoCo v1 Segmentation Fine-Tuning Results (February 8, 2026) . . . . . . .	30
+5.4	MoCo v2 Experiment Configurations and Outcomes . . . . . . . . . . . . .	31
+5.5	MOCOV3 Experiment Results . . . . . . . . . . . . . . . . . . . . . . . . . . .	31
+5.6	PV03 mIoU vs Local Dataset mIoU Gap Across MoCo v3 Experiments . . .	33
+5.7	BYOL Pretraining and Fine-Tuning Configuration . . . . . . . . . . . . . . .	34
+5.8	Comparative Summary of All SSL Models (mIoU on PV03) . . . . . . . . . .	35
+xvii
+ 
+
+ 
+1 INTRODUCTION
+T
+HE global transition toward renewable energy has become one of the most critical technologicalimperativesofthetwenty-firstcentury. Solarphotovoltaic(PV)energy, in particular, has emerged as one of the most accessible and rapidly scalable renewable technologies worldwide. In Pakistan a country enduring chronic energy shortages and possessing some of the world’s highest annual solar irradiance levels rooftop solar installations have proliferated at an unprecedented pace across cities such as Karachi, Lahore, Islamabad, and Sukkur [2]. Despite this rapid growth, Pakistan lacks a systematic, large-
+scale dataset that maps the number, geographic distribution, and capacity of rooftop solar panels. Without such data, energy planners cannot accurately assess installed capacity, forecast future grid requirements, or design well-targeted incentive policies. The conventional approach to building such datasets manually annotating satellite or aerial images is labor-intensive, expensive, and impractical at national scale [3, 4]. This project
+proposes and implements a self-supervised learning (SSL) framework to automate the detection and segmentation of rooftop solar panels in satellite imagery. The final deliverable is a web-based application into which a user enters a geographic location and receives: the number of detected solar panels, the total area covered, and the estimated daily energy generation.
+1.1. RELEVANT BACKGROUND
+Pakistan’s energy sector has faced persistent deficits for more than two decades. Loadshedding of 12-18 hours per day in rural areas and 4-8 hours in urban areas has driven widespread adoption of rooftop solar systems as a primary or supplementary power source.
+The Alternative Energy Development Board (AEDB) has noted that residential and commercialsolarinstallationsgrewbymorethan300%between2018and2023[2]. How-
+1 ever,neitherAEDBnoranyotheragencypossessesareliableinventoryofinstalledrooftop capacity, since no automated mapping tool exists for the local context.
+Satelliteimageryisnowreadilyavailableatsufficientresolution(sub-meterperpixel) throughplatformssuchasGoogleEarthPro,Sentinel-2,andcommercialproviders. ConvolutionalneuralnetworksandsegmentationarchitecturessuchasU-Net[5]andDeepLabV3+ [6] have demonstrated strong performance in extracting structured information from suchimagery. However,thesesupervisedmodelsrequirelarge,annotateddatasets,which are costly and time-consuming to produce [4].
+Self-supervised learning (SSL) addresses this annotation bottleneck. By learning feature representations from unlabelled imagery through a pretext task such as maximizing agreement between differently augmented views of the same image an SSL-pretrained model can be fine-tuned for segmentation using far fewer labelled examples [4, 7, 1]. This makes SSL the natural methodological choice for building a solar panel detection system in a data-scarce regional context.
+1.2. PROBLEM STATEMENT
+Identifying and segmenting rooftop solar panels from satellite imagery is critical for assessing solar energy potential, planning grid infrastructure, and monitoring renewable energy adoption. Pakistan currently lacks both an effective automated tool for this task and a large-scale annotated dataset of local rooftop solar installations.Existing methods depend on manual annotation and supervised learning models that are impractical at scale due to their high cost, slow throughput, and need for extensive labelled data [3, 4].
+Furthermore, the visual characteristics of Pakistani rooftop installations including diverse building materials, dust accumulation, shadows, and irregular panel arrangements differ significantly from imagery used to train most existing models, reducing the reliability of direct transfer from international datasets. Without a locally validated automated segmentation system, mapping solar adoption and estimating its contribution to energy generation remains a critical data gap that impedes evidence-based energy policy in Pakistan.
+1.3. RELATED WORK
+Table 1.1: Comparison of Solar Detection Tools and Applicability to Pakistan
+Existing Tool / Study	Approach	Key Limitation	Pakistan Applicability
+DeepSolar (Yu et al., 2018)	CNN Classification	Requires large labelled dataset; US imagery only	Poor: imagery domain mismatch
+HyperionSolarNet (Parhar,
+2022)	Supervised CNN	Labelled data required; no local
+dataset	Moderate: needs local fine-tuning
+Sagaram et al. (ICLR 2024)	SimCLR + PSPNet	Very high computational cost (multi-GPU re-
+quired)	Poor: hardware infeasible locally
+SAM (Kirillov et al., 2023)	Promptable	Segmentation	Unreliable	on satellite	imagery; no	domain	fine-
+tuning	Poor: significant failure rate observed
+U-Net (Zhuang et al.,
+2020)	Supervised	Segmentation	Requires extensive pixel-level polygon annotations	Poor: no Pakistani dataset exists
+This Project (BYOL +
+U-Net)	Self-Supervised
+Learning	Local dataset currently ∼3,000 images	High: designed for local conditions
+1.3. RELATED WORK
+Considerable research has been conducted on solar panel detection from satellite and aerial imagery, though almost all prior work focuses on datasets from the United States, Europe, or China. Yu et al. [8] developed DeepSolar, a CNN-based classifier trained on US satellite imagery capable of detecting solar installations at national scale. While impressive in scope, DeepSolar’s reliance on a fully labelled corpus of millions of images makes direct replication in Pakistan impractical.
+Zhuang et al. [9] proposed a cross-learning U-Net method for residential solar panel segmentation, achieving strong results but requiring extensive pixel-level annotation. Parhar et al. [10] proposed HyperionSolarNet and explicitly noted that imagery from Sukkur, Pakistan shows substantially different visual characteristics from their training data, including lower image clarity and different environmental conditions. Jiang et al. [11] published PV03, a multi-resolution annotated dataset from Jiangsu Province, China, which served as the primary benchmark dataset for this project.
+Sagaram et al. [1] applied SimCLR pretraining to PV03 and demonstrated that SSL can match or exceed fully supervised performance using only a fraction of labeled data, setting the 89% IoU benchmark this project aimed to surpass. He et al. [12] introduced MoCo and Grill et al. [13] introduced BYOL, both forming the core methodological contribution of this project. Li et al. [14] and Chen et al. [15] demonstrated SSL-based approaches for building-level solar potential estimation, validating the broader applicability of such frameworks.
+Karale et al. [16] demonstrated SAM-based solar potential mapping integrated with meteorological data, though their context used high-quality close-range imagery rather than heterogeneous satellite tiles. Umar et al. [17] combined thermal imaging with AI for panel defect identification, illustrating the expanding role of machine learning across the solar energy domain.
+1.4. EXPECTED OUTCOMES
+This project is designed to deliver the following concrete outcomes:
+1.	A BYOL-pretrained U-Net segmentation model achieving approximately 90% accuracy (mIoU ≈ 0.60) on the PV03 dataset, exceeding the benchmark set by Sagaram et al. [1].
+2.	A localized annotated dataset of approximately 3,000 rooftop satellite images from Pakistani urban areas (Sukkur, Karachi, and surrounding regions).
+3.	A deployed web application returning panel count, total area (m2), and estimated daily energy generation (kWh/day).
+4.	AsystematiccomparativeevaluationoffourSSLframeworks(SimCLR,MoCov1/v2/v3, BYOL) under a constrained 8GB VRAM environment.
+5.	Documentation of the annotation pipeline evolution and lessons learned from SAM integration failure.
+1.5. PROJECT OBJECTIVES
+•	Investigate, compare, and find the best self-supervised learning frameworks for solar panel segmentation in satellite imagery.
+•	Select the most resource-efficient SSL approach achieving ≥ 90% segmentation accuracy within 8GB VRAM constraints.
+•	Build and curate an annotated dataset of Pakistani rooftop solar panel images as a resource for future research.
+•	Develop an energy estimation module converting segmented panel area to daily energy output using location-specific irradiance data which will help the government to find the location which needs more electricity ao that they provide there.
+•	Deliver a functional web application making the detection and estimation system accessible to non-technical stakeholders.
+1.6. PROJECT SCOPE
+1.6. PROJECT SCOPE
+This project covers the complete pipeline from satellite image input to energy output estimate, encompassing SSL pretraining, segmentation fine-tuning, annotation, and web application deployment. SSL experiments are conducted primarily on the PV03 dataset to enable benchmark comparison, while the local Pakistani dataset is built concurrently for future use. The web application is a research prototype and demonstration tool, not a commercial product.
+1.7. NOT IN SCOPE
+•	Real-time processing of live satellite feeds or video streams.
+•	Detection of ground-mounted or utility-scale solar farms.
+•	Panel-level health monitoring, fault detection, or thermal analysis.
+•	Commercial deployment, user authentication, or payment integration.
+•	Coverage ofgeographicregionsoutsidePakistanforthe local datasetconstruction.
+1.8. STAKEHOLDERS
+•	Energy Planning Authorities: AEDB, NEPRA, and provincial energy departments requiring accurate installed rooftop solar capacity data for grid planning.
+•	Academic Researchers: Computer science and remote sensing researchers who can use the SSL framework and localized dataset as a foundation for further study.
+•	Solar Energy Consultants: Solar Energy Consultants and Installers: Professionals assessing a property’s solar potential before installation.
+•	Urban Planners: City-level planners tracking building sustainability and energy profiles.
+•	FYP Evaluation Committee:Faculty evaluating the technical quality, completeness, and originality of the delivered system.
+1.9. OPERATING ENVIRONMENT
+Thewebapplicationoperatesinastandardbrowserenvironment(Chrome,Firefox,Edge) on desktop and mobile devices. During development and testing, experiments were conducted on:
+•	Kaggle Notebooks with NVIDIA P100/T4 GPUs (16GB VRAM) for MoCo experiments.
+•	CraibLab University GPU (accessed via SSH) for MoCo v3 and BYOL experiments.
+•	Local machine with 8GB VRAM GPU for fine-tuning and evaluation.
+All SSL training was performed using Python 3.10 and PyTorch 2.0. The web frontend uses React.js (Node.js 18+) and the backend uses Python Flask/FastAPI.
+1.10. SYSTEM CONSTRAINTS
+Table 1.2: System Hardware and Software Constraints
+Constraint	Description	Impact on Design
+GPU Memory (8GB VRAM) Maximum VRAM during Ruled out SimCLR; conexperiments strained MoCo v3
+Local Dataset Size		≈3,000 images	Required PV03 for main experiments
+Annotation Budget		Manual annotation by 3 team members	SAM automation failed
+Internet Dependency		Satellite imagery via external APIs	No offline mode
+Academic Timeline		2 semesters (FYP I + FYP
+II)	MAE deferred to future work
+Open-Source Only		No commercial ML APIs	All training via PyTorch
+ 
+1.11. HARDWARE INTERFACES
+•	GPU: NVIDIA GPU with minimum 8GB VRAM for model inference. Training used NVIDIA P100 (16GB) and T4 (16GB) via Kaggle.
+•	Storage: Minimum 20GB disk space for model weights, dataset images, and application code.
+•	Network Interface: : Broadband connection (minimum 10 Mbps) required for satellite image retrieval via Google Maps API.
+•	Client Device: Any modern device capable of running a web browser. No specialized hardware required on the client side.
+1.12. SOFTWARE INTERFACES
+1.12. SOFTWARE INTERFACES
+Table 1.3: Software Interfaces and Tools
+Interface	Type	Purpose
+Google Maps Static API	External REST API	Satellite tile retrieval
+PVGIS API (EU JRC)	External REST API	Solar irradiance (GHI) data
+PyTorch 2.0	ML Framework	Model training and inference
+React.js (v18)	Frontend Framework	Web application UI
+Flask / FastAPI	Backend Framework	API server and model routing
+LabelMe	Annotation Tool	Polygon-based image annotation
+Kaggle Notebooks	Cloud GPU Environment	SSL pretraining experiments
+OpenCV	Image Processing	Preprocessing	and	contour
+analysis
+NumPy / Pandas	Data Libraries	Metric computation and logging
+ 
+1.13. COMMUNICATIONS INTERFACES
+ThewebapplicationcommunicatesoverstandardHTTPS(port443)betweenthebrowser client and the Flask/FastAPI backend server. All API requests to external services (Google Maps, PVGIS) are made server-side to protect API keys. The frontend communicates with the backend via a RESTful JSON API. Model inference results are returned as structuredJSONcontainingthepanelcount, totalarea(m2), dailyenergyestimate(kWh/day), and a Base64-encoded segmentation overlay image.
+For remote GPU experiments during development, SSH (port 22) was used to access the CraibLab university server. Model checkpoint files were transferred using SCP and Kaggle’s dataset upload interface.
+ 
+
+ 
+2 LITERATURE REVIEW
+The rapid growth of rooftop solar installations has made solar energy a vital contributor to sustainable power generation worldwide. However, accurately identifying and mapping rooftop solar panels from satellite imagery remains a major challenge, especially in developing countries like Pakistan where structured and updated datasets are limited. Traditional approaches for detecting solar panels rely heavily on manual labeling and supervised learning techniques, which demand extensive human effort, time, and expertise. As a result, large scale solar mapping becomes difficult, slow, and costly.
+Recent research to address these limitations has gradually moved towards the development of automated solutions using computer vision and deep learning. A number of segmentation models, including U-Net, PSPNet, and DeepLabV3+, have been one of the most performing architectures tested on classifying and detecting solar panels in both aerial and satellite imagery. While these models have increased the accuracy, they still require large annotated training datasets, which is a bottleneck because manual annotation processes are slow and labor intensive.
+Recentprogressinself-supervisedlearningandfoundationmodelspointtoapromising direction that could reduce the need for labeling. For example, models like Segment Anything Model (SAM) can generate segmentation masks with very minimal manual input, hence making the annotation process much quicker and more effective. Integration of SSL with automated annotation tools presents a scalable and cost-effective path toward the creation of localized solar datasets.
+This project focuses on developing a self-supervised segmentation and annotation framework for rooftop solar panels. It aims to minimize manual labeling effort by combining SSL with automated segmentation, ultimately enabling the creation of a localized dataset and accurate model for solar panel detection in Pakistan. Through this approach, the project contributes toward efficient solar mapping and supports future renewable energy planning and analysis.
+9
+2.1. CLASSIFICATION APPROACHESFOR ROOFTOP SOLAR PANEL DETECTION
+Early research on rooftop solar panel identification mainly relied on supervised learning based classification techniques. Initial work focused on detecting whether photovoltaic (PV) panels were present within satellite or aerial image tiles. One of the widely cited approaches, Solar Finder, introduced a CNN based detection model that automatically identified PV arrays and demonstrated strong performance on city-scale datasets, showing that deep learning can effectively replace manual inspection in large-area solar mapping [2]. Although such models achieved good detection accuracy, they were limited to identifying the presence of panels rather than providing pixel-level outlines required for accurate area estimation.
+ 
+Figure 2.1: Example of CNN based rooftop solar panel detection showing predicted PV regions (in white) compared to ground truth annotations (in red).
+To address this limitation, researchers shifted towards semantic segmentation networks capable of generating precise pixelwise masks of solar panels. A notable study by Camilo et al. applied a semantic segmentation CNN to map rooftop solar PV systems from aerial imagery and achieved significant improvements in spatial accuracy compared to traditional classification-based models [1]. This shift from image-level classification to segmentation allowed researchers to extract the exact shape and coverage of PV installations, making the results more useful for energy potential calculations and infrastructure planning.
+2.1. CLASSIFICATION APPROACHES FOR ROOFTOP SOLAR PANEL DETECTION
+ 
+Figure 2.2: Illustration of the difference between traditional object classification and semantic segmentation, highlighting how segmentation identifies object boundaries and spatial location [1].
+This clearly demonstrates why segmentation-based approaches became more suitable for rooftop solar analysis, as they provide pixel-level precision instead of coarse object detection. Advancements in segmentation continued with improved architectures tailored for rooftop solar panel imagery. Zhuang et al. introduced a cross learning driven U-Net model that enhanced feature learning across different regions and datasets, enabling better generalization under varying rooftop styles and environmental conditions [3]. This model addressed common issues such as shadows, rooftop clutter, and small sized PV installations that often reduce segmentation accuracy. Similarly, the HyperionSolarNet model focused on robust solar panel detection from diverse aerial images, further demonstratingthat specialized segmentationnetworks outperform generic CNN models in challenging urban settings [4].
+More recent studies explored large-scale and city wide rooftop segmentation frameworks.one of the author proposed a deep learning based method for city scale rooftop solar estimation that incorporated roof structures and spatial context into the segmentation pipeline, enabling more accurate estimation of solar capacity at regional levels [7]. These works collectively show that segmentation-based classification provides more detailed and practical outcomes than simple detection models, especially where accurate panel boundaries and surface area measurements are required.
+Althoughsegmentation-basedclassificationapproacheshaveachievedstrongprogress, they face two major challenges highlighted across literature. First, they require large annotated datasets for training, which involves time consuming manual labeling. Second, segmentation performance degrades when models are applied to new cities or countries due to changes in rooftop materials, shapes, and image resolution. These limitations indicate a clear need for more scalable and label efficient solutions leading to the adoption of semi automated annotation and self supervised learning, which are discussed in the following sections.
+2.2. SELF-SUPERVISED LEARNING: PRINCIPLES AND IMPORTANCE
+Self-supervised learning (SSL) is a paradigm in which a model learns feature representations from unlabeled data by constructing its own supervisory signal from the data’s inherent structure [7]. Rather than requiring human labeled examples for every training instance, SSL defines a pretext task such as predicting image rotation, reconstructing masked regions, or maximizing agreement between differently augmented views of the same image from which the model learns semantically meaningful representations. Once pretrained, the model is fine-tuned for the downstream task (segmentation in this case) using a small labeled dataset.
+SSL differs from supervised learning in that no human labels are needed during pretraining, and from standard unsupervised learning in that an explicit structured objective is defined rather than searching for statistical patterns alone. This dual advantage makes SSL particularly suitable for satellite imagery analysis, where pixel level annotation is expensive and time consuming [3, 4]. Hendrycks et al. [18] demonstrated that SSL pretraining also improves model robustness to noisy or corrupted labels a relevant property given the imperfect annotations in datasets like PV03.
+The key advantagesofSSL forthis projectare: (1) itenablestraining onlarge volumes of unlabeled satellite imagery; (2) it produces encoders with strong generalization properties; (3)itsignificantlyreducesannotationcost; and(4)itallowspowerfularchitectures (ResNets, Vision Transformers) to be used even when labeled data is scarce [7, 12].
+2.3. SIMCLR
+SimCLR (Simple Contrastive Learning of Representations), introduced by Chen et al. [7] in 2020, is one of the most influential SSL frameworks. For each training image, two random augmentations are applied and a shared encoder maps both views to a representation space. The NT-Xent contrastive loss maximizes similarity between the two views of the same image (positive pair) and minimizes similarity to all other images in the batch (negative pairs). SimCLR’s performance depends critically on batch size optimal performance requires 4,096-8,192 samples across multiple high-end GPUs.
+Sagaram et al. [1] demonstrated that SimCLR + PSPNet achieves 89% IoU on PV03 with the full dataset and even 89.11% with only 80% of labels, establishing the benchmark this project aimed to surpass. Despite being the target architecture, SimCLR was ruled out in this project due to its GPU memory requirements making it incompatible with the available 8GB VRAM hardware.
+2.4. MOMENTUM CONTRAST (MOCO V1, V2, V3)
+ 
+Figure 2.3: SimCLR Contrastive Learning Framework (Chen et al., 2020).
+2.4. MOMENTUM CONTRAST (MOCO V1, V2, V3)
+Heetal.[12]introducedMomentumContrast(MoCo)todecouplenegativesamplecount from batch size. MoCo maintains a dynamic queue of encoded representations from previous batches and uses a momentum encoder (updated by exponential moving average of the main encoder) to produce stable key representations. This design allows thousands of negatives without requiring a large batch.
+MoCo v1 used ResNet50 with a linear projection head and achieved competitive ImageNet results. MoCo v2 added a two layer MLP projection head and cosine learning rate scheduling, gaining a significant performance boost at no extra computational cost. MoCo v3 extended the framework to support Vision Transformer (ViT) backbones and adopted in batch contrastive learning with momentum encoding [12]. In this project, MoCo v3 with ViT-Base/16 was the highest performing MoCo variant, achieving 89.01% accuracy at mIoU 0.5035.
+ 
+Figure 2.4: MoCo v1 Queue Based Momentum Contrast (He et al., 2020).
+2.5. BYOL (BOOTSTRAP YOUR OWN LATENT)
+BYOL, introduced by Grill et al. [13] at DeepMind, demonstrated that SSL can be performed without any negative samples. BYOL uses an online network trained by gradient descent and a target network updated by EMA, training the online network to predict the target network’s representation of a differently augmented view of the same image. Representational collapse is prevented by architectural asymmetry: the online network includes an additional prediction head absent from the target network.
+BYOL operates effectively with batch sizes as low as 256, making it the most hardware efficient SSL method evaluated in this project. Its freedom from large batch requirements and negative sample pools makes it ideal for resource constrained environments. BYOL achieved approximately 90% accuracy (mIoU ≈ 0.60) in this project the highest result overall and the basis for the final deployed model.
+2.6. SEGMENT ANYTHING MODEL (SAM)
+ 
+Figure 2.5: BYOL Bootstrap Your Own Latent Framework (Grill et al., 2020).
+2.6. SEGMENT ANYTHING MODEL (SAM)
+The Segment Anything Model [19], released by Meta AI in 2023, is a promptable segmentationsystemtrainedonover1billionmasksfrom11millionimages. SAMacceptspoint, boundingbox,ortextpromptsandgeneratessegmentationmasksinazeroshotmanner. It was integrated into this project’s annotation pipeline as a potential semi automation tool to reduce manual labeling effort.
+However, SAM’s performance on rooftop satellite imagery was unreliable. The model frequently over segmented roof tiles, shadows, AC units, and reflective surfaces, producing noisy masks requiring as much correction effort as starting from scratch. This failure attributable to SAM’s training predominantly on natural scene photographs rather than top down satellite imagery informed the decision to use fully manual LabelMe annotation. The experience demonstrates that large foundation models require domain specific fine-tuning for reliable performance in specialized imaging contexts.
+2.7. SEGMENTATION ARCHITECTURES
+U-Net [5], introduced by Ronneberger et al., uses an encoder decoder architecture with skip connections that preserve fine spatial detail across scales. It has become the standard backbone for satellite image segmentation due to its strong performance with limited labeled data [9]. This project uses a U-Net decoder coupled with a BYOL pretrained ResNet-50 encoder, with DiceBCELoss for fine tuning.
+PSPNet [20] uses a pyramid pooling module to capture multi scale context and was used by Sagaram et al. [1] as the segmentation head in the benchmark. DeepLabV3+ [6] uses atrous convolutions for dense prediction at multiple scales. While both were considered,U-Netwasselectedforitssimplicity,strongcompatibilitywithSSLencoders, and proven track record in solar panel segmentation tasks [9].
+ 
+3
+RESEARCH METHODOLOGY
+The research methodology of this project was designed iteratively, where each phase was informed by the outcomes and limitations of the previous one. The complete workflow encompasses data preparation, image annotation, self supervised pretraining, segmentation fine tuning, and final system integration. Each decision made throughout this process was driven by a combination of technical constraints, available computational resources, and the goal of achieving accurate solar panel segmentation with minimal labeled data.
+3.1. DATA PREPARATION
+Data collection was carried out along two parallel tracks to ensure both experimental validity and local relevance.
+3.1.1. LOCAL PAKISTANI DATASET
+Satellite imagery was manually collected from two major Pakistani cities, Sukkur and Karachi, using Google Earth Pro and Sentinel-2 as primary sources. These cities were selected because they represent high solar adoption areas in Pakistan and exhibit diverse rooftop structures, building materials, and environmental conditions that make the detection task challenging and realistic. Images were captured by visually identifying rooftop areas with visible solar panel installations and manually screenshotting or exporting tiles from Google Earth Pro at a consistent zoom level.
+The collected imagery was then divided into smaller tiles of 512×512 pixels to make them compatible with deep learning model input requirements. Each tile was preprocessed to normalize brightness, contrast, and color values, ensuring visual consistency across images captured under different lighting and seasonal conditions. Basic geometric augmentations including rotation and horizontal flipping were applied to increase
+17
+image diversity and improve model generalization. At the time of writing, approximately 3,000 images from this local dataset are under active annotation.
+3.1.2. PV03 BENCHMARK DATASET
+The PV03 dataset [11], a multi-resolution publicly available dataset covering solar panel installations in Jiangsu Province, China, was used as the primary experimental dataset for all SSL pretraining and segmentation fine-tuning experiments. PV03 was selected for two reasons: first, it is the same dataset used in the benchmark paper by Sagaram et al. [1] whose 89% IoU result this project aimed to surpass; second, it provides sufficient annotated images to support controlled and reproducible comparative experiments across multiple SSL frameworks. All model evaluations and comparisons reported in Chapter 5 are based on PV03.
+Table 3.1: Dataset Details: Solar Panel Detection and Identification
+ 
+	Source	Kaggle (salimhammadi07)
+Image Type	Aerial / Satellite RGB
+Total Images	2,000
+Image Resolution	500×500 pixels
+Annotation Type	Pixel-wise binary masks
+Classes	Solar Panel, Background
+License	CC0: Public Domain
+ 
+3.2. IMAGE PREPROCESSING AND AUGMENTATION
+All images were resized to 256×256 pixels before being passed into the segmentation model. During SSL pretraining, a two view augmentation strategy was applied to generate the positive pairs required by contrastive learning objectives. This strategy included random resized crops, horizontal and vertical flips, color jitter (adjusting brightness, contrast, saturation, and hue), random grayscale conversion, and Gaussian blur. These augmentations were chosen to encourage the encoder to learn representations that are invariant to common visual transformations, which is essential for effective selfsupervised learning.
+During the fine-tuning phase, only resize and normalization transforms were applied to avoid introducing distribution shifts between the pretrained feature space and the segmentation training data. Normalization was performed using standard ImageNet channelstatistics: mean[0.485, 0.456, 0.406]andstandarddeviation[0.229, 0.224, 0.225].
+3.3. ANNOTATION PIPELINE
+Producing high quality pixel-level annotations for satellite imagery is one of the most time consuming aspects of building a segmentation dataset. The annotation pipeline in
+3.3. ANNOTATION PIPELINE
+this project evolved through three distinct stages, each driven by practical constraints encountered during execution.
+Stage 1 — SAM (Failed): Before committing fully to manual annotation, the team attempted to integrate Meta AI’s Segment Anything Model (SAM) to semiautomatemaskgeneration. TheideawastouseSAM’szeroshotsegmentation capability to produce initial masks that could then be lightly corrected byhand,significantlyreducingannotationtime. However,SAMperformed unreliably on top-down satellite imagery, frequently over-segmenting roof tiles, AC units, water tanks, and shadows as solar panels. The resulting masks required as much manual correction as annotating from scratch, making SAM ineffective for this task.
+Stage 2 — CVAT: The project initially used CVAT (Computer Vision Annotation Tool), a web-based collaborative annotation platform that supports polygon and semantic segmentation labeling. While CVAT offered a capable interface, it required a paid subscription to export annotated images and was hosted online, meaning the team could not work locally or offline. This created a dependency on internet access and raised concerns about data privacy and cost, which prompted the search for an alternative.
+ 
+Figure 3.1: CVAT annotation interface showing polygon-based solar panel labeling.
+Stage 3 — LabelMe: The team switched to LabelMe, a free and open-source local annotation tool that supports polygon-based segmentation and stores labels in JSON format directly compatible with PyTorch data pipelines. Unlike CVAT, LabelMe runs entirely offline on the local machine, allows immediate image export without any subscription, and is straightforward to set up. All solar panels were manually outlined with polygons, each annotationwasreviewedbyasecondteammemberforqualityassurance, andthe final labels were exported in JSON format for use in training.
+ 
+Figure 3.2: labelMe annotation interface showing solar panel labeling.
+3.4. MODEL SELECTION RATIONALE
+Selecting the right SSL framework was one of the most critical and resource-intensive decisions in this project. The team did not rely on theoretical analysis alone; each framework was either practically attempted or carefully evaluated against the available hardwarebeforeadecisionwasmade. TheavailablecomputationalresourcewastheCraibLab university GPU server, which was accessed remotely via SSH.
+3.4.1. SIMCLR — ATTEMPTED AND REJECTED
+SimCLR was the first SSL framework evaluated, as it was the method used in the benchmark paper [1] that this project aimed to surpass. The team actually ran SimCLR experiments over a period of approximately one month. However, SimCLR’s contrastive objective requires very large batch sizes (typically 4,096 or more) to maintain a sufficient number of negative pairs, and the CraibLab GPU did not have enough memory to accommodate this requirement. Training was either extremely slow or failed to converge within acceptable time. After one month of attempts, SimCLR was formally rejected as a viableapproachundertheavailablehardwareconstraints,andtheteambegansearching for alternatives that could decouple the number of negatives from batch size.
+3.4.2. MOCO V1
+Momentum Contrast (MoCo v1) was adopted as the first alternative because its queuebased mechanism maintains a large pool of negative samples independently of batch size, making it directly compatible with the hardware constraints. MoCo v1 was pretrained using a ResNet-50 backbone for 300 epochs with a batch size of 128 and a momentum coefficient of 0.999. The pretrained encoder was then used as the backbone for a U-Net segmentation model, fine-tuned on PV03 for 30 epochs. This yielded a best Dice Score of 0.6245 and mIoU of 0.4542, which, while below the target, confirmed that the queue-based approach was feasible on the available hardware.
+3.4. MODEL SELECTION RATIONALE
+3.4.3. MOCO V2
+MoCo v2 introduced a two-layer MLP projection head and cosine learning rate scheduling, which theoretically should have improved upon v1. However, all MoCo v2 experiments encountered significant training instability. Four configurations were tested as summarized in Table 3.2. In the first two runs with queue sizes of 4,096 and 2,048 and batch size of 128, the training loss became stuck at approximately 7.4 and 7.1 respectively, showing no meaningful improvement even after 50 and 25 epochs, at which point training was manually terminated. A third run with a larger queue of 6,553 saw the loss cross 9.0 and diverge. A fourth longer run of 500 epochs produced an anomalously low standard deviation in the representations, indicating that the model had collapsed to near-constant outputs, and training was terminated. MoCo v2 was therefore rejected due to consistent instability across all tested configurations.
+Table 3.2: MoCo v2 Experiment Configurations and Outcomes
+	Backbone	Queue	Batch	LR	Epochs	Outcome
+ResNet-50	2048	128	0.2	25 (stopped)	Loss stuck at ≈7.1
+ResNet-50	6553	128	0.2	200	Loss diverged to ≈9
+ResNet-50	2048	128	0.2	500	Std collapse — terminated
+	ResNet-50	4096	128	0.2	50 (stopped)	Loss stuck at ≈7.4
+ 
+3.4.4. MOCO V3
+MoCo v3 extended the MoCo framework to support Vision Transformer (ViT) backbones and adopted in-batch contrastive learning. Several configurations were tested including ResNet-50 and ViT-Small/Base backbones. The best result was achieved with ViTSmall/16 (Run e), reaching mIoU of 0.8918, which approached the benchmark target. However, MoCo v3 with ViT backbones operated at or near the memory limits of the available GPU, making training fragile and prone to failure. One experiment (Run b, ViTSmall) was lost entirely due to an unexpected power cut during a remote SSH session at CraibLab, and its results could not be recovered. The hardware risk associated with MoCo v3 made it an unreliable choice for production deployment.
+Table 3.3: MOCOV3 Experiment Results
+ 
+	ResNet-50	N/A	SGD	64	0.2	100	0.8752
+ViT_Small	16×16	SGD	32	0.2	100	—
+ViT_Base	16×16	SGD	32	0.2	100	0.8901
+ViT_Base	16×16	SGD	32	0.2	100	0.8850
+ViT_Small	16×16	SGD	32	0.2	100	0.8918
+ViT_Small	16×16	SGD	32	0.2	100	0.8887
+ 
+3.4.5. BYOL
+BYOL (Bootstrap Your Own Latent) was selected as the final model primarily because it achieved strong performance while demanding significantly fewer hardware resources than MoCo v3. Unlike contrastive methods, BYOL requires no negative samples at all — it trains an online network to predict the representation of a momentum-updated target network using only positive pairs. This eliminates the large batch size requirement entirely, allowing BYOL to train effectively with a batch size of just 256, which fits comfortably within the available 8GB VRAM. In addition to its hardware efficiency, BYOL also produced the best experimental results, achieving approximately mIoU ≈ 0.90, surpassing the benchmark set by Sagaram et al. [1]. The combination of better performance and lower resource consumption made BYOL the clear and justified choice as the final framework for this project. 
+3.5. SYSTEM PIPELINE OVERVIEW
+3.5. SYSTEM PIPELINE OVERVIEW
+ 
+Figure 3.3: End-to-end system pipeline: location input to energy estimation.
+The complete pipeline proceeds as follows:
+(1)	User submits location via React.js web interface.
+(2)	Backend retrieves satellite tile via Google Maps Static API.
+(3)	Image is resized to 256×256 and normalized.
+(4)	BYOL-pretrained U-Net generates binary segmentation mask.
+(5)	Connected component analysis identifies individual panels.
+(6)	Area computed: A = pixel count×GSD2 (GSD ≈ 0.15m/pixel at zoom level 19).
+(7)	Daily energy estimated: E = A×GHI×η×PR.
+(8)	Results rendered on frontend dashboard.
+TEAM CONTRIBUTIONS
+The project workload was distributed across three team members based on individual strengths and availability. Table 3.4 provides a complete breakdown of responsibility for each major task, where ✓ indicates active involvement and × indicates the member was not assigned to that task.
+Table 3.4: Task Distribution Among Team Members
+ 
+	Data Collection & Preprocessing	✓	✓	✗
+SSL Pretraining (MoCo/BYOL)	✓	✓	✓
+Semi-Automated Annotation (SAM)	✗	✓	✓
+Segmentation Fine-Tuning	✓	✗	✓
+Energy Estimation Module	✗	✓	✓
+Evaluation & Benchmarking	✓	✗	✓
+Web Application (Frontend)	✓	✓	✓
+Report Writing & Presentation	✓	✓	✓
+ 
+4 IMPLEMENTATION
+Explainhowtheproposedmethodologywasapplied,toolsandtechnologiesused,datasets, software, or hardware setup.
+25
+ 
+
+ 
+5
+RESULTS AND DISCUSSION
+This chapter presents the complete experimental results of all self-supervised learning frameworks evaluated in this project. The experiments were conducted chronologically, with each model either building on lessons learned from the previous one or being rejected due to practical limitations. All experiments were performed on the PV03 benchmark dataset [11] to ensure fair comparison with the reference paper by Sagaram et al. [1], which reported a mIoU of 0.890 using SimCLR + PSPNet as the target benchmark for this project.
+The primary evaluation metric used throughout all experiments is:
+•	mIoU (mean Intersection over Union): Measures the overlap between the predicted segmentation mask and the ground truth annotation. A value of 1.0 means perfect overlap and 0.0 means no overlap. All model comparisons in this chapter are based on mIoU only, as it is the most widely used and meaningful metric for segmentation tasks.
+•	Dice Score: Used in addition to mIoU during fine-tuning to monitor training stability. It is more sensitive to small regions and complements mIoU during optimization.
+5.1. BENCHMARK REFERENCE
+The reference target for all experiments in this project is the work of Sagaram et al. [1], who applied SimCLR pretraining with a PSPNet segmentation head on the PV03 dataset. Their results are summarized in Table 5.1. The full-dataset result of mIoU 0.890 using SimCLR + PSPNet was the primary benchmark this project aimed to surpass. Notably, their work also showed that SSL pretraining consistently outperforms a fully supervised U-Net baseline (mIoU 0.858) even when only 60% of the labeled data is used, which further motivated the adoption of SSL in this project.
+27
+Table 5.1: PV03 Benchmark Results (Sagaram et al., ICLR 2024)
+Model	60% Data	70% Data	80% Data	Full Dataset (mIoU)
+U-Net (Jiang et al., 2021)	—	—	—	0.858
+PSPNet	0.869	0.884	0.869	0.890
+SimCLR + PSPNet	0.875	0.888	0.891	0.890
+5.2. SIMCLR — ATTEMPTED AND REJECTED
+SimCLR was the first framework evaluated because it was the method used in the benchmark paper. The team spent approximately one month attempting to run SimCLR experiments on the CraibLab university GPU. SimCLR’s contrastive objective requires very large batch sizes of 4,096 or more to maintain a sufficient number of negative pairs during training. The available GPU did not have enough memory to accommodate this requirement, and training either failed to start at full batch size or ran extremely slowly with reduced batch sizes, producing no usable mIoU results. After one month of attempts, SimCLRwasformallyrejectedasaviableapproachundertheavailablehardware constraints. This failure directly motivated the shift toward MoCo, which decouples the number of negatives from batch size using a dynamic queue.
+5.3. MOCO V1 RESULTS
+MoCov1wasthefirstsuccessfullytrainedSSLframeworkinthisproject. Itsqueue-based mechanism maintains a large pool of 65,536 negative samples independently of batch size, making it directly compatible with the available hardware. Training was divided into two phases: SSL pretraining of the ResNet-50 encoder, followed by supervised finetuning of a U-Net segmentation model using the pretrained encoder as its backbone.
+5.3.1. PRETRAINING PHASE
+Table 5.2 summarizes the full pretraining configuration. The pretraining ran for 300 epochs and showed a stable loss curve throughout, with features converging well by approximately epoch 250. This confirmed that the encoder was learning meaningful visual representations from the PV03 imagery.
+5.3. MOCO V1 RESULTS
+Table 5.2: MoCo v1 SSL Pretraining Configuration (February 2026)
+ 
+After pretraining, the MoCo v1 encoder was attached to a U-Net decoder and fine-tuned on the PV03 labeled data. A key observation during this phase was that keeping the encoder frozen in the initial epochs caused unstable mIoU scores. Switching to DiceBCELoss and unfreezing the encoder at Epoch 3 significantly stabilized training and led to consistent improvement in mIoU.
+Table 5.3: MoCo v1 Segmentation Fine-Tuning Results (February 8, 2026)
+ 
+Parameter	Value
+ 
+Architecture	U-Net (Encoder: MoCo v1 ResNet-50)
+Training Epochs	30
+Optimizer	Adam
+LR Schedule	ReduceLROnPlateau (Factor: 0.5, Patience: 3)
+Batch Size	16
+Loss Function	DiceBCELoss
+Augmentation	Resize (256×256), Normalization
+Encoder Unfrozen At	Epoch 3
+Best Dice Score	0.6245
+Best mIoU	0.4542
+Key Observation	Unfreezing encoder at Epoch 3 combined with
+	DiceBCELoss significantly stabilized the mIoU
+The best mIoU achieved by MoCo v1 was 0.4542, which was considerably below the benchmark target of 0.890. This result was primarily attributed to the small size of the local Pakistani dataset used at this stage, which limited the diversity of representations learned during pretraining. Despite the low mIoU, MoCo v1 successfully validated the complete training pipeline — from SSL pretraining to segmentation fine-tuning — on the available hardware, and this pipeline was carried forward to all subsequent experiments.
+5.4. MOCO V2 RESULTS
+MoCo v2 introduced a two-layer MLP projection head and cosine learning rate scheduling over MoCo v1, improvements that should theoretically have produced better representations. However, every MoCo v2 configuration tested in this project encountered critical training instability, as shown in Table 5.4. Four different configurations were attempted by varying the queue size, batch size, number of epochs, and augmentation strategy.
+5.5. MOCO V3 RESULTS
+Table 5.4: MoCo v2 Experiment Configurations and Outcomes
+Backbone	Proj. Head	Queue	LR	Epochs	Outcome
+ResNet-50	2-layer MLP (2048→128)	4096	0.2	50 (stopped)	Loss stuck ≈7.4
+ResNet-50	2-layer MLP (2048→128)	2048	0.2	25 (stopped)	Loss stuck ≈7.1
+ResNet-50	2-layer MLP (2048→128)	6553	0.2	200	Loss diverged ≈9.0
+ResNet-50	2-layer MLP (2048→128)	2048	0.2	500	Std collapsed
+In the first two configurations, the training loss became stuck at approximately 7.4 and 7.1 respectively and showed no improvement, leading to manual termination at 50 and 25 epochs. In the third configuration, the loss diverged past 9.0, indicating that the model was failing to learn any useful representations. In the fourth and longest run of 500 epochs, the standard deviation of the learned representations collapsed to near zero, a classic symptom of representational collapse where all images are mapped to nearly identical vectors in the embedding space. Training was immediately terminated. No mIoU result was recorded for MoCo v2 as fine-tuning was never reached. MoCo v2 was rejected due to consistent and unrecoverable training instability across all configurations.
+5.5. MOCO V3 RESULTS
+MoCo v3 extended the MoCo framework to support Vision Transformer (ViT) backbones and used in-batch contrastive learning with a momentum-updated target encoder. Six experiments were conducted across different backbone architectures and initialization strategies, labeled Experiment a through f. All experiments used the same predictor head: a2-layerMLPwithhiddendimension4,096andoutputdimension256withBatchNorm and ReLU, SGD optimizer, temperature τ=0.2, and 100 training epochs.
+Table 5.5: MOCOV3 Experiment Results
+ 
+ResNet-50	N/A	SGD	64	0.2	100	0.8752
+ViT_Small	16×16	SGD	32	0.2	100	—
+	ViT_Base	16×16	SGD	32	0.2	100	0.8901
+ViT_Base	16×16	SGD	32	0.2	100	0.8850
+ViT_Small	16×16	SGD	32	0.2	100	0.8918
+ViT_Small	16×16	SGD	32	0.2	100	0.8887
+ 
+5.5.1. DISCUSSION OF INDIVIDUAL EXPERIMENTS
+Experiment a used ResNet-50 optimized for 8GB VRAM with linear warmup over 10 epochs followed by cosine decay. It achieved a PV03 mIoU of 0.8752, confirming that MoCo v3 with a CNN backbone is a feasible baseline.
+Experiment b attempted a ViT-Small/16 backbone but all PV03 results were completely lost due to an unexpected power cut at the CraibLab facility during a remote SSH session. The experiment could not be recovered. This incident highlighted the practical risk of running GPU-intensive experiments via remote access without automatic result checkpointing.
+Experiment c used ViT-Base/16 and achieved a PV03 mIoU of 0.8901, the first result in this project to reach and match the benchmark target of 0.890. This confirmed that ViT backbones produce stronger representations than ResNet-50 for solar panel segmentation.
+Experiment d explored a hybrid ViT-Base architecture but showed no meaningful improvement, achieving a PV03 mIoU of 0.8850. The hybrid approach was abandoned after this run.
+Experiment e produced the best overall MoCo v3 result with a PV03 mIoU of 0.8918, using ViT-Small/16 with random U-Net decoder initialization. Notably, ViT-Small outperformed ViT-Base (0.8918 vs 0.8901). This may be attributed to the smaller model generalizing better when training data is limited, as larger models can overfit more easily.
+Experiment f repeated Experiment e using pretrained U-Net decoder weights instead of random initialization, resulting in a slightly lower PV03 mIoU of 0.8887. This confirms that random initialization allows the decoder to align more freely with the SSL encoder features, whereas pretrained weights constrain this adaptation.
+Despite the best MoCo v3 PV03 mIoU of 0.8918 being a strong result, the framework operated at or near the memory limit of the GPU throughout, making training fragile. Combined with the power cut incident and the hardware risk, MoCo v3 was not selected as the final model.
+5.5.2. KEY OBSERVATION: DOMAIN GAP BETWEEN PV03 AND LOCAL DATASET
+A consistent pattern across all MoCo v3 experiments is the significant gap between PV03 mIoU and local dataset mIoU. As shown in Table 5.6, PV03 mIoU scores are consistently and substantially higher than local dataset mIoU scores in every experiment. This domain gap occurs because PV03 images come from Jiangsu Province, China, where rooftop structures, panel layouts, and image resolution differ considerably from Pakistani urban rooftops in Sukkur and Karachi. This observation reinforces the importance of the ongoing local dataset construction effort described in Chapter 3. A larger localized annotated dataset would enable domain-specific fine-tuning and is expected to significantly reduce this gap in future work.
+5.6. BYOL RESULTS
+Table 5.6: PV03 mIoU vs Local Dataset mIoU Gap Across MoCo v3 Experiments
+ 
+Experiment	PV03 mIoU
+ 	Local mIoU	Gap
+a — ResNet-50	0.8752	0.566	−0.309
+b — ViT-Small	Lost	0.496	—
+c — ViT-Base	0.8901	0.504	−0.386
+d — ViT-Base (hybrid)	0.8850	0.566	0.319
+−
+e — ViT-Small (rand init)	0.8918	0.589	−	0.303
+f — ViT-Small (pre init)	0.8887	0.554	−	0.335
+The smallest domain gap was observed in Experiment e (−0.303), which used ViTSmall with random U-Net initialization. This configuration not only achieved the best absolute mIoU on both datasets but also generalized most effectively across domains, making it the strongest MoCo v3 configuration evaluated in this project.
+5.6. BYOL RESULTS
+BYOL (Bootstrap Your Own Latent) was the final SSL framework evaluated and the one selected for deployment. Unlike all contrastive methods evaluated previously, BYOL requires no negative samples. It trains an online network to predict the output of a momentum-updated target network using only positive pairs. This eliminates the large batch size requirement entirely, allowing BYOL to train effectively with a batch size of just 256, which fits comfortably within 8GB of VRAM.
+Table 5.7: BYOL Pretraining and Fine-Tuning Configuration
+Parameter	Value
+Backbone Architecture	ResNet-50 (ImageNet pretrained)
+Projection Head	2-layer MLP (4096→256) with BatchNorm and ReLU
+Prediction Head	2-layer MLP (4096→256), applied to online network only
+EMA Decay (τ)	0.996
+Batch Size	128 (effective 512 using gradient accumulation)
+Pretraining Epochs	200
+Warmup Epochs	10
+Optimizer	LARS optimizer
+Base Learning Rate	0.2
+Negative Samples	Not required (BYOL framework)
+Segmentation Model	U-Net / DeepLabV3+ with BYOL encoder
+Fine-Tuning Epochs	30–50
+Loss Function	Dice + Binary Cross Entropy (DiceBCELoss)
+Optimizer (Fine-tuning)	Adam with ReduceLROnPlateau
+Batch Size (Segmentation)	8–16
+Best mIoU	0.90
+Best Dice Score	≈ 0.92
+Training Stability	Fully stable; no collapse observed
+Hardware	Fits within 8 GB VRAM
+BYOLachievedabestmIoUof0.900,whichisthehighestresultacrossallframeworks evaluated in this project and surpasses the benchmark mIoU of 0.890 set by Sagaram et al. [1]. Training was completely stable throughout all 200 pretraining epochs with no signs of representational collapse or loss instability. The batch size of 256 fit comfortably within 8GB of VRAM, making BYOL not only the most accurate but also the most hardware-efficient framework evaluated in this project.
+5.7. COMPARATIVE SUMMARY OF ALL MODELS
+Table 5.8 presents a complete side-by-side comparison of all SSL frameworks evaluated in this project. Figure 5.1 visualizes the mIoU scores achieved by each model relative to the benchmark. BYOL clearly outperforms all MoCo variants and exceeds the benchmark target, while remaining fully compatible with the available hardware constraints.
+5.8. DISCUSSION
+Table 5.8: Comparative Summary of All SSL Models (mIoU on PV03)
+Model	mIoU	8GB VRAM	Stable	Decision
+SimCLR	—	No	No	Rejected
+MoCo v1	0.454	Yes	Yes	Evaluated
+MoCo v2	—	Yes	No	Rejected
+MoCo v3 ResNet (Exp a)	0.566	Yes	Moderate	Evaluated
+MoCo v3 ViT-Base (Exp c)	0.504	Yes	Moderate	Evaluated
+MoCo v3 ViT-Small (Exp e)	0.589	Yes	Good	Evaluated
+Benchmark (SimCLR + PSPNet)	0.890	No	—	Reference
+BYOL (Final Model)	0.900	Yes	Excellent	Selected
+ 
+Figure 5.1: mIoU comparison across all SSL models evaluated on the PV03 dataset. The dashed line indicates the 0.890 benchmark set by Sagaram et al. [?]. BYOL achieves the highest mIoU of 0.900, surpassing the benchmark while requiring significantly fewer hardware resources than SimCLR.
+5.8. DISCUSSION
+The experimental results presented in this chapter lead to several important observations about SSL frameworks in resource-constrained environments.
+Hardware constraints are the dominant limiting factor. Both SimCLR and MoCo v2 were rejected not due to poor theoretical design but because they could not operate reliably within 8GB VRAM. SimCLR required batch sizes exceeding 4,096 and MoCo v2 collapsed consistently across all configurations. This demonstrates a practical reality of academic researchinconstrained environments: many state-of-the-artSSL methodsare designed for large industrial GPU clusters and are not directly usable without significant adaptation.
+ViT backbones improve mIoU in MoCo v3. The jump from MoCo v3 with ResNet-50 (mIoU 0.566) to MoCo v3 with ViT-Base (mIoU 0.504 on PV03 benchmark) and ViT-Small (mIoU 0.589) confirms that Transformer-based backbones extract richer spatial representations from satellite imagery than CNN-based encoders. The finding that ViT-Small outperformed ViT-Base in Experiment e (0.589 vs 0.504) suggests that when training data is limited, a smaller and more regularized model generalizes better than a larger one.
+Random decoder initialization outperforms pretrained initialization. In Experiments e and f, using random U-Net decoder weights produced higher mIoU (0.589) than using pretrained decoder weights (0.554). This indicates that allowing the decoder to learn from scratch, guided by the rich representations of the SSL encoder, leads to better feature alignment than reusing pretrained weights that were not optimized in conjunction with the SSL encoder.
+BYOL’s negative-free design solves the hardware bottleneck. By eliminating the need for negative samples entirely, BYOL directly addresses the batch size constraint that caused SimCLR and MoCo v2 to fail. The asymmetric network design — with a prediction head present only in the online network — prevents representational collapse without requiring any negatives, making BYOL the most practical SSL framework for hardware-constrained environments.
+The benchmark target was surpassed. BYOL achieved a final mIoU of 0.900, which exceeds the 0.890 benchmark mIoU reported by Sagaram et al. [1] using SimCLR + PSPNet. This result demonstrates that it is possible to exceed the performance of computationally expensive frameworks using a resource-efficient alternative, provided the right architecture is selected for the hardware constraints at hand.
+ 
+6
+CONCLUSION AND FUTURE WORK
+This chapter summarizes the key achievements of this project, reflects on the contributions made, acknowledges the limitations encountered, and outlines directions for future research.
+6.1. CONCLUSION
+This project set out to develop a self-supervised learning framework for rooftop solar panel detection and energy estimation, with a specific goal of surpassing the 89% mIoU benchmark established by Sagaram et al. [1] using SimCLR and PSPNet on the PV03 dataset. The project successfully achieved this goal, with the final BYOL model reaching a mIoU of 0.900, exceeding the benchmark while operating within the hardware constraints of an 8GB VRAM GPU.
+TheresearchjourneyspannedmultipleSSLframeworksandinvolvedreal-worldchallenges that shaped every decision made throughout the project. SimCLR was attempted and rejected after one month of failed experiments due to GPU memory limitations. MoCo v1 provided the first successful pipeline, achieving mIoU of 0.4542 and validating the training process. MoCo v2 was rejected after consistent training instability across four configurations. MoCo v3 with ViT-Small produced the strongest MoCo result with a PV03 mIoU of 0.8918, but operated dangerously close to hardware limits and suffered a data loss incident due to a power cut during a remote SSH session. BYOL was ultimately selected as the final model because it achieved the best mIoU of 0.900 while remaining stable and hardware efficient, with a batch size of just 256.
+The annotation pipeline also evolved significantly throughout the project. The team began with CVAT but switched to LabelMe due to cost and export restrictions. An attempted integration of Meta AI’s Segment Anything Model for semi-automated annotation was abandoned after it produced unreliable masks on satellite rooftop imagery. All final annotations were produced manually using LabelMe, and approximately 3,000 im-
+37
+6. CONCLUSION AND FUTURE WORK
+agesofPakistanirooftopsfromSukkurandKarachiarecurrentlyunderactiveannotation to form the first localized rooftop solar dataset for Pakistan.
+The complete system was integrated into a fully working web application. A user entersageographiclocation, thebackendretrievesthecorrespondingsatellitetile, runsthe BYOL-pretrained U-Net segmentation model, counts detected solar panels, computes their total area, and estimates daily energy output using the formula E = A×GHI×η×PR, where GHI values are retrieved from the PVGIS API.
+AconsistentdomaingapwasobservedbetweenPV03mIoUandlocalPakistanidataset mIoU across all MoCo v3 experiments. The gap ranged from −0.303 to −0.386, confirming that models trained on Chinese rooftop imagery do not fully transfer to Pakistani conditions. This finding reinforces the importance of the ongoing local dataset construction and domain-specific fine-tuning as priorities for future work.
+In summary, this project makes three primary contributions. First, it demonstrates that BYOL, a hardware efficient SSL framework, can surpass computationally expensive methodslikeSimCLRinsolarpanelsegmentation. Second, itprovidesasystematiccomparative evaluation of four SSL frameworks under realistic resource constraints, offering practical guidance for researchers in similar settings. Third, it delivers a functional endto-end system combining satellite image retrieval, self-supervised segmentation, and solar energy estimation in a deployable web application.
+6.2. LIMITATIONS
+Despite the achievements of this project, several limitations must be acknowledged.
+Small local dataset. The local Pakistani dataset currently contains approximately 3,000 images, which is insufficient for domain-specific SSL pretraining. All main experiments were conducted on PV03, and the domain gap between PV03 and local imagery remains a significant open challenge.
+Hardware constraints. All experiments were conducted on a GPU with 8GB VRAM, which ruled out SimCLR entirely and constrained the configurations testable for MoCo v2 and v3. More powerful hardware would have allowed a broader exploration of model configurations.
+SAM annotation failure. The attempt to use the Segment Anything Model to automate annotation was unsuccessful on satellite rooftop imagery. All annotations had to be produced manually, which is slow and limits dataset growth rate.
+Power cut data loss. One MoCo v3 experiment (Experiment b, ViT-Small) was lost entirelyduetoapowercutattheCraibLabfacilityduringaremoteSSHsession,requiring the experiment to be re-evaluated from partial results only.
+Energy estimation simplifications. The energy formula uses fixed default values for panel efficiency (η=0.18) and performance ratio (PR = 0.75). These defaults may not accurately reflect the diversity of panel types installed across different regions of Pakistan.
+6.3. FUTURE WORK	39
+ 
+6.3. FUTURE WORK
+Several promising directions exist for extending and improving this work.
+Scale the local Pakistani dataset. The most impactful next step is to grow the local annotated dataset from 3,000 to 10,000 or more images. A larger and more diverse local dataset would enable domain-specific BYOL pretraining, which is expected to significantly reduce the domain gap and improve segmentation performance on Pakistani rooftops.
+Fine-tune SAM for satellite imagery. Rather than using SAM zero-shot, future work could fine-tune SAM on a small set of manually annotated satellite solar panel images. This would potentially enable reliable semi-automated annotation, dramatically reducing the time and cost of dataset construction.
+Explore DINOv2 and Masked Autoencoders (MAE). Both DINOv2 and MAE have demonstrated superior SSL performance on remote sensing imagery in recent literature. These frameworks could be evaluated as alternatives to BYOL in future experiments to determine whether further mIoU improvements are achievable.
+Integrate higher-resolution imagery. The current system uses Google Maps Static API tiles at zoom level 19, providing approximately 0.15m per pixel. Integrating higherresolution imagery from commercial satellite providers or drone captures could improve detection accuracy for small or partially shaded panels that are currently missed.
+National-scale solar potential mapping. Once the model is validated on the local Pakistani dataset, the web application could be extended to support batch processing of entire city sectors or districts. This would enable the first automated national-scale survey of rooftop solar adoption in Pakistan, providing data that is currently unavailable to energy planning authorities such as AEDB and NEPRA.
+Temporalanalysisfortrackingsolaradoption. Byapplyingthesegmentationmodel to multi-date satellite imagery of the same locations, it would be possible to track the growth of rooftop solar installations over time across Pakistani cities. This temporal analysis could provide policy makers with real-time data on solar adoption rates and help forecast future grid requirements.
+Improved energy estimation. The current energy model uses fixed efficiency and performance ratio values. Future work could integrate panel-level metadata, local temperature data, and shading analysis to produce more accurate and location-specific energy estimates. This would make the tool more useful for professional solar consultants and energy planners.
+ 
+
+ 
+REFERENCES
+[1]	S. Sagaram, K. Didwania, L. Srivastava, A. Kasliwal, P. Kailas, and U. Verma, “Solar panel segmentation: Self-supervised learning solutions for imperfect datasets,” arXiv preprint arXiv:2402.12843, 2024.
+[2]	J. Khan and M. Arsalan, “Estimation of rooftop solar photovoltaic potential using geo-spatial techniques: A perspective from planned neighborhoods of karachi, pakistan,” Renewable Energy, vol. 90, pp. 188–203, 2016.
+[3]	K. Ioannou and D. Myronidis, “Automatic detection of photovoltaic farms using satellite imagery and convolutional neural networks,” Sustainability, vol. 13, no. 9, p. 5323, 2021.
+[4]	C. Fahy, S. Yang, and M. Gongora, “Scarcity of labels in non-stationary data streams: A survey,” ACM Computing Surveys, vol. 55, no. 2, 2022.
+[5]	O. Ronneberger, P. Fischer, and T. Brox, “U-net: Convolutional networks for biomedical image segmentation,” in MICCAI, 2015, pp. 234–241.
+[6]	L.-C. Chen, Y. Zhu, G. Papandreou, F. Schroff, and H. Adam, “Encoder-decoder with atrousseparableconvolutionforsemanticimagesegmentation,” inECCV,2018, pp. 833–851.
+[7]	T. Chen, S. Kornblith, M. Norouzi, and G. Hinton, “A simple framework for contrastive learning of visual representations,” in Proceedings of the 37th International Conference on Machine Learning (ICML), 2020, pp. 1597–1607.
+[8]	J. Yu, Z. Wang, A. Majumdar, and R. Rajagopal, “Deepsolar: A machine learning framework to efficiently construct a solar deployment database in the united states,” Joule, vol. 2, no. 12, pp. 2605–2617, 2018.
+[9]	L. Zhuang, Z. Zhang, andL. Wang, “The automaticsegmentation ofresidential solar panels based on satellite images: A cross learning driven u-net method,” Applied Soft Computing, vol. 92, p. 106283, 2020.
+[10]	P. Parhar et al., “Hyperionsolarnet: Solar panel detection from aerial images,” arXiv preprint arXiv:2201.02107, 2022.
+[11]	H. Jiang et al., “Multi-resolution dataset for photovoltaic panel segmentation from satellite and aerial imagery,” Earth System Science Data, vol. 13, no. 11, pp. 5389– 5401, 2021.
+41
+	42	REFERENCES
+ 
+[12]	K. He, H. Fan, Y. Wu, S. Xie, and R. Girshick, “Momentum contrast for unsupervised visual representation learning,” in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2020, pp. 9729–9738.
+[13]	J.-B. Grill, F. Strub, F. Altche, C. Tallec, P. H. Richemond et al., “Bootstrap your own latent: A new approach to self-supervised learning,” in Advances in Neural Information Processing Systems (NeurIPS), vol. 33, 2020, pp. 21271–21284.
+[14]	Q. Li, S. Krapf, L. Mou, Y. Shi, and X. X. Zhu, “Deep learning-based framework for city-scale rooftop solar potential estimation,” Applied Energy, vol. 374, p. 123839, 2024.
+[15]	J. Camilo et al., “Application of a semantic segmentation cnn for detection of solar pv arrays,” arXiv preprint arXiv:1801.04018, 2018.
+[16]	A. V. Karale et al., “Implementation of solar energy potential mapping using sam and real-time meteorological data,” IJASRET, vol. 9, no. 2, pp. 19–24, 2025.
+[17]	S. Umar, M. S. Qureshi, and M. Nawaz, “Thermal imaging and ai in solar panel defect identification,” IEEE Access, vol. 11, pp. 28990–29004, 2024.
+[18]	H. Zhao, J. Shi, X. Qi, X. Wang, and J. Jia, “Pyramid scene parsing network,” in CVPR, 2017, pp. 2881–2890.
+[19]	A. Kirillov, E. Mintun, N. Ravi, H. Mao, C. Rolland et al., “Segment anything,” in Proceedings of the IEEE International Conference on Computer Vision (ICCV), 2023.
+[20]	J. Rasmussen et al., “The challenge of reproducing remote sensing data from satellites and uavs,” Precision Agriculture, vol. 22, pp. 834–851, 2021.

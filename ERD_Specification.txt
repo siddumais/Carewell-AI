@@ -1,0 +1,397 @@
+CareWell AI - Entity Relationship Diagram (ERD) Specification
+===============================================================
+
+ENTITIES AND ATTRIBUTES (Data Only - No Methods)
+-------------------------------------------------
+
+┌─────────────────────────────────────┐
+│            User                      │
+├─────────────────────────────────────┤
+│ • user_id : UUID (PK)               │
+│ • email : string                     │
+│ • full_name : string                 │
+│ • password_hash : string             │
+│ • created_at : datetime              │
+│ • updated_at : datetime              │
+└─────────────────────────────────────┘
+            │
+            │ 1:1 (owns)
+            ▼
+┌─────────────────────────────────────┐
+│           Profile                    │
+├─────────────────────────────────────┤
+│ • profile_id : UUID (PK)            │
+│ • user_id : UUID (FK)               │
+│ • age : int                          │
+│ • sex : string                       │
+│ • height : float                     │
+│ • weight : float                     │
+│ • bmi : float                        │
+│ • fitness_level : string             │
+│ • fitness_goal : string              │
+│ • fitness_type : string              │
+│ • duration : string                  │
+│ • hypertension : bool                │
+│ • diabetes : bool                    │
+│ • updated_at : datetime              │
+└─────────────────────────────────────┘
+
+
+┌─────────────────────────────────────┐
+│         WorkoutPlan                  │
+├─────────────────────────────────────┤
+│ • plan_id : UUID (PK)               │
+│ • user_id : UUID (FK)               │
+│ • plan_type : string                 │
+│ • duration_weeks : int               │
+│ • weekly_schedule : json             │
+│ • intensity : string                 │
+│ • generated_date : datetime          │
+│ • updated_at : datetime              │
+└─────────────────────────────────────┘
+            ▲
+            │ 1:1 (has)
+            │
+         [User]
+
+
+┌─────────────────────────────────────┐
+│       NutritionPlan                  │
+├─────────────────────────────────────┤
+│ • plan_id : UUID (PK)               │
+│ • user_id : UUID (FK)               │
+│ • daily_calories : int               │
+│ • macronutrients : json              │
+│ • meal_plan : json                   │
+│ • generated_date : datetime          │
+│ • updated_at : datetime              │
+└─────────────────────────────────────┘
+            ▲
+            │ 1:1 (has)
+            │
+         [User]
+
+
+┌─────────────────────────────────────┐
+│      WellnessActivity                │
+├─────────────────────────────────────┤
+│ • activity_id : UUID (PK)           │
+│ • user_id : UUID (FK)               │
+│ • activity_type : string             │
+│ • duration : int                     │
+│ • mood_score : int                   │
+│ • notes : text                       │
+│ • logged_at : datetime               │
+└─────────────────────────────────────┘
+            ▲
+            │ 1:N (logs)
+            │
+         [User]
+
+
+┌─────────────────────────────────────┐
+│       ProgressRecord                 │
+├─────────────────────────────────────┤
+│ • record_id : UUID (PK)             │
+│ • user_id : UUID (FK)               │
+│ • date : datetime                    │
+│ • weight : float                     │
+│ • workouts_completed : int           │
+│ • calories_burned : int              │
+│ • active_minutes : int               │
+│ • streak : int                       │
+│ • goals_achieved : json              │
+└─────────────────────────────────────┘
+            ▲
+            │ 1:N (tracks)
+            │
+         [User]
+
+
+RELATIONSHIPS
+-------------
+
+1. User ──(1:1)── Profile
+   - One user has exactly one profile
+   - Profile belongs to one user
+
+2. User ──(1:1)── WorkoutPlan
+   - One user has one active workout plan
+   - Workout plan belongs to one user
+
+3. User ──(1:1)── NutritionPlan
+   - One user has one active nutrition plan
+   - Nutrition plan belongs to one user
+
+4. User ──(1:N)── WellnessActivity
+   - One user can log multiple wellness activities
+   - Each activity belongs to one user
+
+5. User ──(1:N)── ProgressRecord
+   - One user has multiple progress records over time
+   - Each record belongs to one user
+
+
+DATA TYPES LEGEND
+-----------------
+• UUID      : Universally Unique Identifier
+• string    : Text/varchar
+• int       : Integer number
+• float     : Decimal number
+• bool      : Boolean (true/false)
+• datetime  : Timestamp with date and time
+• json      : JSON object for complex data structures
+• text      : Long text field
+
+• (PK)      : Primary Key
+• (FK)      : Foreign Key
+
+
+NOTES FOR DIAGRAM CREATION
+---------------------------
+1. Draw rectangular boxes for each entity
+2. Entity name at the top of each box
+3. List only attributes (no methods/functions)
+4. Mark Primary Keys with (PK)
+5. Mark Foreign Keys with (FK)
+6. Draw lines between entities to show relationships
+7. Add cardinality labels (1:1, 1:N) on relationship lines
+8. Use crow's foot notation for "many" side of relationships
+
+
+===============================================================
+PLANTUML CODE - Copy and paste into PlantUML editor
+===============================================================
+
+@startuml CareWell_AI_ERD
+
+' Styling
+skinparam class {
+    BackgroundColor<<User>> LightBlue
+    BackgroundColor<<Profile>> LightGreen
+    BackgroundColor<<WorkoutPlan>> LightYellow
+    BackgroundColor<<NutritionPlan>> LightPink
+    BackgroundColor<<WellnessActivity>> Lavender
+    BackgroundColor<<ProgressRecord>> LightGray
+    BorderColor Black
+    ArrowColor Black
+}
+
+' Entities
+
+entity "User" as User <<User>> {
+    * user_id : UUID <<PK>>
+    --
+    * email : string
+    * full_name : string
+    * password_hash : string
+    * created_at : datetime
+    * updated_at : datetime
+}
+
+entity "Profile" as Profile <<Profile>> {
+    * profile_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    age : int
+    sex : string
+    height : float
+    weight : float
+    bmi : float
+    fitness_level : string
+    fitness_goal : string
+    fitness_type : string
+    duration : string
+    hypertension : bool
+    diabetes : bool
+    updated_at : datetime
+}
+
+entity "WorkoutPlan" as WorkoutPlan <<WorkoutPlan>> {
+    * plan_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    plan_type : string
+    duration_weeks : int
+    weekly_schedule : json
+    intensity : string
+    generated_date : datetime
+    updated_at : datetime
+}
+
+entity "NutritionPlan" as NutritionPlan <<NutritionPlan>> {
+    * plan_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    daily_calories : int
+    macronutrients : json
+    meal_plan : json
+    generated_date : datetime
+    updated_at : datetime
+}
+
+entity "WellnessActivity" as WellnessActivity <<WellnessActivity>> {
+    * activity_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    activity_type : string
+    duration : int
+    mood_score : int
+    notes : text
+    logged_at : datetime
+}
+
+entity "ProgressRecord" as ProgressRecord <<ProgressRecord>> {
+    * record_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    date : datetime
+    weight : float
+    workouts_completed : int
+    calories_burned : int
+    active_minutes : int
+    streak : int
+    goals_achieved : json
+}
+
+' Relationships
+
+User ||--|| Profile : "has"
+User ||--|| WorkoutPlan : "has"
+User ||--|| NutritionPlan : "has"
+User ||--o{ WellnessActivity : "logs"
+User ||--o{ ProgressRecord : "tracks"
+
+@enduml
+
+
+===============================================================
+ALTERNATIVE PLANTUML CODE (Class Diagram Style)
+===============================================================
+
+@startuml CareWell_AI_ERD_ClassStyle
+
+!define Table(name,desc) class name as "desc" << (T,#FFAAAA) >>
+!define primary_key(x) <b><color:red>x</color></b>
+!define foreign_key(x) <color:blue>x</color>
+!define unique(x) <color:green>x</color>
+
+skinparam class {
+    BackgroundColor White
+    BorderColor Black
+}
+
+class User {
+    primary_key(user_id) : UUID
+    --
+    email : string
+    full_name : string
+    password_hash : string
+    created_at : datetime
+    updated_at : datetime
+}
+
+class Profile {
+    primary_key(profile_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    age : int
+    sex : string
+    height : float
+    weight : float
+    bmi : float
+    fitness_level : string
+    fitness_goal : string
+    fitness_type : string
+    duration : string
+    hypertension : bool
+    diabetes : bool
+    updated_at : datetime
+}
+
+class WorkoutPlan {
+    primary_key(plan_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    plan_type : string
+    duration_weeks : int
+    weekly_schedule : json
+    intensity : string
+    generated_date : datetime
+    updated_at : datetime
+}
+
+class NutritionPlan {
+    primary_key(plan_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    daily_calories : int
+    macronutrients : json
+    meal_plan : json
+    generated_date : datetime
+    updated_at : datetime
+}
+
+class WellnessActivity {
+    primary_key(activity_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    activity_type : string
+    duration : int
+    mood_score : int
+    notes : text
+    logged_at : datetime
+}
+
+class ProgressRecord {
+    primary_key(record_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    date : datetime
+    weight : float
+    workouts_completed : int
+    calories_burned : int
+    active_minutes : int
+    streak : int
+    goals_achieved : json
+}
+
+User "1" -- "1" Profile : owns
+User "1" -- "1" WorkoutPlan : has
+User "1" -- "1" NutritionPlan : has
+User "1" -- "0..*" WellnessActivity : logs
+User "1" -- "0..*" ProgressRecord : tracks
+
+@enduml
+
+
+===============================================================
+HOW TO USE THIS PLANTUML CODE
+===============================================================
+
+Option 1: Online PlantUML Editor
+---------------------------------
+1. Go to: http://www.plantuml.com/plantuml/uml/
+2. Copy the entire @startuml...@enduml block
+3. Paste it into the editor
+4. The diagram will render automatically
+5. Download as PNG, SVG, or PDF
+
+Option 2: VS Code Extension
+---------------------------------
+1. Install "PlantUML" extension in VS Code
+2. Create a new file: carewell_erd.puml
+3. Paste the PlantUML code
+4. Press Alt+D to preview
+5. Right-click to export
+
+Option 3: PlantUML Desktop
+---------------------------------
+1. Install PlantUML: https://plantuml.com/download
+2. Save code to: carewell_erd.puml
+3. Run: java -jar plantuml.jar carewell_erd.puml
+4. Output will be generated as PNG
+
+Choose which version you prefer:
+- First version: Entity-relationship style with colors
+- Second version: Class diagram style with color-coded keys

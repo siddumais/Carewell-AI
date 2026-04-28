@@ -1,0 +1,71 @@
+\chapter{Basics of Dynamical Systems}\label{appendixA}
+
+This appendix presents the basic mathematical concepts and definitions~\cite{Zill2012,Burden2010,Nagle2011} that are used in this thesis to simulate the dynamical system for HIV.
+
+\section{Ordinary Differential Equation}\label{appendixA:sec1}
+
+An equation that contains ordinary derivatives of one or more unknown functions with respect to a single independent variable is called an ordinary differential equation. The $n^{\mathrm{th}}$ order ordinary differential equation in normal form is:
+\begin{equation}\label{appendixA:eq1}
+    \frac{d^n y(t)}{dt^n} = f\left(t,y(t),y'(t),y''(t),\cdots,y^{n-1}(t)\right)
+\end{equation}
+for $a \leq t \leq b$ and $t \in \mathbb{R}$, where $\mathbb{R}$ is the set of real numbers. For example, $dx(t)/dt = 5x(t) - 3$.
+
+Any function $g(t)$, defined on interval $I$ that possesses at least $n$ derivatives that are continuous on $I$, which when substituted into an $n^{\mathrm{th}}$ order ordinary differential equation reduces the equation to an identity, is said to be a solution of the equation on the interval $I$. 
+
+If $g(t)$ is the solution of (\ref{appendixA:eq1}), then it must satisfy the given ODE and initial conditions:
+\begin{equation}\label{appendixA:eq2}
+    \frac{d^n g(t)}{dt^n} - f\left(t,g(t),g'(t),g''(t),\ldots,g^{n-1}(t)\right) = 0
+\end{equation}
+
+\subsection{Classification of ODEs}\label{appendixA:subsec1}
+
+The ordinary differential equations (ODEs) are classified by order and linearity as follows.
+
+\subsubsection{Order}
+
+The order of an ordinary differential equation is the order of the highest derivative in the equation. For example, ${d^{2}x(t)}/{dt^2} = 5x(t) - 3$ is a $2^{\mathrm{nd}}$ order ordinary differential equation.
+
+\subsubsection{Linearity}\label{appendixA:subsubsec1}
+
+An $n^{\mathrm{th}}$ order ordinary differential equation is said to be linear if it is of the following form:
+\begin{equation} \label{appendixA:eq3} 
+a_{n}(t)\frac{d^{n}x(t)}{dt^{n}}+a_{n-1}(t)\frac{d^{n-1}x(t)}{dt^{n-1}}+\cdots+a_{2}(t)\frac{d^{2}x(t)}{dt^{2}}+a_{1}(t)\frac{dx(t)}{dt} + a_{0}(t)x(t) = f(t) 
+\end{equation}
+where $x(t)$ has at least $n$ derivatives with respect to $t$, hence is the solution of (\ref{appendixA:eq3}) for $t \in I$, and also $a_i(t)$ for $i=0,1,2,\cdots,n$ are continuous for every $t \in I$. 
+
+For example, $\frac{d^{3}x(t)}{dt^3} = 5\frac{d^2x(t)}{dt^2} - 3$ is a $3^{\mathrm{rd}}$ order linear ordinary differential equation.
+
+\subsubsection{Non-linear Ordinary Differential Equation}
+
+Equations of form other than (\ref{appendixA:eq3}) are known as non-linear ordinary differential equations. For example, $dy/dt = y^2$ for some $t$ belonging to some interval $I$ is a non-linear ODE.
+
+\section{Autonomous and Non-Autonomous ODEs}\label{appendixA:sec2}
+
+An ordinary differential equation in which the independent variable does not appear explicitly is said to be \textbf{autonomous ODE}:
+\begin{equation} \label{appendixA:eq4}
+    \frac{d^{n}y(t)}{dt^{n}} = f(y,y',y'',y''',\cdots,y^{n-1})
+\end{equation}
+where $t$ belongs to some interval $I$ and $y(t)$ is the solution of (\ref{appendixA:eq4}). For example, ${dx(t)}/{dt} = x(t) + \sin(x(t))$ is an autonomous equation.
+
+If any term of an ordinary differential equation contains the independent variable explicitly, then it is said to be \textbf{non-autonomous ODE}:
+\begin{equation} \label{appendixA:eq5}
+    \frac{d^{n}y(t)}{dt^{n}} = f(t,y,y',y'',y''',\cdots,y^{n-1})
+\end{equation}
+where $t$ belongs to some interval $I$ and $y(t)$ is the solution of (\ref{appendixA:eq5}). For example, ${dx(t)}/{dt} = x(t) + \sin(x(t)) + t^2 + 7t$ is a non-autonomous equation.
+
+\section{Dynamical System}\label{appendixA:sec3}
+
+A dynamical system is any system that allows one to determine (at least theoretically) the future states of the system given its present or past state. For example, the recursive formula (difference equation) $x_{n+1} = (1.05)x_n$, for $n=0,1,2,\cdots$ is a dynamical system, since the future state $x_{n+1}$ is determined given the previous state $x_n$.
+
+Differential equations are also known as dynamical systems, such as initial value problems (where information about the system is known at either the present or past state). For example, $dx/dt = -2x$, where the solution $x(t)$ shows the state of the system at any time $t$. If the initial condition is known, i.e., $x(t_0) = x_0$, then the system state can be determined at any past, present, or future instant of time by finding the exact solution, i.e., $x(t) = x_0 e^{-2(t-t_0)}$ for $t \geq t_0$.
+
+Following are the types of behavior of dynamical systems:
+
+\begin{enumerate}
+\item \textbf{Equilibrium solutions:} A constant solution of the autonomous differential equation ${dx}/{dt} = f(x)$ is called an equilibrium of the equation. In other words, it is a solution which satisfies $f(x) = 0$. The solutions either converge to the equilibrium or diverge away from it.
+
+\item \textbf{Periodic orbits:} A periodic solution $x=x(t)$, $y=y(t)$. A periodic solution is called a cycle. If $p$ is the period of the solution, then $X(t+p)=X(t)$ and a particle placed on the curve at $X_0$ will cycle around the curve and return to $X_0$ in $p$ units of time (see~\cite{Zill2012}, page no. 366).
+
+\item \textbf{Chaotic orbit:} An orbit that exhibits an unstable behavior that is not itself fixed or periodic is called a chaotic orbit. At any point in such an orbit, there are points arbitrarily near that will move away from the point during further iteration. In terms of solutions, it means they are very sensitive to small perturbations in the initial conditions and almost all of them do not appear to be either periodic or converge to equilibrium solutions.
+\end{enumerate}
+

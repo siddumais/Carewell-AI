@@ -1,0 +1,31 @@
+\chapter{Literature Review} \label{ch2}
+
+The development of CareWell AI is situated at the intersection of several rapidly evolving fields: digital health, computer vision, and artificial intelligence. This chapter reviews the existing literature and technologies that form the foundation of this project, highlighting both the advancements that make CareWell AI possible and the gaps it aims to fill.
+
+\section{Digital Health and Fitness Applications}
+The digital health market has seen exponential growth, with a plethora of applications aimed at improving physical fitness and well-being. Leading applications such as MyFitnessPal, Strava, and Peloton have demonstrated the commercial success and user demand for digital health solutions. MyFitnessPal has become a market leader in nutritional tracking, offering a vast food database for calorie and macronutrient logging \cite{MyFitnessPal}. Strava has built a strong community around activity tracking, particularly for running and cycling, by incorporating social features \cite{Strava}. Peloton has revolutionized at-home fitness by providing high-quality, instructor-led video classes combined with dedicated hardware \cite{Peloton}.
+
+However, a significant limitation of the current market is its fragmentation. As noted by researchers in the field of digital health, users are often required to use multiple applications to manage their fitness, nutrition, and mental wellness, leading to a disjointed user experience and incomplete data \cite{FragmentedHealth}. This lack of integration prevents a holistic understanding of a user's health and limits the potential for truly personalized recommendations.
+
+\section{Human Pose Estimation for Exercise Analysis}
+A key innovation of CareWell AI is the provision of real-time feedback on exercise form, a feature made possible by advancements in human pose estimation. Human Pose Estimation (HPE) is a computer vision task that involves identifying and tracking the key points or joints of a human body in images or videos.
+
+Early approaches to HPE were often complex and computationally expensive. However, the advent of deep learning has led to the development of highly accurate and efficient models. Frameworks like OpenPose \cite{OpenPose} and DeepCut \cite{DeepCut} have demonstrated the ability to detect multi-person poses in real-time.
+
+For CareWell AI, the MediaPipe framework, developed by Google, was selected as the core technology for pose estimation \cite{MediaPipe}. MediaPipe provides a suite of fast, cross-platform, and customizable machine learning solutions for live and streaming media. Its BlazePose model is specifically optimized for mobile and web applications, capable of running in real-time on consumer-grade devices. It detects 33 key body landmarks, providing a detailed and accurate skeletal representation that is ideal for analyzing complex exercise movements like squats, lunges, and push-ups. The ability to run this analysis directly in the browser via WebRTC makes it a perfect fit for a web-based application like CareWell AI.
+
+\section{AI in Personalized Recommendation Systems}
+Personalization is a cornerstone of the CareWell AI philosophy. The system moves beyond static, one-size-fits-all plans by employing machine learning to generate personalized workout and nutrition recommendations. The use of AI in recommendation systems is well-established in domains like e-commerce and media streaming, with techniques like collaborative filtering and content-based filtering being commonplace \cite{RecSys}.
+
+In the context of health and fitness, AI can be used to create highly tailored plans that adapt to a user's progress, preferences, and physiological data. For example, a workout recommendation engine can implement the principle of progressive overload by gradually increasing the intensity or volume of exercises as a user gets stronger. Similarly, a nutrition engine can adjust calorie and macronutrient targets based on changes in a user's weight and activity level. The models for CareWell AI are trained on datasets that correlate user characteristics (age, gender, BMI, fitness level, goals) with optimal workout and nutrition strategies, allowing the system to make data-driven recommendations.
+
+\section{The Importance of Integrated Wellness Platforms}
+There is a growing recognition in the medical and wellness communities that physical health and mental health are deeply interconnected. The World Health Organization defines health as "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity" \cite{WHOHealth}. This holistic view is often missing from digital health applications.
+
+CareWell AI is designed to address this by integrating a mental wellness component alongside its fitness and nutrition modules. This allows the system to track metrics like mood and stress and correlate them with physical activity and diet. For instance, the system can identify patterns, such as an improvement in mood on days following a workout, and use this information to motivate the user. By providing features for stress management and mood tracking, CareWell AI promotes a more comprehensive approach to health that aligns with modern wellness principles. This integrated approach is a key differentiator from many existing applications and is supported by research indicating that combined interventions are more effective for long-term behavioral change \cite{IntegratedWellness}.
+
+\end{tabular}
+\end{table}
+
+
+

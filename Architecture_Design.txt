@@ -1,0 +1,494 @@
+CareWell AI - Architecture Design Specification
+================================================
+
+CHAPTER 5: ARCHITECTURE DESIGN
+===============================
+
+5.1 Overview
+------------
+The architecture of CareWell AI is designed as a modular, web-based system that 
+enables seamless data exchange between workout, nutrition, and wellness modules. 
+It ensures personalized recommendations through integrated ML services. The layered 
+design promotes scalability, maintainability, and performance, while data security 
+is maintained through proper authentication and access control.
+
+5.2 Components of Architecture
+------------------------------
+
+5.2.1 Web Application Interface (Streamlit/React)
+   • Provides responsive web interface built with Streamlit or React
+   • Displays unified dashboard with all three modules
+   • Supports cross-platform accessibility through web browser
+   • Handles user interactions and form submissions
+
+5.2.2 Backend Services (Flask/Python)
+   • Handles business logic and data processing
+   • Manages user authentication and data validation
+   • Processes ML recommendations for workouts and nutrition
+   • Coordinates data flow between frontend and database
+
+5.2.3 ML Services Layer
+   • Workout Recommender: ML model for personalized exercise plans
+   • Nutrition Engine: Diet recommendation system
+   • Progress Analyzer: Data analysis for personalized insights
+   • BMI Calculator: Automatic health metric calculations
+
+5.2.4 Database Layer (MongoDB)
+   • Stores user profiles, workout plans, and nutrition data
+   • Maintains exercise library and meal databases
+   • Tracks wellness activities and progress records
+   • Supports real-time data synchronization
+
+5.2.5 Authentication Service
+   • Manages user registration and login
+   • Secures user sessions with bcrypt password hashing
+   • Maintains session state management
+   • Ensures data privacy and security
+
+
+===============================================================
+PLANTUML ARCHITECTURE DIAGRAM - LAYERED VIEW
+===============================================================
+
+@startuml CareWell_AI_Architecture_Layered
+
+skinparam componentStyle rectangle
+skinparam {
+    BackgroundColor White
+    ArrowColor Black
+    BorderColor Black
+    shadowing false
+}
+
+!define FRONTEND_COLOR #E3F2FD
+!define BACKEND_COLOR #FFF9C4
+!define ML_COLOR #F8BBD0
+!define DATABASE_COLOR #C8E6C9
+!define EXTERNAL_COLOR #FFE0B2
+
+' Title
+title CareWell AI - Layered Architecture Design
+
+' Frontend Layer
+package "Presentation Layer" as presentation FRONTEND_COLOR {
+    [Streamlit Web UI] as streamlit
+    [React Web UI] as react
+    
+    note right of streamlit
+        Option 1:
+        - Python-based
+        - Rapid development
+        - Built-in components
+    end note
+    
+    note right of react
+        Option 2:
+        - JavaScript-based
+        - Rich UI/UX
+        - MediaPipe integration
+    end note
+}
+
+' API Gateway
+package "API Gateway Layer" as gateway #E1BEE7 {
+    [Flask REST API] as api
+    [CORS Handler] as cors
+    
+    note right of api
+        - RESTful endpoints
+        - JSON responses
+        - Request validation
+    end note
+}
+
+' Backend Layer
+package "Business Logic Layer" as backend BACKEND_COLOR {
+    [Authentication Service] as auth
+    [Profile Manager] as profile
+    [Workout Service] as workout
+    [Nutrition Service] as nutrition
+    [Wellness Service] as wellness
+    [Stats Tracker] as stats
+}
+
+' ML Layer
+package "ML Services Layer" as ml ML_COLOR {
+    [Workout Recommender\nModel] as mlWorkout
+    [Nutrition Engine] as mlNutrition
+    [BMI Calculator] as bmi
+    [Progress Analyzer] as analyzer
+    [OpenAI Integration] as openai
+}
+
+' Database Layer
+package "Data Persistence Layer" as database DATABASE_COLOR {
+    database "MongoDB Atlas" as mongodb {
+        [users collection]
+        [profiles collection]
+        [workout_plans collection]
+        [nutrition_plans collection]
+        [wellness_activities collection]
+        [progress_records collection]
+    }
+}
+
+' External Services
+package "External Services" as external EXTERNAL_COLOR {
+    [OpenAI GPT-3.5] as gpt
+    [MediaPipe Library] as mediapipe
+}
+
+' Relationships - Frontend to API
+streamlit -down-> api : HTTPS/REST
+react -down-> api : HTTPS/REST
+
+' Relationships - API to CORS
+api -down-> cors
+
+' Relationships - CORS to Backend
+cors -down-> auth
+cors -down-> profile
+cors -down-> workout
+cors -down-> nutrition
+cors -down-> wellness
+cors -down-> stats
+
+' Relationships - Backend to ML
+workout -down-> mlWorkout
+nutrition -down-> mlNutrition
+profile -down-> bmi
+stats -down-> analyzer
+workout -right-> openai
+
+' Relationships - ML to External
+openai -down-> gpt : API Calls
+
+' Relationships - Frontend to External
+react -down-> mediapipe : Pose Detection
+
+' Relationships - Backend to Database
+auth -down-> [users collection]
+profile -down-> [profiles collection]
+workout -down-> [workout_plans collection]
+nutrition -down-> [nutrition_plans collection]
+wellness -down-> [wellness_activities collection]
+stats -down-> [progress_records collection]
+
+@enduml
+
+
+===============================================================
+PLANTUML ARCHITECTURE DIAGRAM - COMPONENT VIEW
+===============================================================
+
+@startuml CareWell_AI_Architecture_Component
+
+!theme plain
+skinparam {
+    componentStyle rectangle
+    BackgroundColor White
+    shadowing false
+}
+
+title CareWell AI - Component Architecture
+
+actor User
+
+' Client Layer
+rectangle "Client Layer" #E3F2FD {
+    component [Web Browser] as browser
+}
+
+' Presentation Layer
+rectangle "Presentation Layer" #B3E5FC {
+    component [Streamlit UI\n(Option 1)] as streamlitUI
+    component [React + Vite UI\n(Option 2)] as reactUI
+    
+    component [Dashboard] as dashboard
+    component [Workout Module] as workoutUI
+    component [Nutrition Module] as nutritionUI
+    component [Wellness Module] as wellnessUI
+    component [Profile Module] as profileUI
+}
+
+' API Layer
+rectangle "API Layer" #FFF9C4 {
+    component [Flask Backend] as flask {
+        port "/api/auth" as authAPI
+        port "/api/profile" as profileAPI
+        port "/api/recommend" as recommendAPI
+        port "/api/nutrition" as nutritionAPI
+        port "/api/wellness" as wellnessAPI
+        port "/api/stats" as statsAPI
+    }
+}
+
+' Service Layer
+rectangle "Service Layer" #F8BBD0 {
+    component [Authentication\nService] as authService
+    component [User Profile\nService] as profileService
+    component [Workout\nRecommendation\nService] as workoutService
+    component [Nutrition\nPlanning\nService] as nutritionService
+    component [Wellness\nTracking\nService] as wellnessService
+    component [Progress\nAnalytics\nService] as statsService
+}
+
+' ML Layer
+rectangle "ML/AI Layer" #E1BEE7 {
+    component [Scikit-learn\nWorkout Model] as mlModel
+    component [OpenAI\nGPT-3.5] as openaiService
+    component [BMI Calculator] as bmiCalc
+    component [MediaPipe\nPose Detection] as mediapipe
+}
+
+' Data Layer
+rectangle "Data Layer" #C8E6C9 {
+    database "MongoDB Atlas" as mongodb {
+        collections users
+        collections profiles
+        collections workout_plans
+        collections nutrition_plans
+        collections wellness_activities
+        collections progress_records
+    }
+}
+
+' Connections
+User --> browser
+
+browser --> streamlitUI
+browser --> reactUI
+
+streamlitUI --> dashboard
+reactUI --> dashboard
+
+dashboard --> workoutUI
+dashboard --> nutritionUI
+dashboard --> wellnessUI
+dashboard --> profileUI
+
+workoutUI --> authAPI
+nutritionUI --> authAPI
+wellnessUI --> authAPI
+profileUI --> authAPI
+
+authAPI --> authService
+profileAPI --> profileService
+recommendAPI --> workoutService
+nutritionAPI --> nutritionService
+wellnessAPI --> wellnessService
+statsAPI --> statsService
+
+authService --> mongodb
+profileService --> mongodb
+workoutService --> mlModel
+workoutService --> openaiService
+nutritionService --> mongodb
+wellnessService --> mongodb
+statsService --> mongodb
+
+profileService --> bmiCalc
+reactUI --> mediapipe
+
+workoutService --> mongodb
+nutritionService --> mongodb
+
+@enduml
+
+
+===============================================================
+PLANTUML ARCHITECTURE DIAGRAM - DEPLOYMENT VIEW
+===============================================================
+
+@startuml CareWell_AI_Deployment
+
+skinparam {
+    nodeBackgroundColor White
+    componentStyle rectangle
+}
+
+title CareWell AI - Deployment Architecture
+
+' Client Side
+node "Client Device" as client #E3F2FD {
+    component [Web Browser\n(Chrome, Firefox, Safari)] as browser
+    component [Camera & Microphone] as hardware
+}
+
+' Web Server
+node "Web Server" as webserver #FFF9C4 {
+    component [Nginx / Apache] as nginx
+    component [Streamlit App\n(Option 1)] as streamlit
+    component [React Build\n(Option 2)] as reactBuild
+}
+
+' Application Server
+node "Application Server\n(Python Runtime)" as appserver #F8BBD0 {
+    component [Flask Application] as flask
+    component [Gunicorn / uWSGI] as wsgi
+    
+    artifact "ML Models" {
+        file "carewell_model.pkl"
+        file "model_metadata.pkl"
+    }
+    
+    artifact "Application Code" {
+        file "app.py"
+        file "train_model.py"
+    }
+}
+
+' Database Server
+cloud "MongoDB Atlas\n(Cloud Database)" as mongodb #C8E6C9 {
+    database "CareWell DB" {
+        storage "users"
+        storage "profiles"
+        storage "workout_plans"
+        storage "nutrition_plans"
+        storage "wellness_activities"
+    }
+}
+
+' External Services
+cloud "External APIs" as external #FFE0B2 {
+    component [OpenAI API\nGPT-3.5-turbo] as openai
+    component [MediaPipe\nPose Detection] as mediapipe
+}
+
+' Connections
+client --> nginx : HTTPS
+nginx --> streamlit : HTTP :8501
+nginx --> reactBuild : HTTP :3000
+nginx --> wsgi : HTTP :5001
+
+streamlit --> flask
+reactBuild --> flask
+wsgi --> flask
+
+flask --> mongodb : PyMongo
+flask --> openai : REST API
+browser --> mediapipe : JavaScript
+
+flask --> "ML Models" : joblib.load()
+
+@enduml
+
+
+===============================================================
+PLANTUML ARCHITECTURE DIAGRAM - DATA FLOW
+===============================================================
+
+@startuml CareWell_AI_DataFlow
+
+!theme plain
+skinparam {
+    ActivityBackgroundColor White
+    ActivityBorderColor Black
+}
+
+title CareWell AI - Data Flow Architecture
+
+|User|
+start
+:Access Application;
+
+|Frontend\n(Streamlit/React)|
+:Display Login/\nRegistration Page;
+:Capture User Input;
+
+|API Gateway\n(Flask)|
+:Receive Request;
+:Validate Request;
+
+|Authentication\nService|
+:Verify Credentials;
+:Hash Password\n(bcrypt);
+
+|Database\n(MongoDB)|
+:Query/Store\nUser Data;
+
+|Backend|
+:Return User\nSession;
+
+|Frontend|
+:Store Session\nState;
+:Redirect to\nDashboard;
+
+|User|
+:Select Workout\nModule;
+
+|Frontend|
+:Capture Profile\nData;
+:Send to Backend;
+
+|Backend|
+:Receive Profile;
+:Calculate BMI;
+
+|ML Service|
+:Load ML Model;
+:Predict Workout\nType;
+
+|OpenAI Service|
+:Generate Detailed\nWorkout Plan;
+:Structure Daily\nSchedule;
+
+|Database|
+:Store Workout\nPlan;
+
+|Frontend|
+:Display Workout\nPlan;
+:Show Exercise\nAnimations;
+
+|MediaPipe|
+if (Exercise Session?) then (yes)
+    :Capture Video;
+    :Detect Pose;
+    :Analyze Form;
+    :Provide Feedback;
+else (no)
+endif
+
+|User|
+:Complete Workout;
+
+|Backend|
+:Update Stats;
+:Track Progress;
+
+|Database|
+:Store Progress\nRecords;
+
+stop
+
+@enduml
+
+
+===============================================================
+HOW TO USE THESE DIAGRAMS
+===============================================================
+
+All diagrams are ready to render. Choose the view you need:
+
+1. LAYERED VIEW - Shows the 5-tier architecture
+   - Best for: Understanding system layers
+   - Use in: SDS Chapter 5 - Architecture Overview
+
+2. COMPONENT VIEW - Shows detailed components and their interactions
+   - Best for: Understanding module interactions
+   - Use in: SDS Chapter 5 - Component Design
+
+3. DEPLOYMENT VIEW - Shows physical deployment
+   - Best for: Understanding infrastructure
+   - Use in: SDS Chapter 5 - Deployment Architecture
+
+4. DATA FLOW VIEW - Shows how data moves through the system
+   - Best for: Understanding process flow
+   - Use in: SDS Chapter 4 - Sequence Diagrams Alternative
+
+To Generate:
+1. Copy the @startuml...@enduml block
+2. Paste at: http://www.plantuml.com/plantuml/uml/
+3. Download as PNG/SVG for your SDS document
+
+Note: All diagrams support BOTH Streamlit and React options

@@ -1,0 +1,102 @@
+\chapter{System Analysis and Design}
+
+This chapter outlines the architectural and design blueprint of the CareWell AI system. It details the methodology used to structure the application, manage data, and orchestrate interactions between various components. The design is centered on creating a modular, scalable, and maintainable system that effectively translates the functional requirements into a robust technical solution.
+
+\section{System Architecture}
+The architecture of CareWell AI is designed as a layered, web-based system that ensures a clear separation of concerns between the user interface, backend business logic, and the machine learning services. This modular approach promotes scalability, maintainability, and performance.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{figures/Architecture_Design.png}
+    \caption{CareWell AI System Architecture}
+    \label{fig:architecture}
+\end{figure}
+
+The architecture consists of the following key components:
+
+\subsection{Web Application Interface (Frontend)}
+The frontend is a responsive web application built using JS (React/vite). It serves as the primary point of interaction for the user.
+\begin{itemize}
+    \item \textbf{Responsibilities:} Renders the user interface, including the main dashboard, registration/login forms, and modules for workouts, nutrition, and wellness. It captures user input and communicates with the backend services via API calls.
+    \item \textbf{Technology:} JS (React/vite), Python.
+\end{itemize}
+
+\subsection{Backend Services (Backend)}
+The backend is the core of the system, handling all business logic, data processing, and communication between the frontend and the database.
+\begin{itemize}
+    \item \textbf{Responsibilities:} Manages user authentication and sessions, validates incoming data, processes requests from the frontend, and orchestrates the machine learning models to generate personalized plans.
+    \item \textbf{Technology:} Python, Flask/FastAPI.
+\end{itemize}
+
+\subsection{Machine Learning Services Layer}
+This layer contains the AI and ML models that provide the "smart" features of CareWell AI.
+\begin{itemize}
+    \item \textbf{Components:}
+    \begin{itemize}
+        \item \textbf{Workout Recommender:} An ML model that generates personalized exercise plans.
+        \item \textbf{Nutrition Engine:} A system that creates tailored diet recommendations.
+        \item \textbf{Pose Estimation Model:} Utilizes MediaPipe's BlazePose for real-time exercise form analysis.
+        \item \textbf{Progress Analyzer:} Analyzes user data to provide insights and track progress.
+    \end{itemize}
+    \item \textbf{Technology:} Python, Scikit-learn, TensorFlow/PyTorch, MediaPipe.
+\end{itemize}
+
+\subsection{Database Layer}
+The database stores all persistent data for the application.
+\begin{itemize}
+    \item \textbf{Responsibilities:} Stores user profiles, workout and nutrition plans, exercise libraries, wellness activities, and progress records.
+    \item \textbf{Technology:} MongoDB, a NoSQL database chosen for its flexibility and scalability in handling varied data structures.
+\end{itemize}
+
+\section{Data Design}
+The data model for CareWell AI is designed to support a high degree of personalization and comprehensive tracking. The Entity Relationship Diagram (ERD) in Figure \ref{fig:erd} illustrates the core data entities and their relationships.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{figures/erd.png}
+    \caption{Entity Relationship Diagram (ERD)}
+    \label{fig:erd}
+\end{figure}
+
+\subsection{Entities and Relationships}
+\begin{itemize}
+    \item \textbf{User:} Stores basic authentication information. It has a one-to-one relationship with the UserProfile.
+    \item \textbf{UserProfile:} Contains detailed demographic and health information used for personalizing recommendations.
+    \item \textbf{WorkoutPlan \& NutritionPlan:} Store the personalized plans generated for a user. Each user has one active workout and nutrition plan at a time.
+    \item \textbf{Exercise:} A master table containing details for all available exercises.
+    \item \textbf{WellnessActivity:} Records user-logged wellness activities, such as meditation or mood check-ins.
+    \item \textbf{ProgressRecord:} Tracks user progress metrics over time across all modules.
+\end{itemize}
+
+\section{System Dynamics}
+Sequence diagrams are used to model the dynamic behavior of the system, showing the flow of interactions between the user, the frontend, the backend, and the database for key functionalities.
+
+\subsection{User Registration and Login}
+The user registration process involves validating user input, checking for existing users, hashing the password using bcrypt, and creating a new user record. The login process verifies credentials and establishes a secure session.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/login_sequence.png}
+    \caption{User Login Sequence Diagram}
+    \label{fig:login_sequence}
+\end{figure}
+
+\subsection{Workout Plan Generation}
+When a user requests a workout plan, the system retrieves their profile, passes the relevant data to the ML recommender, generates a plan, and saves it to the database.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{figures/workout.png}
+    \caption{Workout Plan Generation Sequence Diagram}
+    \label{fig:workout_sequence}
+\end{figure}
+
+\section{Class Diagram}
+The class diagram in Figure \ref{fig:class_diagram} provides a static view of the system's structure, defining the main classes, their attributes, methods, and the relationships between them. This serves as a blueprint for the object-oriented implementation of the system.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{figures/Class diagram.png}
+    \caption{Class Diagram}
+    \label{fig:class_diagram}
+\end{figure}

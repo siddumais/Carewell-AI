@@ -1,0 +1,61 @@
+\chapter{Implementation}
+
+This chapter details the technical implementation of the CareWell AI system, covering the tools, technologies, and frameworks used to build the application. It describes how the architectural design outlined in the previous chapter was translated into a functional system.
+
+\section{Tools and Technologies}
+The selection of technologies for CareWell AI was guided by the principles of using open-source, well-supported, and scalable tools that are suited for rapid application development and machine learning integration.
+
+\begin{table}[h]
+\centering
+\caption{Tools and Technologies Used}
+\label{tab:tools}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Category} & \textbf{Technology} \\
+\midrule
+Frontend & JS (React/vite), Python \\
+Backend & Flask, Python \\
+Database & MongoDB Atlas \\
+Machine Learning & Scikit-learn, Pandas, NumPy \\
+Pose Estimation & Google MediaPipe \\
+Web Server & Gunicorn / uWSGI \\
+Operating System & Windows \\
+Version Control & Git \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Frontend Development}
+The user interface was developed using JS (React/vite), a Python framework that allows for the rapid creation of interactive web applications for machine learning and data science projects. This choice enabled the team to build a functional and responsive UI without extensive web development experience in JavaScript frameworks like React or Angular. The frontend communicates with the backend via RESTful API calls to fetch data and trigger actions.
+
+\subsection{Backend Development}
+The backend was built using Flask, a lightweight and flexible Python web framework. It exposes a series of API endpoints that the frontend can consume. Key responsibilities of the backend include:
+\begin{itemize}
+    \item \textbf{User Authentication:} Handling user registration and login, and managing user sessions. Passwords are securely hashed using the bcrypt library.
+    \item \textbf{Business Logic:} Implementing the core logic for generating workout and nutrition plans by invoking the machine learning models.
+    \item \textbf{Database Interaction:} Connecting to the MongoDB database to perform CRUD (Create, Read, Update, Delete) operations on user data, plans, and other collections. The PyMongo library was used for this purpose.
+\end{itemize}
+
+\subsection{Database}
+MongoDB was chosen as the database for its flexible, JSON-like document model, which is well-suited for storing the varied and evolving data structures of the CareWell AI application. MongoDB Atlas, the cloud-hosted version of MongoDB, was used to simplify database management, ensure high availability, and provide robust backup and recovery options.
+
+\section{Key Feature Implementation}
+
+\subsection{Real-time Pose Estimation}
+The real-time posture feedback feature is a cornerstone of CareWell AI. It was implemented using the MediaPipe framework.
+\begin{enumerate}
+    \item \textbf{Camera Access:} The JS (React/vite) frontend uses the `streamlit-webrtc` component to access the user's webcam feed directly in the browser.
+    \item \textbf{Pose Detection:} The video frames are sent to a Python backend process where the MediaPipe BlazePose model is applied. This model detects 33 key body landmarks in real-time.
+    \item \textbf{Angle Calculation and Feedback:} Custom algorithms were developed to calculate the angles of key joints (e.g., knees, hips, elbows) for specific exercises. These angles are then compared against predefined thresholds for correct form.
+    \item \textbf{Real-time Feedback:} If a user's form deviates from the correct posture, the system provides immediate visual and textual feedback on the screen, such as "Lower your hips" or "Keep your back straight."
+\end{enumerate}
+
+\subsection{AI-Powered Recommendation Engines}
+The workout and nutrition recommendation engines were implemented as separate machine learning models.
+\begin{itemize}
+    \item \textbf{Workout Recommender:} A content-based filtering approach was used. The model was trained on a dataset of exercises and user profiles. When a user requests a plan, the model considers their fitness level, goals, and preferences to select a suitable set of exercises and a schedule that implements the principle of progressive overload.
+    \item \textbf{Nutrition Recommender:} The nutrition engine calculates the user's Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) based on their profile. It then generates a meal plan with appropriate calorie and macronutrient targets to align with the user's goal (e.g., weight loss, muscle gain).
+\end{itemize}
+
+\subsection{Deployment}
+The CareWell AI application will be deployed on a cloud server.

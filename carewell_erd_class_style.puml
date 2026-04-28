@@ -1,0 +1,94 @@
+@startuml CareWell_AI_ERD_ClassStyle
+
+!define Table(name,desc) class name as "desc" << (T,#FFAAAA) >>
+!define primary_key(x) <b><color:red>x</color></b>
+!define foreign_key(x) <color:blue>x</color>
+!define unique(x) <color:green>x</color>
+
+skinparam class {
+    BackgroundColor White
+    BorderColor Black
+}
+
+class User {
+    primary_key(user_id) : UUID
+    --
+    email : string
+    full_name : string
+    password_hash : string
+    created_at : datetime
+    updated_at : datetime
+}
+
+class Profile {
+    primary_key(profile_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    age : int
+    sex : string
+    height : float
+    weight : float
+    bmi : float
+    fitness_level : string
+    fitness_goal : string
+    fitness_type : string
+    duration : string
+    hypertension : bool
+    diabetes : bool
+    updated_at : datetime
+}
+
+class WorkoutPlan {
+    primary_key(plan_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    plan_type : string
+    duration_weeks : int
+    weekly_schedule : json
+    intensity : string
+    generated_date : datetime
+    updated_at : datetime
+}
+
+class NutritionPlan {
+    primary_key(plan_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    daily_calories : int
+    macronutrients : json
+    meal_plan : json
+    generated_date : datetime
+    updated_at : datetime
+}
+
+class WellnessActivity {
+    primary_key(activity_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    activity_type : string
+    duration : int
+    mood_score : int
+    notes : text
+    logged_at : datetime
+}
+
+class ProgressRecord {
+    primary_key(record_id) : UUID
+    foreign_key(user_id) : UUID
+    --
+    date : datetime
+    weight : float
+    workouts_completed : int
+    calories_burned : int
+    active_minutes : int
+    streak : int
+    goals_achieved : json
+}
+
+User "1" -- "1" Profile : owns
+User "1" -- "1" WorkoutPlan : has
+User "1" -- "1" NutritionPlan : has
+User "1" -- "0..*" WellnessActivity : logs
+User "1" -- "0..*" ProgressRecord : tracks
+
+@enduml

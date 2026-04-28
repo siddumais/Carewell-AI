@@ -1,0 +1,100 @@
+@startuml CareWell_AI_ERD
+
+' Styling
+skinparam class {
+    BackgroundColor<<User>> LightBlue
+    BackgroundColor<<Profile>> LightGreen
+    BackgroundColor<<WorkoutPlan>> LightYellow
+    BackgroundColor<<NutritionPlan>> LightPink
+    BackgroundColor<<WellnessActivity>> Lavender
+    BackgroundColor<<ProgressRecord>> LightGray
+    BorderColor Black
+    ArrowColor Black
+}
+
+' Entities
+
+entity "User" as User <<User>> {
+    * user_id : UUID <<PK>>
+    --
+    * email : string
+    * full_name : string
+    * password_hash : string
+    * created_at : datetime
+    * updated_at : datetime
+}
+
+entity "Profile" as Profile <<Profile>> {
+    * profile_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    age : int
+    sex : string
+    height : float
+    weight : float
+    bmi : float
+    fitness_level : string
+    fitness_goal : string
+    fitness_type : string
+    duration : string
+    hypertension : bool
+    diabetes : bool
+    updated_at : datetime
+}
+
+entity "WorkoutPlan" as WorkoutPlan <<WorkoutPlan>> {
+    * plan_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    plan_type : string
+    duration_weeks : int
+    weekly_schedule : json
+    intensity : string
+    generated_date : datetime
+    updated_at : datetime
+}
+
+entity "NutritionPlan" as NutritionPlan <<NutritionPlan>> {
+    * plan_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    daily_calories : int
+    macronutrients : json
+    meal_plan : json
+    generated_date : datetime
+    updated_at : datetime
+}
+
+entity "WellnessActivity" as WellnessActivity <<WellnessActivity>> {
+    * activity_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    activity_type : string
+    duration : int
+    mood_score : int
+    notes : text
+    logged_at : datetime
+}
+
+entity "ProgressRecord" as ProgressRecord <<ProgressRecord>> {
+    * record_id : UUID <<PK>>
+    * user_id : UUID <<FK>>
+    --
+    date : datetime
+    weight : float
+    workouts_completed : int
+    calories_burned : int
+    active_minutes : int
+    streak : int
+    goals_achieved : json
+}
+
+' Relationships
+
+User ||--|| Profile : "has"
+User ||--|| WorkoutPlan : "has"
+User ||--|| NutritionPlan : "has"
+User ||--o{ WellnessActivity : "logs"
+User ||--o{ ProgressRecord : "tracks"
+
+@enduml
